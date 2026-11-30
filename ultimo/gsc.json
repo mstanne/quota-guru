@@ -1,75 +1,26 @@
 {
  "proprieta": "sc-domain:quotaguru.it",
  "periodo": {
-  "da": "2026-10-24",
-  "a": "2026-11-20"
+  "da": "2026-10-31",
+  "a": "2026-11-27"
  },
  "totali": {
-  "clic": 125,
-  "impressioni": 13944,
-  "ctr": 0.009,
-  "posizione": 18.7
+  "clic": 122,
+  "impressioni": 10393,
+  "ctr": 0.0117,
+  "posizione": 20.6
  },
  "periodo7giorni": {
-  "da": "2026-11-14",
-  "a": "2026-11-20"
+  "da": "2026-11-21",
+  "a": "2026-11-27"
  },
  "totali7giorni": {
-  "clic": 4,
-  "impressioni": 16,
-  "ctr": 0.25,
-  "posizione": 32.8
+  "clic": 17,
+  "impressioni": 21,
+  "ctr": 0.8095,
+  "posizione": 1.7
  },
  "perGiorno": [
-  {
-   "date": "2026-10-24",
-   "clic": 0,
-   "impressioni": 0,
-   "ctr": 0,
-   "posizione": 0
-  },
-  {
-   "date": "2026-10-25",
-   "clic": 0,
-   "impressioni": 10,
-   "ctr": 0,
-   "posizione": 10.2
-  },
-  {
-   "date": "2026-10-26",
-   "clic": 8,
-   "impressioni": 226,
-   "ctr": 0.0354,
-   "posizione": 12.6
-  },
-  {
-   "date": "2026-10-27",
-   "clic": 1,
-   "impressioni": 634,
-   "ctr": 0.0016,
-   "posizione": 13
-  },
-  {
-   "date": "2026-10-28",
-   "clic": 5,
-   "impressioni": 1008,
-   "ctr": 0.005,
-   "posizione": 12.2
-  },
-  {
-   "date": "2026-10-29",
-   "clic": 3,
-   "impressioni": 906,
-   "ctr": 0.0033,
-   "posizione": 14
-  },
-  {
-   "date": "2026-10-30",
-   "clic": 3,
-   "impressioni": 788,
-   "ctr": 0.0038,
-   "posizione": 14.6
-  },
   {
    "date": "2026-10-31",
    "clic": 4,
@@ -216,29 +167,64 @@
    "impressioni": 0,
    "ctr": 0,
    "posizione": 0
+  },
+  {
+   "date": "2026-11-21",
+   "clic": 0,
+   "impressioni": 0,
+   "ctr": 0,
+   "posizione": 0
+  },
+  {
+   "date": "2026-11-22",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 4
+  },
+  {
+   "date": "2026-11-23",
+   "clic": 6,
+   "impressioni": 8,
+   "ctr": 0.75,
+   "posizione": 1.8
+  },
+  {
+   "date": "2026-11-24",
+   "clic": 5,
+   "impressioni": 5,
+   "ctr": 1,
+   "posizione": 1.6
+  },
+  {
+   "date": "2026-11-25",
+   "clic": 2,
+   "impressioni": 2,
+   "ctr": 1,
+   "posizione": 1
+  },
+  {
+   "date": "2026-11-26",
+   "clic": 2,
+   "impressioni": 2,
+   "ctr": 1,
+   "posizione": 1.5
+  },
+  {
+   "date": "2026-11-27",
+   "clic": 2,
+   "impressioni": 3,
+   "ctr": 0.6667,
+   "posizione": 1.7
   }
  ],
  "ricerche": [
   {
-   "query": "braga famalicao pronostico",
-   "clic": 2,
-   "impressioni": 11,
-   "ctr": 0.1818,
-   "posizione": 13.9
-  },
-  {
-   "query": "betis malaga pronostico",
-   "clic": 1,
-   "impressioni": 7,
-   "ctr": 0.1429,
-   "posizione": 27.9
-  },
-  {
    "query": "kings nba",
    "clic": 1,
-   "impressioni": 7,
-   "ctr": 0.1429,
-   "posizione": 8.7
+   "impressioni": 5,
+   "ctr": 0.2,
+   "posizione": 8.4
   },
   {
    "query": "lipsia city pronostico",
@@ -1018,13 +1004,6 @@
    "posizione": 30
   },
   {
-   "query": "association football club bournemouth",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 89
-  },
-  {
    "query": "atl levante",
    "clic": 0,
    "impressioni": 1,
@@ -1039,13 +1018,6 @@
    "posizione": 100
   },
   {
-   "query": "atlanta hawks nba",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 32.5
-  },
-  {
    "query": "atletico madrid barcellona quote",
    "clic": 0,
    "impressioni": 6,
@@ -1058,13 +1030,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 94
-  },
-  {
-   "query": "atp ranking previsioni",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
   },
   {
    "query": "atsuki ito",
@@ -1242,13 +1207,6 @@
    "posizione": 26
   },
   {
-   "query": "basket classifica serie a",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 42
-  },
-  {
    "query": "basket lakers",
    "clic": 0,
    "impressioni": 1,
@@ -1263,25 +1221,11 @@
    "posizione": 60
   },
   {
-   "query": "basket pf",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 23
-  },
-  {
    "query": "basket serie a oggi",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 80
-  },
-  {
-   "query": "basket types",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 45
   },
   {
    "query": "basketball bucks",
@@ -1310,13 +1254,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 55
-  },
-  {
-   "query": "basketball orlando",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 41
   },
   {
    "query": "basketball suns",
@@ -1478,6 +1415,13 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 33
+  },
+  {
+   "query": "betis malaga pronostico",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 35
   },
   {
    "query": "betis osasuna",
@@ -1732,6 +1676,13 @@
    "posizione": 5
   },
   {
+   "query": "braga famalicao pronostico",
+   "clic": 0,
+   "impressioni": 3,
+   "ctr": 0,
+   "posizione": 25
+  },
+  {
    "query": "brandon miller",
    "clic": 0,
    "impressioni": 2,
@@ -1765,13 +1716,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 30
-  },
-  {
-   "query": "brest categoria",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 10.5
   },
   {
    "query": "brewster",
@@ -1853,9 +1797,9 @@
   {
    "query": "bucks",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 25
+   "posizione": 39
   },
   {
    "query": "bucks rockets",
@@ -1886,13 +1830,6 @@
    "posizione": 20.8
   },
   {
-   "query": "bulls - knicks",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 19
-  },
-  {
    "query": "bulls bulls",
    "clic": 0,
    "impressioni": 1,
@@ -1912,13 +1849,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 9
-  },
-  {
-   "query": "burley calcio",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 30
   },
   {
    "query": "bwin",
@@ -1991,18 +1921,11 @@
    "posizione": 56
   },
   {
-   "query": "calcio ranking",
+   "query": "calcio serie a classifica",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 70
-  },
-  {
-   "query": "calcio serie a classifica",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 35
+   "posizione": 37
   },
   {
    "query": "calendario atp vienna",
@@ -2017,13 +1940,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 93
-  },
-  {
-   "query": "calendario pallacanestro",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 24
   },
   {
    "query": "calendario wta 2026",
@@ -2138,18 +2054,11 @@
    "posizione": 46
   },
   {
-   "query": "campionato classifica",
+   "query": "campionato di calcio serie a oggi classifica",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 13
-  },
-  {
-   "query": "campionato di calcio serie a oggi classifica",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 11
+   "posizione": 10
   },
   {
    "query": "campionato di tennis",
@@ -2166,39 +2075,18 @@
    "posizione": 55
   },
   {
-   "query": "campionato inglese premier league",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 93
-  },
-  {
-   "query": "campionato italiano classifica",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 42
-  },
-  {
    "query": "campionato nba",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 35
+   "posizione": 38
   },
   {
    "query": "campionato serie a classifica",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 29.8
-  },
-  {
-   "query": "campionato serie classifica",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 43
+   "posizione": 21
   },
   {
    "query": "campionato tedesco classifica",
@@ -2418,13 +2306,6 @@
    "posizione": 81
   },
   {
-   "query": "champions league classifica",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 30
-  },
-  {
    "query": "champions league marcatori",
    "clic": 0,
    "impressioni": 2,
@@ -2444,13 +2325,6 @@
    "impressioni": 2,
    "ctr": 0,
    "posizione": 48
-  },
-  {
-   "query": "champions league risultato",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 12
   },
   {
    "query": "champions marcatori",
@@ -2514,13 +2388,6 @@
    "impressioni": 4,
    "ctr": 0,
    "posizione": 3.3
-  },
-  {
-   "query": "che differenza c’è tra handicap e punti giocatore?",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 5
   },
   {
    "query": "che documenti servono per aprire un conto gioco e scommettere sugli esports?",
@@ -2614,25 +2481,11 @@
    "posizione": 11
   },
   {
-   "query": "cladsifica serie a",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 57
-  },
-  {
    "query": "clasament ligue 1",
    "clic": 0,
    "impressioni": 2,
    "ctr": 0,
    "posizione": 70.5
-  },
-  {
-   "query": "clasament premier league",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 25
   },
   {
    "query": "clasdifica a",
@@ -2649,25 +2502,11 @@
    "posizione": 1
   },
   {
-   "query": "clasifica seria",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 12
-  },
-  {
    "query": "clasifica serie a",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 15
-  },
-  {
-   "query": "classica calcio",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 11
   },
   {
    "query": "classica serie a",
@@ -2677,25 +2516,18 @@
    "posizione": 43
   },
   {
-   "query": "classifca",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 11
-  },
-  {
    "query": "classifica",
    "clic": 0,
-   "impressioni": 29,
+   "impressioni": 10,
    "ctr": 0,
-   "posizione": 15.6
+   "posizione": 20.8
   },
   {
    "query": "classifica a",
    "clic": 0,
-   "impressioni": 9,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 10.6
+   "posizione": 10
   },
   {
    "query": "classifica a calcio",
@@ -2731,13 +2563,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 30
-  },
-  {
-   "query": "classifica basket",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 16
   },
   {
    "query": "classifica basket nba",
@@ -2784,23 +2609,16 @@
   {
    "query": "classifica calcio",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 32.8
+   "posizione": 11
   },
   {
    "query": "classifica calcio a",
    "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 45.5
-  },
-  {
-   "query": "classifica calcio italia",
-   "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 28
+   "posizione": 74
   },
   {
    "query": "classifica campionati calcio",
@@ -2810,13 +2628,6 @@
    "posizione": 62
   },
   {
-   "query": "classifica campionato calcio",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 74
-  },
-  {
    "query": "classifica campionato di calcio",
    "clic": 0,
    "impressioni": 1,
@@ -2824,25 +2635,11 @@
    "posizione": 36
   },
   {
-   "query": "classifica campionato seria a",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 72
-  },
-  {
    "query": "classifica campionato serie a",
    "clic": 0,
-   "impressioni": 4,
+   "impressioni": 3,
    "ctr": 0,
-   "posizione": 12.8
-  },
-  {
-   "query": "classifica campionato serie a di calcio",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 12
+   "posizione": 12.7
   },
   {
    "query": "classifica campionato tedesco",
@@ -2873,32 +2670,11 @@
    "posizione": 42
   },
   {
-   "query": "classifica champions",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 68
-  },
-  {
-   "query": "classifica champions league",
-   "clic": 0,
-   "impressioni": 5,
-   "ctr": 0,
-   "posizione": 62.6
-  },
-  {
    "query": "classifica classe a",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 10
-  },
-  {
-   "query": "classifica completa",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 49
   },
   {
    "query": "classifica completa della serie a",
@@ -2915,25 +2691,11 @@
    "posizione": 62
   },
   {
-   "query": "classifica del calcio",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 166
-  },
-  {
    "query": "classifica della",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 42
-  },
-  {
-   "query": "classifica della champions league",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 53
   },
   {
    "query": "classifica della serie a",
@@ -2964,13 +2726,6 @@
    "posizione": 51
   },
   {
-   "query": "classifica di alverca - rio ave",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 7
-  },
-  {
    "query": "classifica di aston villa tottenham",
    "clic": 0,
    "impressioni": 1,
@@ -2980,9 +2735,9 @@
   {
    "query": "classifica di atlanta hawks",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 3,
    "ctr": 0,
-   "posizione": 28.6
+   "posizione": 28.3
   },
   {
    "query": "classifica di barcelona - alavés",
@@ -3020,25 +2775,11 @@
    "posizione": 93.5
   },
   {
-   "query": "classifica di brooklyn nets",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 28
-  },
-  {
    "query": "classifica di bundesliga",
    "clic": 0,
    "impressioni": 4,
    "ctr": 0,
    "posizione": 55.3
-  },
-  {
-   "query": "classifica di cagliari calcio - frosinone calcio",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 11
   },
   {
    "query": "classifica di calcio padova unione sportiva catanzaro 1929",
@@ -3078,9 +2819,9 @@
   {
    "query": "classifica di denver nuggets",
    "clic": 0,
-   "impressioni": 6,
+   "impressioni": 5,
    "ctr": 0,
-   "posizione": 28.7
+   "posizione": 28.4
   },
   {
    "query": "classifica di getafe - sevilla fútbol club",
@@ -3092,9 +2833,9 @@
   {
    "query": "classifica di golden state warriors",
    "clic": 0,
-   "impressioni": 10,
+   "impressioni": 9,
    "ctr": 0,
-   "posizione": 34.2
+   "posizione": 35
   },
   {
    "query": "classifica di golden state warriors - grizzlies",
@@ -3132,13 +2873,6 @@
    "posizione": 96
   },
   {
-   "query": "classifica di ligue 1",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 47.5
-  },
-  {
    "query": "classifica di nazionale maschile di calcio del brasile",
    "clic": 0,
    "impressioni": 1,
@@ -3160,27 +2894,6 @@
    "posizione": 66
   },
   {
-   "query": "classifica di orlando magic",
-   "clic": 0,
-   "impressioni": 9,
-   "ctr": 0,
-   "posizione": 26.6
-  },
-  {
-   "query": "classifica di phoenix suns - golden state warriors",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 11
-  },
-  {
-   "query": "classifica di premier league",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 68
-  },
-  {
    "query": "classifica di psg racing strasburgo",
    "clic": 0,
    "impressioni": 1,
@@ -3188,25 +2901,11 @@
    "posizione": 62
   },
   {
-   "query": "classifica di racing club de lens - como 1907",
-   "clic": 0,
-   "impressioni": 72,
-   "ctr": 0,
-   "posizione": 10.2
-  },
-  {
    "query": "classifica di serie a",
    "clic": 0,
-   "impressioni": 146,
+   "impressioni": 77,
    "ctr": 0,
-   "posizione": 28
-  },
-  {
-   "query": "classifica di serie a calcio",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 43
+   "posizione": 29.8
   },
   {
    "query": "classifica di serie a di calcio maschile",
@@ -3221,13 +2920,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 43
-  },
-  {
-   "query": "classifica di serie a oggi",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 28
   },
   {
    "query": "classifica di serie z",
@@ -3272,13 +2964,6 @@
    "posizione": 30
   },
   {
-   "query": "classifica di venezia football club - como 1907",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 7
-  },
-  {
    "query": "classifica di villarreal real madrid",
    "clic": 0,
    "impressioni": 1,
@@ -3291,13 +2976,6 @@
    "impressioni": 3,
    "ctr": 0,
    "posizione": 35.7
-  },
-  {
-   "query": "classifica e",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 24
   },
   {
    "query": "classifica eredivisie 26/27",
@@ -3337,9 +3015,9 @@
   {
    "query": "classifica lega 1",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 7.8
+   "posizione": 8
   },
   {
    "query": "classifica liga one",
@@ -3405,34 +3083,6 @@
    "posizione": 61.8
   },
   {
-   "query": "classifica oggi",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 15
-  },
-  {
-   "query": "classifica pallacanestro serie a",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 85
-  },
-  {
-   "query": "classifica premier league",
-   "clic": 0,
-   "impressioni": 6,
-   "ctr": 0,
-   "posizione": 57.3
-  },
-  {
-   "query": "classifica seri",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 15
-  },
-  {
    "query": "classifica seria 1",
    "clic": 0,
    "impressioni": 2,
@@ -3447,46 +3097,32 @@
    "posizione": 37.5
   },
   {
-   "query": "classifica seria a aggiornata",
+   "query": "classifica serie",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 32
-  },
-  {
-   "query": "classifica serie",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 18.5
+   "posizione": 9
   },
   {
    "query": "classifica serie a",
    "clic": 0,
-   "impressioni": 2515,
+   "impressioni": 1352,
    "ctr": 0,
-   "posizione": 11.6
+   "posizione": 11.3
   },
   {
    "query": "classifica serie a aggiornata",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 24.5
+   "posizione": 40
   },
   {
    "query": "classifica serie a calcio",
    "clic": 0,
-   "impressioni": 8,
+   "impressioni": 3,
    "ctr": 0,
-   "posizione": 26.4
-  },
-  {
-   "query": "classifica serie a calcio italiano",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 56
+   "posizione": 32
   },
   {
    "query": "classifica serie a classifica serie a classifica serie a",
@@ -3498,23 +3134,16 @@
   {
    "query": "classifica serie a di calcio",
    "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 46
-  },
-  {
-   "query": "classifica serie a in tempo reale",
-   "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 44
+   "posizione": 45
   },
   {
    "query": "classifica serie a italia",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 33
+   "posizione": 36
   },
   {
    "query": "classifica serie a italiana",
@@ -3524,16 +3153,9 @@
    "posizione": 41
   },
   {
-   "query": "classifica serie a media inglese",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 37
-  },
-  {
    "query": "classifica serie a oggi",
    "clic": 0,
-   "impressioni": 1353,
+   "impressioni": 357,
    "ctr": 0,
    "posizione": 10.8
   },
@@ -3603,9 +3225,9 @@
   {
    "query": "classifica serie a tim",
    "clic": 0,
-   "impressioni": 6,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 28.8
+   "posizione": 27.5
   },
   {
    "query": "classifica serie aa",
@@ -3629,27 +3251,6 @@
    "posizione": 31
   },
   {
-   "query": "classifica sertie a",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 55
-  },
-  {
-   "query": "classifica squadre",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 66
-  },
-  {
-   "query": "classifica tennis femminile",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 59
-  },
-  {
    "query": "classifica totale serie a",
    "clic": 0,
    "impressioni": 1,
@@ -3657,25 +3258,18 @@
    "posizione": 22
   },
   {
-   "query": "classifica.",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 11
-  },
-  {
    "query": "classifiche",
    "clic": 0,
-   "impressioni": 24,
+   "impressioni": 14,
    "ctr": 0,
-   "posizione": 29.8
+   "posizione": 27.7
   },
   {
    "query": "classifiche calcio",
    "clic": 0,
-   "impressioni": 8,
+   "impressioni": 4,
    "ctr": 0,
-   "posizione": 51.1
+   "posizione": 50
   },
   {
    "query": "classifiche calcio italiano",
@@ -3683,20 +3277,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 55
-  },
-  {
-   "query": "classifiche calcio serie a",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 7
-  },
-  {
-   "query": "classifiche campionati italiani",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 63
   },
   {
    "query": "classifiche campionato calcio",
@@ -3713,46 +3293,11 @@
    "posizione": 61
   },
   {
-   "query": "classifiche seria a",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 55
-  },
-  {
    "query": "classifiche squadre",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 71
-  },
-  {
-   "query": "classifixa",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 21
-  },
-  {
-   "query": "classigica",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 11
-  },
-  {
-   "query": "classufica serie a",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 55
-  },
-  {
-   "query": "claßifica serie a",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 13
   },
   {
    "query": "cleveland cav",
@@ -3802,13 +3347,6 @@
    "impressioni": 2,
    "ctr": 0,
    "posizione": 48
-  },
-  {
-   "query": "clippers - kings",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 19.3
   },
   {
    "query": "clippers - raptors",
@@ -3909,20 +3447,6 @@
    "posizione": 26.5
   },
   {
-   "query": "com'è la classifica della serie a",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 13
-  },
-  {
-   "query": "come funziona l'autoesclusione se scommetto sugli esports?",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 11
-  },
-  {
    "query": "come funziona l'autoesclusione se scommetto sul basket?",
    "clic": 0,
    "impressioni": 1,
@@ -3942,13 +3466,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 73
-  },
-  {
-   "query": "como venezia pronostico",
-   "clic": 0,
-   "impressioni": 4,
-   "ctr": 0,
-   "posizione": 22
   },
   {
    "query": "confronta siti per lotterie online",
@@ -3981,9 +3498,9 @@
   {
    "query": "corinthians",
    "clic": 0,
-   "impressioni": 18,
+   "impressioni": 17,
    "ctr": 0,
-   "posizione": 13.7
+   "posizione": 13.6
   },
   {
    "query": "corinthinas",
@@ -4061,13 +3578,6 @@
    "impressioni": 3,
    "ctr": 0,
    "posizione": 16.7
-  },
-  {
-   "query": "crystal palace fc",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 46
   },
   {
    "query": "crystal palace hoffenheim pronostico",
@@ -4159,13 +3669,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 74
-  },
-  {
-   "query": "dallas mavericks san antonio spurs",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 93
   },
   {
    "query": "dalot",
@@ -4511,13 +4014,6 @@
    "posizione": 98.5
   },
   {
-   "query": "dove scommettere e giocare online legalmente in italia?",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
-  },
-  {
    "query": "drommel twente",
    "clic": 0,
    "impressioni": 1,
@@ -4651,13 +4147,6 @@
    "posizione": 64
   },
   {
-   "query": "elche betis",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 40
-  },
-  {
    "query": "elche calcio",
    "clic": 0,
    "impressioni": 1,
@@ -4684,20 +4173,6 @@
    "impressioni": 6,
    "ctr": 0,
    "posizione": 13.2
-  },
-  {
-   "query": "elversberg mainz",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 98
-  },
-  {
-   "query": "elversberg mainz pronostico",
-   "clic": 0,
-   "impressioni": 6,
-   "ctr": 0,
-   "posizione": 20.2
   },
   {
    "query": "emanuele pecorino",
@@ -4793,16 +4268,9 @@
   {
    "query": "estoril praia - casa pia",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 4,
    "ctr": 0,
-   "posizione": 12.2
-  },
-  {
-   "query": "estoril praia casa pia lisbona",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
+   "posizione": 11.5
   },
   {
    "query": "eta bastoni inter",
@@ -5029,13 +4497,6 @@
    "posizione": 32
   },
   {
-   "query": "feyenoord inter data",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
-  },
-  {
    "query": "feyenoord inter pronostico",
    "clic": 0,
    "impressioni": 2,
@@ -5132,13 +4593,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 89
-  },
-  {
-   "query": "formazioni clube do remo - botafogo",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 20
   },
   {
    "query": "formazioni flamengo - atlético mineiro",
@@ -5598,9 +5052,9 @@
   {
    "query": "giocatori atlanta hawks",
    "clic": 0,
-   "impressioni": 21,
+   "impressioni": 13,
    "ctr": 0,
-   "posizione": 24.8
+   "posizione": 27.4
   },
   {
    "query": "giocatori boston celtics",
@@ -5647,16 +5101,16 @@
   {
    "query": "giocatori golden state warriors",
    "clic": 0,
-   "impressioni": 25,
+   "impressioni": 23,
    "ctr": 0,
-   "posizione": 28.1
+   "posizione": 28.5
   },
   {
    "query": "giocatori hornets",
    "clic": 0,
-   "impressioni": 12,
+   "impressioni": 8,
    "ctr": 0,
-   "posizione": 21.6
+   "posizione": 22.1
   },
   {
    "query": "giocatori lakers",
@@ -5687,13 +5141,6 @@
    "posizione": 99
   },
   {
-   "query": "giocatori orlando magic",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 21
-  },
-  {
    "query": "giocatori pacers",
    "clic": 0,
    "impressioni": 1,
@@ -5703,9 +5150,9 @@
   {
    "query": "giocatori sacramento kings",
    "clic": 0,
-   "impressioni": 4,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 26
+   "posizione": 23.5
   },
   {
    "query": "giocatori sixers",
@@ -5906,9 +5353,9 @@
   {
    "query": "grizzlies",
    "clic": 0,
-   "impressioni": 15,
+   "impressioni": 14,
    "ctr": 0,
-   "posizione": 9.2
+   "posizione": 8.9
   },
   {
    "query": "grizzlies - jazz",
@@ -5930,13 +5377,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 34
-  },
-  {
-   "query": "gsw suns",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
   },
   {
    "query": "guido rodríguez",
@@ -6053,23 +5493,9 @@
   {
    "query": "hawks",
    "clic": 0,
-   "impressioni": 48,
+   "impressioni": 23,
    "ctr": 0,
-   "posizione": 9.1
-  },
-  {
-   "query": "hawks b",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 50
-  },
-  {
-   "query": "hawks cavs",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 79
+   "posizione": 8.2
   },
   {
    "query": "heat pacers",
@@ -6123,9 +5549,9 @@
   {
    "query": "hornets - heat",
    "clic": 0,
-   "impressioni": 11,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 17.7
+   "posizione": 19.5
   },
   {
    "query": "hornets - pistons",
@@ -7038,16 +6464,9 @@
    "posizione": 12
   },
   {
-   "query": "kings - grizzlies",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 17
-  },
-  {
    "query": "kings sacramento",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 1,
    "ctr": 0,
    "posizione": 10
   },
@@ -7187,9 +6606,9 @@
   {
    "query": "la classifica del campionato di serie a",
    "clic": 0,
-   "impressioni": 9,
+   "impressioni": 7,
    "ctr": 0,
-   "posizione": 12.2
+   "posizione": 12.4
   },
   {
    "query": "la classifica seria a",
@@ -7218,22 +6637,603 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 86
+  },
+  {
+   "query": "la lakers vs la clippers",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 42
+  },
+  {
+   "query": "la mesta",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 98
+  },
+  {
+   "query": "la rosa del barcellona",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 47.5
+  },
+  {
+   "query": "laimer",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 44
+  },
+  {
+   "query": "lakers",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 16
+  },
+  {
+   "query": "lakers basket",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 40
+  },
+  {
+   "query": "lakers vs raptors pronostico",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 12
+  },
+  {
+   "query": "lamine camara",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 86
+  },
+  {
+   "query": "landerson",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 11.5
+  },
+  {
+   "query": "larsen",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 57
+  },
+  {
+   "query": "lask slovan bratislava pronostico",
+   "clic": 0,
+   "impressioni": 3,
+   "ctr": 0,
+   "posizione": 15
+  },
+  {
+   "query": "lauberbach",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 41
+  },
+  {
+   "query": "laurentiè",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 61
+  },
+  {
+   "query": "lauri markkanen",
+   "clic": 0,
+   "impressioni": 9,
+   "ctr": 0,
+   "posizione": 10.3
+  },
+  {
+   "query": "lautaro díaz",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 14
+  },
+  {
+   "query": "lautaro gol serie a 26 27",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 9
+  },
+  {
+   "query": "lautaro martinez eta",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 34
+  },
+  {
+   "query": "lautaro martínez altezza",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 24
+  },
+  {
+   "query": "lazio squadra",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 58.5
+  },
+  {
+   "query": "le condizioni dei bonus snai sono trasparenti?",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 6
+  },
+  {
+   "query": "le informazioni su quote, bonus e giochi sono facili da trovare su snai?",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 2
+  },
+  {
+   "query": "le mans fc",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 65
+  },
+  {
+   "query": "le promozioni sulle scommesse sportive snai sono competitive?",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 6.5
+  },
+  {
+   "query": "leali portiere",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 34
+  },
+  {
+   "query": "lecce bologna pronostico",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 50
+  },
+  {
+   "query": "lecomte",
+   "clic": 0,
+   "impressioni": 4,
+   "ctr": 0,
+   "posizione": 67
+  },
+  {
+   "query": "lee kang-in",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 68
+  },
+  {
+   "query": "lega francese classifica",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 79
+  },
+  {
+   "query": "leite",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 87
+  },
+  {
+   "query": "lenglet",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 35
+  },
+  {
+   "query": "lennon miller",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 97
+  },
+  {
+   "query": "leo sauer",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 98
+  },
+  {
+   "query": "leonel pérez",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 12
+  },
+  {
+   "query": "lequincio zeefuik",
+   "clic": 0,
+   "impressioni": 10,
+   "ctr": 0,
+   "posizione": 12.1
+  },
+  {
+   "query": "levante atleti",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 9
+  },
+  {
+   "query": "levi smans",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 12
+  },
+  {
+   "query": "lewis o'brien",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 13
+  },
+  {
+   "query": "liamillar",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 7
+  },
+  {
+   "query": "liga 1 classifica",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 39.5
+  },
+  {
+   "query": "ligue 1 classifica",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 11
+  },
+  {
+   "query": "ligue 1 classifica marcatori",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 38.5
+  },
+  {
+   "query": "lika modric",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 56
+  },
+  {
+   "query": "lindelöf",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 76
+  },
+  {
+   "query": "lipsia manchester city pronostico",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 29
+  },
+  {
+   "query": "livakovic",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 40
+  },
+  {
+   "query": "lontani",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 47
+  },
+  {
+   "query": "lopez brook",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 38
+  },
+  {
+   "query": "lorent tolaj",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 12.5
+  },
+  {
+   "query": "lorenzo anghelè",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 97
+  },
+  {
+   "query": "lorenzo de silvestri",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 100
+  },
+  {
+   "query": "lorenzo pellegrini età",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 41
+  },
+  {
+   "query": "lorient brest pronostico",
+   "clic": 0,
+   "impressioni": 4,
+   "ctr": 0,
+   "posizione": 25.5
+  },
+  {
+   "query": "lorient paris",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 97
+  },
+  {
+   "query": "los angeles clippers",
+   "clic": 0,
+   "impressioni": 29,
+   "ctr": 0,
+   "posizione": 11.3
+  },
+  {
+   "query": "los angeles lakers",
+   "clic": 0,
+   "impressioni": 3,
+   "ctr": 0,
+   "posizione": 30.3
+  },
+  {
+   "query": "los angeles lakers giocatori",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 20
+  },
+  {
+   "query": "luan sao paulo",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 9
+  },
+  {
+   "query": "luca pellegrini",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 49
+  },
+  {
+   "query": "luca williams barnett",
+   "clic": 0,
+   "impressioni": 7,
+   "ctr": 0,
+   "posizione": 11.6
+  },
+  {
+   "query": "lucas da cunha",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 14
+  },
+  {
+   "query": "lucas furtado",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 12
+  },
+  {
+   "query": "lucas paquetá",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 46
+  },
+  {
+   "query": "lucas perri",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 12.5
+  },
+  {
+   "query": "lucien agoume",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 49
+  },
+  {
+   "query": "lucio calciatore",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 50
+  },
+  {
+   "query": "lucá williams-barnett",
+   "clic": 0,
+   "impressioni": 14,
+   "ctr": 0,
+   "posizione": 10
+  },
+  {
+   "query": "luigi cuppone",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 14
+  },
+  {
+   "query": "luis fernando",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 35
+  },
+  {
+   "query": "luiz araújo",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 31
+  },
+  {
+   "query": "luiz gustavo",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 12
+  },
+  {
+   "query": "luka modric",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 77
+  },
+  {
+   "query": "luka topalovic",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 49
+  },
+  {
+   "query": "luke kornet",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 21
+  },
+  {
+   "query": "lukeba",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 1
+  },
+  {
+   "query": "luuk brouwers",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 13.5
+  },
+  {
+   "query": "lyon foot",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 49
+  },
+  {
+   "query": "m sanson",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 59
+  },
+  {
+   "query": "m'bala nzola",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 94
+  },
+  {
+   "query": "maddison",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 41
+  },
+  {
+   "query": "madjo aston villa",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 39
+  },
+  {
+   "query": "mads bidstrup",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 13
+  },
+  {
+   "query": "magic knicks",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 9
+  },
+  {
+   "query": "mainz leverkusen",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 13
   }
  ],
  "pagine": [
   {
    "page": "https://www.quotaguru.it/",
-   "clic": 8,
-   "impressioni": 16,
-   "ctr": 0.5,
-   "posizione": 2.1
+   "clic": 25,
+   "impressioni": 35,
+   "ctr": 0.7143,
+   "posizione": 1.7
   },
   {
    "page": "http://www.quotaguru.it/",
-   "clic": 5,
-   "impressioni": 7,
-   "ctr": 0.7143,
-   "posizione": 1.9
+   "clic": 4,
+   "impressioni": 4,
+   "ctr": 1,
+   "posizione": 1.8
   },
   {
    "page": "https://www.quotaguru.it/calcio/serie-a/giornata/11/",
@@ -7278,34 +7278,6 @@
    "posizione": 6.5
   },
   {
-   "page": "http://quotaguru.it/",
-   "clic": 2,
-   "impressioni": 3,
-   "ctr": 0.6667,
-   "posizione": 1.3
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/heat-mavericks-2026-10-27",
-   "clic": 2,
-   "impressioni": 18,
-   "ctr": 0.1111,
-   "posizione": 7.9
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/hornets-wizards-2026-10-27/",
-   "clic": 2,
-   "impressioni": 16,
-   "ctr": 0.125,
-   "posizione": 8.4
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/pelicans-kings-2026-10-30/",
-   "clic": 2,
-   "impressioni": 8,
-   "ctr": 0.25,
-   "posizione": 9.6
-  },
-  {
    "page": "https://www.quotaguru.it/calcio/giocatori/romano-floriani-mussolini-342651/",
    "clic": 2,
    "impressioni": 5,
@@ -7322,16 +7294,9 @@
   {
    "page": "https://www.quotaguru.it/calcio/ligue-1/strasbourg-auxerre-2026-11-01/",
    "clic": 2,
-   "impressioni": 8,
-   "ctr": 0.25,
-   "posizione": 21.4
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/primeira-liga/braga-famalicao-2026-11-01/",
-   "clic": 2,
-   "impressioni": 19,
-   "ctr": 0.1053,
-   "posizione": 15.1
+   "impressioni": 7,
+   "ctr": 0.2857,
+   "posizione": 22.9
   },
   {
    "page": "https://www.quotaguru.it/pronostici/conference-league/atalanta-kairat-almaty/",
@@ -7383,53 +7348,18 @@
    "posizione": 6.4
   },
   {
+   "page": "http://quotaguru.it/",
+   "clic": 1,
+   "impressioni": 2,
+   "ctr": 0.5,
+   "posizione": 1.5
+  },
+  {
    "page": "https://www.quotaguru.it/basket/nba/76ers-bulls-2026-11-03",
    "clic": 1,
    "impressioni": 6,
    "ctr": 0.1667,
    "posizione": 10.7
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/cavaliers-wizards-2026-10-29/",
-   "clic": 1,
-   "impressioni": 3,
-   "ctr": 0.3333,
-   "posizione": 9.7
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/celtics-bulls-2026-10-31",
-   "clic": 1,
-   "impressioni": 19,
-   "ctr": 0.0526,
-   "posizione": 7.2
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/heat-mavericks-2026-10-27/",
-   "clic": 1,
-   "impressioni": 8,
-   "ctr": 0.125,
-   "posizione": 7.6
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/jazz-grizzlies-2026-10-27",
-   "clic": 1,
-   "impressioni": 4,
-   "ctr": 0.25,
-   "posizione": 6.8
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/jazz-grizzlies-2026-10-27/",
-   "clic": 1,
-   "impressioni": 2,
-   "ctr": 0.5,
-   "posizione": 9.5
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/jazz-spurs-2026-10-29/",
-   "clic": 1,
-   "impressioni": 6,
-   "ctr": 0.1667,
-   "posizione": 8.3
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/pacers-nets-2026-11-01/",
@@ -7441,30 +7371,23 @@
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/kings/",
    "clic": 1,
-   "impressioni": 30,
-   "ctr": 0.0333,
-   "posizione": 18.2
+   "impressioni": 18,
+   "ctr": 0.0556,
+   "posizione": 21.6
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/warriors/",
    "clic": 1,
-   "impressioni": 58,
-   "ctr": 0.0172,
-   "posizione": 30.1
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/trail-blazers-grizzlies-2026-10-30/",
-   "clic": 1,
-   "impressioni": 12,
-   "ctr": 0.0833,
-   "posizione": 8
+   "impressioni": 55,
+   "ctr": 0.0182,
+   "posizione": 30.4
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/warriors-clippers-2026-11-02/",
    "clic": 1,
-   "impressioni": 6,
-   "ctr": 0.1667,
-   "posizione": 6
+   "impressioni": 5,
+   "ctr": 0.2,
+   "posizione": 6.4
   },
   {
    "page": "https://www.quotaguru.it/calcio/",
@@ -7495,13 +7418,6 @@
    "posizione": 11.8
   },
   {
-   "page": "https://www.quotaguru.it/calcio/champions-league/feyenoord-inter-2026-11-03/",
-   "clic": 1,
-   "impressioni": 9,
-   "ctr": 0.1111,
-   "posizione": 6.4
-  },
-  {
    "page": "https://www.quotaguru.it/calcio/champions-league/rb-leipzig-man-city-2026-11-04/",
    "clic": 1,
    "impressioni": 99,
@@ -7518,9 +7434,9 @@
   {
    "page": "https://www.quotaguru.it/calcio/champions-league/villarreal-psg-2026-11-03/",
    "clic": 1,
-   "impressioni": 29,
-   "ctr": 0.0345,
-   "posizione": 23.4
+   "impressioni": 28,
+   "ctr": 0.0357,
+   "posizione": 24
   },
   {
    "page": "https://www.quotaguru.it/calcio/conference-league/statistiche-corner-cartellini/",
@@ -7565,13 +7481,6 @@
    "posizione": 12.5
   },
   {
-   "page": "https://www.quotaguru.it/calcio/liga/real-betis-malaga-2026-10-31/",
-   "clic": 1,
-   "impressioni": 15,
-   "ctr": 0.0667,
-   "posizione": 23.1
-  },
-  {
    "page": "https://www.quotaguru.it/calcio/ligue-1/toulouse-strasbourg-2026-11-06/",
    "clic": 1,
    "impressioni": 2,
@@ -7579,18 +7488,11 @@
    "posizione": 33
   },
   {
-   "page": "https://www.quotaguru.it/calcio/primeira-liga/porto-estoril-praia-2026-10-31/",
-   "clic": 1,
-   "impressioni": 54,
-   "ctr": 0.0185,
-   "posizione": 14.7
-  },
-  {
    "page": "https://www.quotaguru.it/calcio/serie-a/inter-como-1907-2026-11-08/",
    "clic": 1,
-   "impressioni": 12,
-   "ctr": 0.0833,
-   "posizione": 7
+   "impressioni": 11,
+   "ctr": 0.0909,
+   "posizione": 6.7
   },
   {
    "page": "https://www.quotaguru.it/calcio/serie-a/monza-atalanta-2026-11-08/",
@@ -7826,16 +7728,16 @@
   {
    "page": "https://www.quotaguru.it/basket",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 89
+   "posizione": 80
   },
   {
    "page": "https://www.quotaguru.it/basket/",
    "clic": 0,
-   "impressioni": 8,
+   "impressioni": 7,
    "ctr": 0,
-   "posizione": 53.5
+   "posizione": 57.7
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/76ers-bulls-2026-11-03/",
@@ -7854,93 +7756,23 @@
   {
    "page": "https://www.quotaguru.it/basket/nba/76ers-knicks-2026-10-31",
    "clic": 0,
-   "impressioni": 20,
-   "ctr": 0,
-   "posizione": 7.7
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/76ers-pistons-2026-10-26",
-   "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 16
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/76ers-pistons-2026-10-26/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 14.5
+   "posizione": 1
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/bucks-cavaliers-2026-11-01/",
    "clic": 0,
-   "impressioni": 10,
+   "impressioni": 8,
    "ctr": 0,
-   "posizione": 10.1
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/bucks-celtics-2026-11-09/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 3
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/bucks-pacers-2026-10-27/",
-   "clic": 0,
-   "impressioni": 7,
-   "ctr": 0,
-   "posizione": 9
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/bucks-raptors-2026-11-07",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 8.5
+   "posizione": 11.6
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/bucks-raptors-2026-11-07/",
    "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 8
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/bucks-rockets-2026-10-29/",
-   "clic": 0,
-   "impressioni": 4,
-   "ctr": 0,
-   "posizione": 11.3
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/bulls-knicks-2026-10-29/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 15.5
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/bulls-wizards-2026-10-25",
-   "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 4
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/cavaliers-76ers-2026-11-07",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/cavaliers-nets-2026-10-25/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
+   "posizione": 15
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/cavaliers-thunder-2026-11-03",
@@ -7957,53 +7789,11 @@
    "posizione": 10.7
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/cavaliers-timberwolves-2026-10-27/",
-   "clic": 0,
-   "impressioni": 4,
-   "ctr": 0,
-   "posizione": 10.3
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/celtics-bulls-2026-10-31/",
-   "clic": 0,
-   "impressioni": 4,
-   "ctr": 0,
-   "posizione": 9.3
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/celtics-nets-2026-10-28/",
-   "clic": 0,
-   "impressioni": 4,
-   "ctr": 0,
-   "posizione": 8.3
-  },
-  {
    "page": "https://www.quotaguru.it/basket/nba/clippers-heat-2026-11-05/",
    "clic": 0,
    "impressioni": 10,
    "ctr": 0,
    "posizione": 6.3
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/clippers-kings-2026-10-22",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 19.3
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/clippers-lakers-2026-10-29",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 7.5
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/clippers-lakers-2026-10-29/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 7
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/clippers-pelicans-2026-11-09/",
@@ -8468,27 +8258,6 @@
    "posizione": 8
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/hawks-cavaliers-2026-10-30/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 51
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/hawks-heat-2026-10-29/",
-   "clic": 0,
-   "impressioni": 6,
-   "ctr": 0,
-   "posizione": 6.7
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/hawks-lakers-2026-11-10/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 6
-  },
-  {
    "page": "https://www.quotaguru.it/basket/nba/hawks-nets-2026-11-08/",
    "clic": 0,
    "impressioni": 1,
@@ -8496,28 +8265,7 @@
    "posizione": 8
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/hawks-rockets-2026-10-25",
-   "clic": 0,
-   "impressioni": 4,
-   "ctr": 0,
-   "posizione": 14
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/hawks-rockets-2026-10-25/",
-   "clic": 0,
-   "impressioni": 4,
-   "ctr": 0,
-   "posizione": 12
-  },
-  {
    "page": "https://www.quotaguru.it/basket/nba/hawks-wizards-2026-11-07",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/heat-pacers-2026-10-31",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
@@ -8531,32 +8279,18 @@
    "posizione": 47.5
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/hornets-76ers-2026-10-31/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 9
-  },
-  {
    "page": "https://www.quotaguru.it/basket/nba/hornets-heat-2026-10-25/",
    "clic": 0,
-   "impressioni": 12,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 19.3
+   "posizione": 19.5
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/hornets-pistons-2026-11-03",
    "clic": 0,
-   "impressioni": 6,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 7.8
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/jazz-lakers-2026-10-25",
-   "clic": 0,
-   "impressioni": 6,
-   "ctr": 0,
-   "posizione": 5.2
+   "posizione": 9
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/jazz-lakers-2026-10-25/",
@@ -8566,18 +8300,18 @@
    "posizione": 4
   },
   {
+   "page": "https://www.quotaguru.it/basket/nba/jazz-spurs-2026-10-29/",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 9
+  },
+  {
    "page": "https://www.quotaguru.it/basket/nba/jazz-trail-blazers-2026-10-31/",
    "clic": 0,
    "impressioni": 10,
    "ctr": 0,
    "posizione": 10.3
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/kings-grizzlies-2026-10-26/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 12.5
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/kings-lakers-2026-11-05/",
@@ -8594,67 +8328,32 @@
    "posizione": 47
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/kings-spurs-2026-11-07/",
+   "page": "https://www.quotaguru.it/basket/nba/knicks-76ers-2026-10-21/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 11
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/knicks-76ers-2026-10-21/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 8
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/knicks-bulls-2026-11-05",
-   "clic": 0,
-   "impressioni": 8,
-   "ctr": 0,
-   "posizione": 10.9
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/knicks-magic-2026-10-26/",
-   "clic": 0,
-   "impressioni": 22,
-   "ctr": 0,
-   "posizione": 10.2
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/knicks-pistons-2026-10-28",
-   "clic": 0,
-   "impressioni": 11,
-   "ctr": 0,
-   "posizione": 9.5
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/knicks-pistons-2026-10-28/",
-   "clic": 0,
-   "impressioni": 12,
-   "ctr": 0,
-   "posizione": 11.3
+   "posizione": 10
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/lakers-heat-2026-11-03/",
    "clic": 0,
-   "impressioni": 14,
+   "impressioni": 13,
    "ctr": 0,
-   "posizione": 8.6
+   "posizione": 9
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/lakers-trail-blazers-2026-10-28/",
    "clic": 0,
-   "impressioni": 10,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 7.2
+   "posizione": 5
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/lakers-trail-blazers-2026-11-07/",
    "clic": 0,
-   "impressioni": 7,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 6.1
+   "posizione": 5
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/lakers-warriors-2026-10-22",
@@ -8692,67 +8391,11 @@
    "posizione": 37
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/mavericks-spurs-2026-10-25",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 93
-  },
-  {
    "page": "https://www.quotaguru.it/basket/nba/mavericks-spurs-2026-10-25/",
    "clic": 0,
    "impressioni": 4,
    "ctr": 0,
    "posizione": 28.3
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/mavericks-thunder-2026-10-29/",
-   "clic": 0,
-   "impressioni": 8,
-   "ctr": 0,
-   "posizione": 13.8
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/nets-hornets-2026-10-22/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 48
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/nets-pistons-2026-10-31",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 1.5
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/nuggets-pelicans-2026-10-25",
-   "clic": 0,
-   "impressioni": 11,
-   "ctr": 0,
-   "posizione": 11.5
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/nuggets-pelicans-2026-10-25/",
-   "clic": 0,
-   "impressioni": 6,
-   "ctr": 0,
-   "posizione": 14.8
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/nuggets-warriors-2026-10-27/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 9.5
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/pacers-76ers-2026-10-29/",
-   "clic": 0,
-   "impressioni": 9,
-   "ctr": 0,
-   "posizione": 7.4
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/pacers-nuggets-2026-11-07/",
@@ -8769,13 +8412,6 @@
    "posizione": 12.8
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/pelicans-kings-2026-10-30",
-   "clic": 0,
-   "impressioni": 8,
-   "ctr": 0,
-   "posizione": 11.4
-  },
-  {
    "page": "https://www.quotaguru.it/basket/nba/pelicans-nets-2026-11-12/",
    "clic": 0,
    "impressioni": 1,
@@ -8783,18 +8419,11 @@
    "posizione": 4
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/pelicans-nuggets-2026-10-29/",
-   "clic": 0,
-   "impressioni": 5,
-   "ctr": 0,
-   "posizione": 9.2
-  },
-  {
    "page": "https://www.quotaguru.it/basket/nba/pistons-76ers-2026-11-05/",
    "clic": 0,
-   "impressioni": 11,
+   "impressioni": 10,
    "ctr": 0,
-   "posizione": 9.1
+   "posizione": 9.3
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/pistons-celtics-2026-10-20/",
@@ -8802,13 +8431,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 28
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/pistons-hornets-2026-10-29/",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 10
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/pistons-lakers-2026-11-09/",
@@ -8825,25 +8447,11 @@
    "posizione": 10
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/raptors-magic-2026-10-29/",
-   "clic": 0,
-   "impressioni": 6,
-   "ctr": 0,
-   "posizione": 9
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/raptors-magic-2026-10-31/",
-   "clic": 0,
-   "impressioni": 4,
-   "ctr": 0,
-   "posizione": 6
-  },
-  {
    "page": "https://www.quotaguru.it/basket/nba/risultati/",
    "clic": 0,
-   "impressioni": 25,
+   "impressioni": 11,
    "ctr": 0,
-   "posizione": 33.4
+   "posizione": 39.5
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/risultati/2026-11/",
@@ -8860,32 +8468,11 @@
    "posizione": 10
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/rockets-mavericks-2026-10-22",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 6
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/rockets-mavericks-2026-10-22/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 4
-  },
-  {
    "page": "https://www.quotaguru.it/basket/nba/rockets-timberwolves-2026-11-05/",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 4,
    "ctr": 0,
-   "posizione": 11.6
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/spurs-jazz-2026-11-03/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 7
+   "posizione": 14.3
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/spurs-kings-2026-10-28",
@@ -8893,13 +8480,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 4
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/spurs-kings-2026-10-28/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 12
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/spurs-mavericks-2026-11-05/",
@@ -8916,13 +8496,6 @@
    "posizione": 33.8
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/squadre/",
-   "clic": 0,
-   "impressioni": 5,
-   "ctr": 0,
-   "posizione": 45.6
-  },
-  {
    "page": "https://www.quotaguru.it/basket/nba/squadre/76ers/",
    "clic": 0,
    "impressioni": 36,
@@ -8932,9 +8505,9 @@
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/bucks/",
    "clic": 0,
-   "impressioni": 14,
+   "impressioni": 12,
    "ctr": 0,
-   "posizione": 48.9
+   "posizione": 55.5
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/bulls/",
@@ -8953,9 +8526,9 @@
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/celtics/",
    "clic": 0,
-   "impressioni": 13,
+   "impressioni": 11,
    "ctr": 0,
-   "posizione": 50
+   "posizione": 57.5
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/clippers/",
@@ -8967,16 +8540,16 @@
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/grizzlies/",
    "clic": 0,
-   "impressioni": 39,
+   "impressioni": 37,
    "ctr": 0,
-   "posizione": 13.1
+   "posizione": 13
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/hawks/",
    "clic": 0,
-   "impressioni": 83,
+   "impressioni": 42,
    "ctr": 0,
-   "posizione": 16.1
+   "posizione": 16
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/heat/",
@@ -8988,9 +8561,9 @@
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/hornets/",
    "clic": 0,
-   "impressioni": 20,
+   "impressioni": 16,
    "ctr": 0,
-   "posizione": 39.9
+   "posizione": 44.8
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/knicks/",
@@ -9007,25 +8580,11 @@
    "posizione": 38
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/squadre/magic/",
-   "clic": 0,
-   "impressioni": 13,
-   "ctr": 0,
-   "posizione": 26.4
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/squadre/nets/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 28
-  },
-  {
    "page": "https://www.quotaguru.it/basket/nba/squadre/nuggets/",
    "clic": 0,
-   "impressioni": 44,
+   "impressioni": 43,
    "ctr": 0,
-   "posizione": 21.4
+   "posizione": 21.2
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/pacers/",
@@ -9037,16 +8596,16 @@
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/pelicans/",
    "clic": 0,
-   "impressioni": 26,
+   "impressioni": 7,
    "ctr": 0,
-   "posizione": 17.3
+   "posizione": 32.3
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/pistons/",
    "clic": 0,
-   "impressioni": 36,
+   "impressioni": 35,
    "ctr": 0,
-   "posizione": 16.8
+   "posizione": 16.9
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/spurs/",
@@ -9079,9 +8638,9 @@
   {
    "page": "https://www.quotaguru.it/basket/nba/squadre/wizards/",
    "clic": 0,
-   "impressioni": 32,
+   "impressioni": 13,
    "ctr": 0,
-   "posizione": 36.6
+   "posizione": 48.3
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/suns-clippers-2026-11-11/",
@@ -9089,20 +8648,6 @@
    "impressioni": 3,
    "ctr": 0,
    "posizione": 46.7
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/suns-warriors-2026-10-25",
-   "clic": 0,
-   "impressioni": 14,
-   "ctr": 0,
-   "posizione": 14
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/suns-warriors-2026-10-25/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 11
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/thunder-cavaliers-2026-11-05/",
@@ -9114,23 +8659,9 @@
   {
    "page": "https://www.quotaguru.it/basket/nba/thunder-nuggets-2026-10-23/",
    "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 34.7
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/thunder-suns-2026-10-27",
-   "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 9
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/thunder-suns-2026-10-27/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 11
+   "posizione": 56
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/thunder-wizards-2026-11-08/",
@@ -9140,18 +8671,11 @@
    "posizione": 10
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/timberwolves-bucks-2026-11-03/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
-  },
-  {
    "page": "https://www.quotaguru.it/basket/nba/timberwolves-clippers-2026-10-31",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 7.8
+   "posizione": 6.5
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/timberwolves-mavericks-2026-11-13/",
@@ -9161,13 +8685,6 @@
    "posizione": 21.5
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/timberwolves-raptors-2026-10-26/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
-  },
-  {
    "page": "https://www.quotaguru.it/basket/nba/timberwolves-trail-blazers-2026-11-18/",
    "clic": 0,
    "impressioni": 1,
@@ -9175,32 +8692,11 @@
    "posizione": 29
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/timberwolves-warriors-2026-10-29/",
+   "page": "https://www.quotaguru.it/basket/nba/trail-blazers-spurs-2026-11-08/",
    "clic": 0,
    "impressioni": 2,
    "ctr": 0,
-   "posizione": 6
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/trail-blazers-spurs-2026-11-08/",
-   "clic": 0,
-   "impressioni": 6,
-   "ctr": 0,
-   "posizione": 38.5
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/trail-blazers-suns-2026-10-22",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 17
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/trail-blazers-suns-2026-10-22/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 12
+   "posizione": 43
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/trail-blazers-thunder-2026-11-12/",
@@ -9219,16 +8715,16 @@
   {
    "page": "https://www.quotaguru.it/basket/nba/warriors-lakers-2026-10-31",
    "clic": 0,
-   "impressioni": 18,
+   "impressioni": 7,
    "ctr": 0,
-   "posizione": 4.7
+   "posizione": 4.6
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/wizards-bucks-2026-10-22",
    "clic": 0,
-   "impressioni": 4,
+   "impressioni": 3,
    "ctr": 0,
-   "posizione": 35
+   "posizione": 43.7
   },
   {
    "page": "https://www.quotaguru.it/basket/nba/wizards-hawks-2026-11-05",
@@ -9238,25 +8734,11 @@
    "posizione": 11.5
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/wizards-hornets-2026-10-31/",
-   "clic": 0,
-   "impressioni": 6,
-   "ctr": 0,
-   "posizione": 11.3
-  },
-  {
    "page": "https://www.quotaguru.it/basket/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 13,
+   "impressioni": 4,
    "ctr": 0,
-   "posizione": 19.2
-  },
-  {
-   "page": "https://www.quotaguru.it/bonus",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 2
+   "posizione": 11.3
   },
   {
    "page": "https://www.quotaguru.it/bonus/admiralbet-casino/",
@@ -9308,13 +8790,6 @@
    "posizione": 5
   },
   {
-   "page": "https://www.quotaguru.it/calcio/brasileirao/botafogo-vasco-da-gama-2026-10-08/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 3
-  },
-  {
    "page": "https://www.quotaguru.it/calcio/brasileirao/bragantino-santos-2026-11-03/",
    "clic": 0,
    "impressioni": 2,
@@ -9327,13 +8802,6 @@
    "impressioni": 5,
    "ctr": 0,
    "posizione": 73.6
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/brasileirao/clube-do-remo-botafogo-2026-10-29/",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 14
   },
   {
    "page": "https://www.quotaguru.it/calcio/brasileirao/coritiba-vitoria-2026-10-31/",
@@ -9350,25 +8818,11 @@
    "posizione": 8
   },
   {
-   "page": "https://www.quotaguru.it/calcio/brasileirao/flamengo-gremio-2026-11-04/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
-  },
-  {
    "page": "https://www.quotaguru.it/calcio/brasileirao/giornata/33/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 3
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/brasileirao/gremio-paranaense-2026-10-30/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 8
   },
   {
    "page": "https://www.quotaguru.it/calcio/brasileirao/internacional-coritiba-2026-11-04/",
@@ -9401,9 +8855,9 @@
   {
    "page": "https://www.quotaguru.it/calcio/brasileirao/risultati/",
    "clic": 0,
-   "impressioni": 6,
+   "impressioni": 3,
    "ctr": 0,
-   "posizione": 38.5
+   "posizione": 33.7
   },
   {
    "page": "https://www.quotaguru.it/calcio/brasileirao/sao-paulo-vasco-da-gama-2026-10-18/",
@@ -9411,13 +8865,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 10
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/bundesliga/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 85.5
   },
   {
    "page": "https://www.quotaguru.it/calcio/bundesliga/augsburg-freiburg-2026-10-31/",
@@ -9439,13 +8886,6 @@
    "impressioni": 116,
    "ctr": 0,
    "posizione": 15.3
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/bundesliga/elversberg-mainz-2026-10-30/",
-   "clic": 0,
-   "impressioni": 16,
-   "ctr": 0,
-   "posizione": 26.5
   },
   {
    "page": "https://www.quotaguru.it/calcio/bundesliga/giornata/8/",
@@ -9471,9 +8911,9 @@
   {
    "page": "https://www.quotaguru.it/calcio/bundesliga/mainz-bremen-2026-10-24/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 11.5
+   "posizione": 11
   },
   {
    "page": "https://www.quotaguru.it/calcio/bundesliga/mainz-leverkusen-2026-10-10/",
@@ -9504,13 +8944,6 @@
    "posizione": 8
   },
   {
-   "page": "https://www.quotaguru.it/calcio/champions-league/atleti-bayern-2026-11-03/",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 7
-  },
-  {
    "page": "https://www.quotaguru.it/calcio/champions-league/barca-aston-villa-2026-11-03/",
    "clic": 0,
    "impressioni": 2,
@@ -9527,9 +8960,9 @@
   {
    "page": "https://www.quotaguru.it/calcio/champions-league/classifica/",
    "clic": 0,
-   "impressioni": 14,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 55.9
+   "posizione": 89
   },
   {
    "page": "https://www.quotaguru.it/calcio/champions-league/como-1907-man-united-2026-10-21/",
@@ -9548,9 +8981,9 @@
   {
    "page": "https://www.quotaguru.it/calcio/champions-league/giornata/4/",
    "clic": 0,
-   "impressioni": 10,
+   "impressioni": 9,
    "ctr": 0,
-   "posizione": 6.2
+   "posizione": 5.8
   },
   {
    "page": "https://www.quotaguru.it/calcio/champions-league/inter-club-brugge-2026-10-13/",
@@ -9581,18 +9014,11 @@
    "posizione": 34.8
   },
   {
-   "page": "https://www.quotaguru.it/calcio/champions-league/napoli-bod-glimt-2026-10-20/",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 7.3
-  },
-  {
    "page": "https://www.quotaguru.it/calcio/champions-league/porto-napoli-2026-11-04/",
    "clic": 0,
-   "impressioni": 70,
+   "impressioni": 53,
    "ctr": 0,
-   "posizione": 22.8
+   "posizione": 27.4
   },
   {
    "page": "https://www.quotaguru.it/calcio/champions-league/psg-barcelona-2026-10-20/",
@@ -9611,23 +9037,23 @@
   {
    "page": "https://www.quotaguru.it/calcio/champions-league/rc-lens-como-1907-2026-11-04/",
    "clic": 0,
-   "impressioni": 88,
+   "impressioni": 6,
    "ctr": 0,
-   "posizione": 10.2
+   "posizione": 13.7
   },
   {
    "page": "https://www.quotaguru.it/calcio/champions-league/real-betis-feyenoord-2026-10-21/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 8
+   "posizione": 10
   },
   {
    "page": "https://www.quotaguru.it/calcio/champions-league/risultati/",
    "clic": 0,
-   "impressioni": 96,
+   "impressioni": 90,
    "ctr": 0,
-   "posizione": 24.3
+   "posizione": 22
   },
   {
    "page": "https://www.quotaguru.it/calcio/champions-league/roma-real-madrid-2026-10-14/",
@@ -9639,16 +9065,9 @@
   {
    "page": "https://www.quotaguru.it/calcio/champions-league/roma-sl-bratislava-2026-10-20/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 9.5
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/champions-league/sabah-fk-dortmund-2026-10-20/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 7
+   "posizione": 12
   },
   {
    "page": "https://www.quotaguru.it/calcio/champions-league/shaktar-sporting-cp-2026-11-03/",
@@ -9737,9 +9156,9 @@
   {
    "page": "https://www.quotaguru.it/calcio/championship/millwall-derby-county-2026-10-31/",
    "clic": 0,
-   "impressioni": 3,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 16.3
+   "posizione": 20
   },
   {
    "page": "https://www.quotaguru.it/calcio/championship/norwich-watford-2026-10-31/",
@@ -9768,13 +9187,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 10
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/championship/southampton-qpr-2026-10-31/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 19
   },
   {
    "page": "https://www.quotaguru.it/calcio/championship/watford-lincoln-city-2026-11-03/",
@@ -9891,9 +9303,9 @@
   {
    "page": "https://www.quotaguru.it/calcio/eredivisie/den-haag-heerenveen-2026-10-24/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 6
+   "posizione": 5
   },
   {
    "page": "https://www.quotaguru.it/calcio/eredivisie/excelsior-twente-2026-11-01/",
@@ -9968,7 +9380,7 @@
   {
    "page": "https://www.quotaguru.it/calcio/eredivisie/telstar-utrecht-2026-11-01/",
    "clic": 0,
-   "impressioni": 6,
+   "impressioni": 5,
    "ctr": 0,
    "posizione": 11
   },
@@ -11977,9 +11389,9 @@
   {
    "page": "https://www.quotaguru.it/calcio/giocatori/filip-ugrinic-48465/",
    "clic": 0,
-   "impressioni": 1,
+   "impressioni": 7,
    "ctr": 0,
-   "posizione": 3
+   "posizione": 1.3
   },
   {
    "page": "https://www.quotaguru.it/calcio/giocatori/filippo-costa-30854/",
@@ -13580,9 +12992,9 @@
   {
    "page": "https://www.quotaguru.it/calcio/giocatori/konstantinos-tsimikas-1600/",
    "clic": 0,
-   "impressioni": 1,
+   "impressioni": 7,
    "ctr": 0,
-   "posizione": 5
+   "posizione": 1.7
   },
   {
    "page": "https://www.quotaguru.it/calcio/giocatori/konstantinos-tzolakis-1591/",
@@ -14220,32 +13632,604 @@
    "impressioni": 2,
    "ctr": 0,
    "posizione": 49
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marc-pubill-295793/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 100
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marco-friedl-25314/",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 25
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marco-grull-7073/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 10
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marco-moreno-162138/",
+   "clic": 0,
+   "impressioni": 5,
+   "ctr": 0,
+   "posizione": 13.4
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marco-nasti-345467/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 54
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marco-rente-90957/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 13
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marcos-alonso-2278/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 47
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marcos-leonardo-267771/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 41
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marcus-holmgren-pedersen-39362/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 75
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marcus-linday-310037/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 14
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mariano-diaz-mejia-760/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 18
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marin-pongracic-1084/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 1
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mario-gotze-16/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 87
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mario-pasalic-2763/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 18
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mark-mckenzie-50735/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 8
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marko-milovanovic-312650/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 9
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marli-salmon-482903/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 7
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marlon-77923/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 28
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/maroan-sannadi-287680/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 47
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/martin-degaard-37127/",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 68.5
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/martin-s-nder-frese-15909/",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 89.5
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/martin-tejon-348326/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 12
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/martin-zubimendi-47315/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 50
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/marvin-young-405379/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 12
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matchoi-djalo-129794/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 14
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matej-jurasek-180305/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 13
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mateo-chavez-garcia-390002/",
+   "clic": 0,
+   "impressioni": 23,
+   "ctr": 0,
+   "posizione": 13.6
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mateo-pellegrino-292172/",
+   "clic": 0,
+   "impressioni": 5,
+   "ctr": 0,
+   "posizione": 22.6
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mateus-iseppe-465181/",
+   "clic": 0,
+   "impressioni": 3,
+   "ctr": 0,
+   "posizione": 10.7
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matheus-bidu-9742/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 77
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matheus-cunha-1165/",
+   "clic": 0,
+   "impressioni": 5,
+   "ctr": 0,
+   "posizione": 12
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mathias-damm-kvistgaarden-265546/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 7
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matias-antonini-91399/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 94
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matias-moreno-421807/",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 17.5
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matija-frigan-292543/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 54
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mats-egbring-431651/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 12
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matteo-bianchetti-30919/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 27
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matteo-brunori-56176/",
+   "clic": 0,
+   "impressioni": 7,
+   "ctr": 0,
+   "posizione": 21.1
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matteo-dagasso-342025/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 70
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matteo-darmian-887/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 64
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matteo-gabbia-56473/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 67
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matteo-lavelli-461830/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 97
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matteo-palma-422156/",
+   "clic": 0,
+   "impressioni": 3,
+   "ctr": 0,
+   "posizione": 10
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matteo-piacentini-56644/",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 30.5
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matteo-tramoni-20959/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 3
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matthijs-de-ligt-532/",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 9.5
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mattia-compagnon-266185/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 93
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mattia-liberali-410396/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 6
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mattia-sala-396767/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 7
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/matz-sels-2919/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 4
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/maurits-kj-rgaard-115587/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 80
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mauro-coppolaro-31357/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 29
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/max-dowman-442044/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 28
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/maxence-caqueret-659/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 5
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/maxence-rivera-174797/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 12
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/maxim-dekker-312838/",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 13.5
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mayke-9917/",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 11
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mees-hilgers-272723/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 14
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/memphis-depay-667/",
+   "clic": 0,
+   "impressioni": 5,
+   "ctr": 0,
+   "posizione": 65
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/merwan-ifnaoui-275478/",
+   "clic": 0,
+   "impressioni": 24,
+   "ctr": 0,
+   "posizione": 12
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/michael-adu-poku-403063/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 10
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/michael-dominique-cuisance-25634/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 4
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/michael-folorunsho-56851/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 69
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/michael-gregoritsch-25297/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 21
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/michael-svoboda-7090/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 11
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/michel-aebischer-951/",
+   "clic": 0,
+   "impressioni": 4,
+   "ctr": 0,
+   "posizione": 66.5
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/michele-besaggio-342011/",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 42.5
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/michele-di-gregorio-30670/",
+   "clic": 0,
+   "impressioni": 6,
+   "ctr": 0,
+   "posizione": 29.5
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mika-godts-340153/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 63
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mike-tresor-ndayishimiye-37381/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 7
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mikel-oyarzabal-47323/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 69
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mikel-rodriguez-332645/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 13
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/milan-zonneveld-283439/",
+   "clic": 0,
+   "impressioni": 9,
+   "ctr": 0,
+   "posizione": 13.7
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/milos-kerkez-206254/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 56
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/miro-muheim-48489/",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 10.5
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mitchell-van-bergen-36989/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 14
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mohamed-abdelmonem-196343/",
+   "clic": 0,
+   "impressioni": 4,
+   "ctr": 0,
+   "posizione": 11.3
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/moi-gomez-47574/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 8
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/moise-kean-877/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 52
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/moises-153454/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 5
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/morato-67943/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 65
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/morgan-sanson-1914/",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 51
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/moritz-nicolas-25626/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 15
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/mouctar-diakhaby-916/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 35
   }
  ],
  "ricerchePerPagina": [
   {
-   "query": "braga famalicao pronostico",
-   "page": "https://www.quotaguru.it/calcio/primeira-liga/braga-famalicao-2026-11-01/",
-   "clic": 2,
-   "impressioni": 11,
-   "ctr": 0.1818,
-   "posizione": 13.9
-  },
-  {
-   "query": "betis malaga pronostico",
-   "page": "https://www.quotaguru.it/calcio/liga/real-betis-malaga-2026-10-31/",
-   "clic": 1,
-   "impressioni": 7,
-   "ctr": 0.1429,
-   "posizione": 27.9
-  },
-  {
    "query": "kings nba",
    "page": "https://www.quotaguru.it/basket/nba/squadre/kings/",
    "clic": 1,
-   "impressioni": 7,
-   "ctr": 0.1429,
-   "posizione": 8.7
+   "impressioni": 5,
+   "ctr": 0.2,
+   "posizione": 8.4
   },
   {
    "query": "lipsia city pronostico",
@@ -15136,14 +15120,6 @@
    "posizione": 30
   },
   {
-   "query": "association football club bournemouth",
-   "page": "https://www.quotaguru.it/calcio/squadre/bournemouth/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 89
-  },
-  {
    "query": "atl levante",
    "page": "https://www.quotaguru.it/pronostici/liga/levante-atletico-madrid/",
    "clic": 0,
@@ -15160,14 +15136,6 @@
    "posizione": 100
   },
   {
-   "query": "atlanta hawks nba",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/hawks/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 32.5
-  },
-  {
    "query": "atletico madrid barcellona quote",
    "page": "https://www.quotaguru.it/pronostici/liga/atletico-madrid-barcellona/",
    "clic": 0,
@@ -15182,14 +15150,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 94
-  },
-  {
-   "query": "atp ranking previsioni",
-   "page": "https://www.quotaguru.it/tennis/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
   },
   {
    "query": "atsuki ito",
@@ -15392,14 +15352,6 @@
    "posizione": 26
   },
   {
-   "query": "basket classifica serie a",
-   "page": "https://www.quotaguru.it/basket/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 42
-  },
-  {
    "query": "basket lakers",
    "page": "https://www.quotaguru.it/basket/nba/squadre/lakers/",
    "clic": 0,
@@ -15416,28 +15368,12 @@
    "posizione": 60
   },
   {
-   "query": "basket pf",
-   "page": "https://www.quotaguru.it/guide/basket-over-under-handicap",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 23
-  },
-  {
    "query": "basket serie a oggi",
    "page": "https://www.quotaguru.it/basket",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 80
-  },
-  {
-   "query": "basket types",
-   "page": "https://www.quotaguru.it/guide/basket-over-under-handicap",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 45
   },
   {
    "query": "basketball bucks",
@@ -15470,14 +15406,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 55
-  },
-  {
-   "query": "basketball orlando",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/magic/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 41
   },
   {
    "query": "basketball suns",
@@ -15662,6 +15590,14 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 33
+  },
+  {
+   "query": "betis malaga pronostico",
+   "page": "https://www.quotaguru.it/calcio/liga/real-betis-malaga-2026-10-31/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 35
   },
   {
    "query": "betis osasuna",
@@ -15984,6 +15920,14 @@
    "posizione": 5
   },
   {
+   "query": "braga famalicao pronostico",
+   "page": "https://www.quotaguru.it/calcio/primeira-liga/braga-famalicao-2026-11-01/",
+   "clic": 0,
+   "impressioni": 3,
+   "ctr": 0,
+   "posizione": 25
+  },
+  {
    "query": "brandon miller",
    "page": "https://www.quotaguru.it/basket/nba/giocatori/brandon-miller-3950/",
    "clic": 0,
@@ -16022,14 +15966,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 30
-  },
-  {
-   "query": "brest categoria",
-   "page": "https://www.quotaguru.it/calcio/squadre/brest/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 10.5
   },
   {
    "query": "brewster",
@@ -16123,9 +16059,9 @@
    "query": "bucks",
    "page": "https://www.quotaguru.it/basket/nba/squadre/bucks/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 25
+   "posizione": 39
   },
   {
    "query": "bucks rockets",
@@ -16160,14 +16096,6 @@
    "posizione": 20.8
   },
   {
-   "query": "bulls - knicks",
-   "page": "https://www.quotaguru.it/basket/nba/bulls-knicks-2026-10-29/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 19
-  },
-  {
    "query": "bulls bulls",
    "page": "https://www.quotaguru.it/basket/nba/squadre/bulls/",
    "clic": 0,
@@ -16190,14 +16118,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 9
-  },
-  {
-   "query": "burley calcio",
-   "page": "https://www.quotaguru.it/calcio/squadre/burnley/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 30
   },
   {
    "query": "bwin",
@@ -16280,20 +16200,12 @@
    "posizione": 56
   },
   {
-   "query": "calcio ranking",
+   "query": "calcio serie a classifica",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 70
-  },
-  {
-   "query": "calcio serie a classifica",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 35
+   "posizione": 37
   },
   {
    "query": "calendario atp vienna",
@@ -16310,14 +16222,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 93
-  },
-  {
-   "query": "calendario pallacanestro",
-   "page": "https://www.quotaguru.it/basket/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 24
   },
   {
    "query": "calendario wta 2026",
@@ -16448,20 +16352,12 @@
    "posizione": 46
   },
   {
-   "query": "campionato classifica",
+   "query": "campionato di calcio serie a oggi classifica",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 13
-  },
-  {
-   "query": "campionato di calcio serie a oggi classifica",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 11
+   "posizione": 10
   },
   {
    "query": "campionato di tennis",
@@ -16480,30 +16376,6 @@
    "posizione": 55
   },
   {
-   "query": "campionato inglese premier league",
-   "page": "https://www.quotaguru.it/calcio/premier-league/risultati/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 93
-  },
-  {
-   "query": "campionato italiano classifica",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 42
-  },
-  {
-   "query": "campionato nba",
-   "page": "https://www.quotaguru.it/guide/nba-stagione-play-in-playoff",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 32
-  },
-  {
    "query": "campionato nba",
    "page": "https://www.quotaguru.it/guide/nba-stagione-play-in-playoff/",
    "clic": 0,
@@ -16515,17 +16387,9 @@
    "query": "campionato serie a classifica",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 29.8
-  },
-  {
-   "query": "campionato serie classifica",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 43
+   "posizione": 21
   },
   {
    "query": "campionato tedesco classifica",
@@ -16784,14 +16648,6 @@
    "posizione": 81
   },
   {
-   "query": "champions league classifica",
-   "page": "https://www.quotaguru.it/calcio/champions-league/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 30
-  },
-  {
    "query": "champions league marcatori",
    "page": "https://www.quotaguru.it/calcio/champions-league/marcatori/",
    "clic": 0,
@@ -16814,14 +16670,6 @@
    "impressioni": 2,
    "ctr": 0,
    "posizione": 48
-  },
-  {
-   "query": "champions league risultato",
-   "page": "https://www.quotaguru.it/calcio/champions-league/risultati/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 12
   },
   {
    "query": "champions marcatori",
@@ -16894,14 +16742,6 @@
    "impressioni": 4,
    "ctr": 0,
    "posizione": 3.3
-  },
-  {
-   "query": "che differenza c’è tra handicap e punti giocatore?",
-   "page": "https://www.quotaguru.it/guide/basket-over-under-handicap/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 5
   },
   {
    "query": "che documenti servono per aprire un conto gioco e scommettere sugli esports?",
@@ -17008,28 +16848,12 @@
    "posizione": 11
   },
   {
-   "query": "cladsifica serie a",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 57
-  },
-  {
    "query": "clasament ligue 1",
    "page": "https://www.quotaguru.it/calcio/ligue-1/classifica/",
    "clic": 0,
    "impressioni": 2,
    "ctr": 0,
    "posizione": 70.5
-  },
-  {
-   "query": "clasament premier league",
-   "page": "https://www.quotaguru.it/calcio/premier-league/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 25
   },
   {
    "query": "clasdifica a",
@@ -17048,28 +16872,12 @@
    "posizione": 1
   },
   {
-   "query": "clasifica seria",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 12
-  },
-  {
    "query": "clasifica serie a",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 15
-  },
-  {
-   "query": "classica calcio",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 11
   },
   {
    "query": "classica serie a",
@@ -17080,28 +16888,20 @@
    "posizione": 43
   },
   {
-   "query": "classifca",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 11
-  },
-  {
    "query": "classifica",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 29,
+   "impressioni": 10,
    "ctr": 0,
-   "posizione": 15.6
+   "posizione": 20.8
   },
   {
    "query": "classifica a",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 9,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 10.6
+   "posizione": 10
   },
   {
    "query": "classifica a calcio",
@@ -17142,14 +16942,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 30
-  },
-  {
-   "query": "classifica basket",
-   "page": "https://www.quotaguru.it/basket/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 16
   },
   {
    "query": "classifica basket nba",
@@ -17203,25 +16995,17 @@
    "query": "classifica calcio",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 32.8
+   "posizione": 11
   },
   {
    "query": "classifica calcio a",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 45.5
-  },
-  {
-   "query": "classifica calcio italia",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 28
+   "posizione": 74
   },
   {
    "query": "classifica campionati calcio",
@@ -17232,14 +17016,6 @@
    "posizione": 62
   },
   {
-   "query": "classifica campionato calcio",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 74
-  },
-  {
    "query": "classifica campionato di calcio",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
@@ -17248,28 +17024,12 @@
    "posizione": 36
   },
   {
-   "query": "classifica campionato seria a",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 72
-  },
-  {
    "query": "classifica campionato serie a",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 4,
+   "impressioni": 3,
    "ctr": 0,
-   "posizione": 12.8
-  },
-  {
-   "query": "classifica campionato serie a di calcio",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 12
+   "posizione": 12.7
   },
   {
    "query": "classifica campionato tedesco",
@@ -17304,36 +17064,12 @@
    "posizione": 42
   },
   {
-   "query": "classifica champions",
-   "page": "https://www.quotaguru.it/calcio/champions-league/classifica/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 68
-  },
-  {
-   "query": "classifica champions league",
-   "page": "https://www.quotaguru.it/calcio/champions-league/classifica/",
-   "clic": 0,
-   "impressioni": 5,
-   "ctr": 0,
-   "posizione": 62.6
-  },
-  {
    "query": "classifica classe a",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 10
-  },
-  {
-   "query": "classifica completa",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 49
   },
   {
    "query": "classifica completa della serie a",
@@ -17352,28 +17088,12 @@
    "posizione": 62
   },
   {
-   "query": "classifica del calcio",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 166
-  },
-  {
    "query": "classifica della",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 42
-  },
-  {
-   "query": "classifica della champions league",
-   "page": "https://www.quotaguru.it/calcio/champions-league/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 53
   },
   {
    "query": "classifica della serie a",
@@ -17416,14 +17136,6 @@
    "posizione": 65
   },
   {
-   "query": "classifica di alverca - rio ave",
-   "page": "https://www.quotaguru.it/calcio/primeira-liga/alverca-rio-ave-2026-09-19/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 7
-  },
-  {
    "query": "classifica di aston villa tottenham",
    "page": "https://www.quotaguru.it/pronostici/premier-league/tottenham-aston-villa/",
    "clic": 0,
@@ -17435,9 +17147,9 @@
    "query": "classifica di atlanta hawks",
    "page": "https://www.quotaguru.it/basket/nba/squadre/hawks/",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 3,
    "ctr": 0,
-   "posizione": 28.6
+   "posizione": 28.3
   },
   {
    "query": "classifica di barcelona - alavés",
@@ -17504,28 +17216,12 @@
    "posizione": 93.5
   },
   {
-   "query": "classifica di brooklyn nets",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/nets/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 28
-  },
-  {
    "query": "classifica di bundesliga",
    "page": "https://www.quotaguru.it/calcio/bundesliga/classifica/",
    "clic": 0,
    "impressioni": 4,
    "ctr": 0,
    "posizione": 55.3
-  },
-  {
-   "query": "classifica di cagliari calcio - frosinone calcio",
-   "page": "https://www.quotaguru.it/calcio/serie-a/cagliari-frosinone-2026-11-07/",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 11
   },
   {
    "query": "classifica di calcio padova unione sportiva catanzaro 1929",
@@ -17571,9 +17267,9 @@
    "query": "classifica di denver nuggets",
    "page": "https://www.quotaguru.it/basket/nba/squadre/nuggets/",
    "clic": 0,
-   "impressioni": 6,
+   "impressioni": 5,
    "ctr": 0,
-   "posizione": 28.7
+   "posizione": 28.4
   },
   {
    "query": "classifica di getafe - sevilla fútbol club",
@@ -17587,9 +17283,9 @@
    "query": "classifica di golden state warriors",
    "page": "https://www.quotaguru.it/basket/nba/squadre/warriors/",
    "clic": 0,
-   "impressioni": 10,
+   "impressioni": 9,
    "ctr": 0,
-   "posizione": 34.2
+   "posizione": 35
   },
   {
    "query": "classifica di golden state warriors - grizzlies",
@@ -17632,14 +17328,6 @@
    "posizione": 96
   },
   {
-   "query": "classifica di ligue 1",
-   "page": "https://www.quotaguru.it/calcio/ligue-1/classifica/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 47.5
-  },
-  {
    "query": "classifica di nazionale maschile di calcio del brasile",
    "page": "https://www.quotaguru.it/calcio/brasileirao/classifica/",
    "clic": 0,
@@ -17664,38 +17352,6 @@
    "posizione": 66
   },
   {
-   "query": "classifica di orlando magic",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/magic/",
-   "clic": 0,
-   "impressioni": 9,
-   "ctr": 0,
-   "posizione": 26.6
-  },
-  {
-   "query": "classifica di phoenix suns - golden state warriors",
-   "page": "https://www.quotaguru.it/basket/nba/suns-warriors-2026-10-25",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 11
-  },
-  {
-   "query": "classifica di phoenix suns - golden state warriors",
-   "page": "https://www.quotaguru.it/basket/nba/suns-warriors-2026-10-25/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 11
-  },
-  {
-   "query": "classifica di premier league",
-   "page": "https://www.quotaguru.it/calcio/premier-league/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 68
-  },
-  {
    "query": "classifica di psg racing strasburgo",
    "page": "https://www.quotaguru.it/pronostici/ligue-1/strasbourg-psg/",
    "clic": 0,
@@ -17704,28 +17360,12 @@
    "posizione": 62
   },
   {
-   "query": "classifica di racing club de lens - como 1907",
-   "page": "https://www.quotaguru.it/calcio/champions-league/rc-lens-como-1907-2026-11-04/",
-   "clic": 0,
-   "impressioni": 72,
-   "ctr": 0,
-   "posizione": 10.2
-  },
-  {
    "query": "classifica di serie a",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 146,
+   "impressioni": 77,
    "ctr": 0,
-   "posizione": 28
-  },
-  {
-   "query": "classifica di serie a calcio",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 43
+   "posizione": 29.8
   },
   {
    "query": "classifica di serie a di calcio maschile",
@@ -17742,14 +17382,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 43
-  },
-  {
-   "query": "classifica di serie a oggi",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 28
   },
   {
    "query": "classifica di serie z",
@@ -17808,14 +17440,6 @@
    "posizione": 13
   },
   {
-   "query": "classifica di venezia football club - como 1907",
-   "page": "https://www.quotaguru.it/calcio/serie-a/como-1907-venezia-fc-2026-11-01/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 7
-  },
-  {
    "query": "classifica di villarreal real madrid",
    "page": "https://www.quotaguru.it/pronostici/liga/real-madrid-villarreal/",
    "clic": 0,
@@ -17830,14 +17454,6 @@
    "impressioni": 3,
    "ctr": 0,
    "posizione": 35.7
-  },
-  {
-   "query": "classifica e",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 24
   },
   {
    "query": "classifica eredivisie 26/27",
@@ -17883,9 +17499,9 @@
    "query": "classifica lega 1",
    "page": "https://www.quotaguru.it/calcio/ligue-1/classifica/",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 7.8
+   "posizione": 8
   },
   {
    "query": "classifica liga one",
@@ -17960,38 +17576,6 @@
    "posizione": 61.8
   },
   {
-   "query": "classifica oggi",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 15
-  },
-  {
-   "query": "classifica pallacanestro serie a",
-   "page": "https://www.quotaguru.it/basket/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 85
-  },
-  {
-   "query": "classifica premier league",
-   "page": "https://www.quotaguru.it/calcio/premier-league/classifica",
-   "clic": 0,
-   "impressioni": 6,
-   "ctr": 0,
-   "posizione": 57.3
-  },
-  {
-   "query": "classifica seri",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 15
-  },
-  {
    "query": "classifica seria 1",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
@@ -18008,52 +17592,36 @@
    "posizione": 37.5
   },
   {
-   "query": "classifica seria a aggiornata",
+   "query": "classifica serie",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 32
-  },
-  {
-   "query": "classifica serie",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 18.5
+   "posizione": 9
   },
   {
    "query": "classifica serie a",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 2515,
+   "impressioni": 1352,
    "ctr": 0,
-   "posizione": 11.6
+   "posizione": 11.3
   },
   {
    "query": "classifica serie a aggiornata",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 24.5
+   "posizione": 40
   },
   {
    "query": "classifica serie a calcio",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 8,
+   "impressioni": 3,
    "ctr": 0,
-   "posizione": 26.4
-  },
-  {
-   "query": "classifica serie a calcio italiano",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 56
+   "posizione": 32
   },
   {
    "query": "classifica serie a classifica serie a classifica serie a",
@@ -18067,25 +17635,17 @@
    "query": "classifica serie a di calcio",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 46
-  },
-  {
-   "query": "classifica serie a in tempo reale",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 44
+   "posizione": 45
   },
   {
    "query": "classifica serie a italia",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 33
+   "posizione": 36
   },
   {
    "query": "classifica serie a italiana",
@@ -18096,18 +17656,10 @@
    "posizione": 41
   },
   {
-   "query": "classifica serie a media inglese",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 37
-  },
-  {
    "query": "classifica serie a oggi",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 1353,
+   "impressioni": 357,
    "ctr": 0,
    "posizione": 10.8
   },
@@ -18187,9 +17739,9 @@
    "query": "classifica serie a tim",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 6,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 28.8
+   "posizione": 27.5
   },
   {
    "query": "classifica serie aa",
@@ -18216,30 +17768,6 @@
    "posizione": 31
   },
   {
-   "query": "classifica sertie a",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 55
-  },
-  {
-   "query": "classifica squadre",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 66
-  },
-  {
-   "query": "classifica tennis femminile",
-   "page": "https://www.quotaguru.it/tennis/classifica-wta/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 59
-  },
-  {
    "query": "classifica totale serie a",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
@@ -18248,28 +17776,20 @@
    "posizione": 22
   },
   {
-   "query": "classifica.",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 11
-  },
-  {
    "query": "classifiche",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 24,
+   "impressioni": 14,
    "ctr": 0,
-   "posizione": 29.8
+   "posizione": 27.7
   },
   {
    "query": "classifiche calcio",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 8,
+   "impressioni": 4,
    "ctr": 0,
-   "posizione": 51.1
+   "posizione": 50
   },
   {
    "query": "classifiche calcio italiano",
@@ -18278,22 +17798,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 55
-  },
-  {
-   "query": "classifiche calcio serie a",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 7
-  },
-  {
-   "query": "classifiche campionati italiani",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 63
   },
   {
    "query": "classifiche campionato calcio",
@@ -18312,52 +17816,12 @@
    "posizione": 61
   },
   {
-   "query": "classifiche seria a",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 55
-  },
-  {
    "query": "classifiche squadre",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 71
-  },
-  {
-   "query": "classifixa",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 21
-  },
-  {
-   "query": "classigica",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 11
-  },
-  {
-   "query": "classufica serie a",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 55
-  },
-  {
-   "query": "claßifica serie a",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 13
   },
   {
    "query": "cleveland cav",
@@ -18414,14 +17878,6 @@
    "impressioni": 2,
    "ctr": 0,
    "posizione": 48
-  },
-  {
-   "query": "clippers - kings",
-   "page": "https://www.quotaguru.it/basket/nba/clippers-kings-2026-10-22",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 19.3
   },
   {
    "query": "clippers - raptors",
@@ -18568,22 +18024,6 @@
    "posizione": 27.5
   },
   {
-   "query": "com'è la classifica della serie a",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 13
-  },
-  {
-   "query": "come funziona l'autoesclusione se scommetto sugli esports?",
-   "page": "https://www.quotaguru.it/guide/autoesclusione-e-limiti-di-gioco/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 11
-  },
-  {
    "query": "come funziona l'autoesclusione se scommetto sul basket?",
    "page": "https://www.quotaguru.it/guide/autoesclusione-e-limiti-di-gioco/",
    "clic": 0,
@@ -18606,14 +18046,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 73
-  },
-  {
-   "query": "como venezia pronostico",
-   "page": "https://www.quotaguru.it/calcio/serie-a/como-1907-venezia-fc-2026-11-01/",
-   "clic": 0,
-   "impressioni": 4,
-   "ctr": 0,
-   "posizione": 22
   },
   {
    "query": "confronta siti per lotterie online",
@@ -18651,9 +18083,9 @@
    "query": "corinthians",
    "page": "https://www.quotaguru.it/calcio/squadre/corinthians/",
    "clic": 0,
-   "impressioni": 18,
+   "impressioni": 17,
    "ctr": 0,
-   "posizione": 13.7
+   "posizione": 13.6
   },
   {
    "query": "corinthinas",
@@ -18742,14 +18174,6 @@
    "impressioni": 3,
    "ctr": 0,
    "posizione": 16.7
-  },
-  {
-   "query": "crystal palace fc",
-   "page": "https://www.quotaguru.it/calcio/squadre/crystal-palace/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 46
   },
   {
    "query": "crystal palace hoffenheim pronostico",
@@ -18854,14 +18278,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 74
-  },
-  {
-   "query": "dallas mavericks san antonio spurs",
-   "page": "https://www.quotaguru.it/basket/nba/mavericks-spurs-2026-10-25",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 93
   },
   {
    "query": "dalot",
@@ -19264,14 +18680,6 @@
    "posizione": 98.5
   },
   {
-   "query": "dove scommettere e giocare online legalmente in italia?",
-   "page": "https://www.quotaguru.it/siti-scommesse/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
-  },
-  {
    "query": "drommel twente",
    "page": "https://www.quotaguru.it/calcio/giocatori/joel-drommel-36828/",
    "clic": 0,
@@ -19424,14 +18832,6 @@
    "posizione": 64
   },
   {
-   "query": "elche betis",
-   "page": "https://www.quotaguru.it/calcio/liga/elche-real-betis-2026-11-08/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 40
-  },
-  {
    "query": "elche calcio",
    "page": "https://www.quotaguru.it/calcio/squadre/elche/",
    "clic": 0,
@@ -19462,22 +18862,6 @@
    "impressioni": 6,
    "ctr": 0,
    "posizione": 13.2
-  },
-  {
-   "query": "elversberg mainz",
-   "page": "https://www.quotaguru.it/calcio/bundesliga/elversberg-mainz-2026-10-30/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 98
-  },
-  {
-   "query": "elversberg mainz pronostico",
-   "page": "https://www.quotaguru.it/calcio/bundesliga/elversberg-mainz-2026-10-30/",
-   "clic": 0,
-   "impressioni": 6,
-   "ctr": 0,
-   "posizione": 20.2
   },
   {
    "query": "emanuele pecorino",
@@ -19587,17 +18971,9 @@
    "query": "estoril praia - casa pia",
    "page": "https://www.quotaguru.it/calcio/primeira-liga/estoril-praia-casa-pia-2026-09-20/",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 4,
    "ctr": 0,
-   "posizione": 12.2
-  },
-  {
-   "query": "estoril praia casa pia lisbona",
-   "page": "https://www.quotaguru.it/calcio/primeira-liga/estoril-praia-casa-pia-2026-09-20/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
+   "posizione": 11.5
   },
   {
    "query": "eta bastoni inter",
@@ -19856,14 +19232,6 @@
    "posizione": 32
   },
   {
-   "query": "feyenoord inter data",
-   "page": "https://www.quotaguru.it/calcio/champions-league/feyenoord-inter-2026-11-03/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
-  },
-  {
    "query": "feyenoord inter pronostico",
    "page": "https://www.quotaguru.it/pronostici/champions-league/feyenoord-inter/",
    "clic": 0,
@@ -19974,14 +19342,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 89
-  },
-  {
-   "query": "formazioni clube do remo - botafogo",
-   "page": "https://www.quotaguru.it/calcio/brasileirao/clube-do-remo-botafogo-2026-10-29/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 20
   },
   {
    "query": "formazioni flamengo - atlético mineiro",
@@ -20507,9 +19867,9 @@
    "query": "giocatori atlanta hawks",
    "page": "https://www.quotaguru.it/basket/nba/squadre/hawks/",
    "clic": 0,
-   "impressioni": 21,
+   "impressioni": 13,
    "ctr": 0,
-   "posizione": 24.8
+   "posizione": 27.4
   },
   {
    "query": "giocatori boston celtics",
@@ -20563,17 +19923,17 @@
    "query": "giocatori golden state warriors",
    "page": "https://www.quotaguru.it/basket/nba/squadre/warriors/",
    "clic": 0,
-   "impressioni": 25,
+   "impressioni": 23,
    "ctr": 0,
-   "posizione": 28.1
+   "posizione": 28.5
   },
   {
    "query": "giocatori hornets",
    "page": "https://www.quotaguru.it/basket/nba/squadre/hornets/",
    "clic": 0,
-   "impressioni": 12,
+   "impressioni": 8,
    "ctr": 0,
-   "posizione": 21.6
+   "posizione": 22.1
   },
   {
    "query": "giocatori lakers",
@@ -20608,14 +19968,6 @@
    "posizione": 99
   },
   {
-   "query": "giocatori orlando magic",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/magic/",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 21
-  },
-  {
    "query": "giocatori pacers",
    "page": "https://www.quotaguru.it/basket/nba/squadre/pacers/",
    "clic": 0,
@@ -20627,9 +19979,9 @@
    "query": "giocatori sacramento kings",
    "page": "https://www.quotaguru.it/basket/nba/squadre/kings/",
    "clic": 0,
-   "impressioni": 4,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 26
+   "posizione": 23.5
   },
   {
    "query": "giocatori sixers",
@@ -20859,9 +20211,9 @@
    "query": "grizzlies",
    "page": "https://www.quotaguru.it/basket/nba/squadre/grizzlies/",
    "clic": 0,
-   "impressioni": 15,
+   "impressioni": 14,
    "ctr": 0,
-   "posizione": 9.2
+   "posizione": 8.9
   },
   {
    "query": "grizzlies - jazz",
@@ -20886,14 +20238,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 34
-  },
-  {
-   "query": "gsw suns",
-   "page": "https://www.quotaguru.it/basket/nba/suns-warriors-2026-10-25",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
   },
   {
    "query": "guido rodríguez",
@@ -21027,25 +20371,9 @@
    "query": "hawks",
    "page": "https://www.quotaguru.it/basket/nba/squadre/hawks/",
    "clic": 0,
-   "impressioni": 48,
+   "impressioni": 23,
    "ctr": 0,
-   "posizione": 9.1
-  },
-  {
-   "query": "hawks b",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/hawks/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 50
-  },
-  {
-   "query": "hawks cavs",
-   "page": "https://www.quotaguru.it/basket/nba/hawks-cavaliers-2026-10-30/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 79
+   "posizione": 8.2
   },
   {
    "query": "heat pacers",
@@ -21107,9 +20435,9 @@
    "query": "hornets - heat",
    "page": "https://www.quotaguru.it/basket/nba/hornets-heat-2026-10-25/",
    "clic": 0,
-   "impressioni": 11,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 17.7
+   "posizione": 19.5
   },
   {
    "query": "hornets - pistons",
@@ -22176,18 +21504,10 @@
    "posizione": 12
   },
   {
-   "query": "kings - grizzlies",
-   "page": "https://www.quotaguru.it/basket/nba/kings-grizzlies-2026-10-26/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 17
-  },
-  {
    "query": "kings sacramento",
    "page": "https://www.quotaguru.it/basket/nba/squadre/kings/",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 1,
    "ctr": 0,
    "posizione": 10
   },
@@ -22347,9 +21667,9 @@
    "query": "la classifica del campionato di serie a",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 9,
+   "impressioni": 7,
    "ctr": 0,
-   "posizione": 12.2
+   "posizione": 12.4
   },
   {
    "query": "la classifica seria a",
@@ -22536,14 +21856,6 @@
    "posizione": 58.5
   },
   {
-   "query": "le classifiche di calcio",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 79
-  },
-  {
    "query": "le condizioni dei bonus snai sono trasparenti?",
    "page": "https://www.quotaguru.it/bonus/snai-casino/",
    "clic": 0,
@@ -22640,14 +21952,6 @@
    "posizione": 97
   },
   {
-   "query": "lens como data",
-   "page": "https://www.quotaguru.it/calcio/champions-league/rc-lens-como-1907-2026-11-04/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 8
-  },
-  {
    "query": "leo sauer",
    "page": "https://www.quotaguru.it/calcio/giocatori/leo-sauer-342163/",
    "clic": 0,
@@ -22734,14 +22038,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 56
-  },
-  {
-   "query": "lille brest risultato",
-   "page": "https://www.quotaguru.it/calcio/ligue-1/lille-brest-2026-10-17/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
   },
   {
    "query": "lindelöf",
@@ -24032,14 +23328,6 @@
    "posizione": 5
   },
   {
-   "query": "monaco lens risultato",
-   "page": "https://www.quotaguru.it/calcio/ligue-1/monaco-rc-lens-2026-09-18/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 12
-  },
-  {
    "query": "moncini",
    "page": "https://www.quotaguru.it/calcio/giocatori/gabriele-moncini-30665/",
    "clic": 0,
@@ -24118,14 +23406,6 @@
    "impressioni": 6,
    "ctr": 0,
    "posizione": 8.8
-  },
-  {
-   "query": "mot sabah",
-   "page": "https://www.quotaguru.it/calcio/champions-league/sabah-fk-dortmund-2026-10-20/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 2
   },
   {
    "query": "mouctar diakhaby",
@@ -24216,14 +23496,6 @@
    "posizione": 35
   },
   {
-   "query": "nba atlanta",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/hawks/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 35
-  },
-  {
    "query": "nba blazers",
    "page": "https://www.quotaguru.it/basket/nba/squadre/trail-blazers/",
    "clic": 0,
@@ -24296,30 +23568,6 @@
    "posizione": 28
   },
   {
-   "query": "nba liga",
-   "page": "https://www.quotaguru.it/guide/nba-stagione-play-in-playoff",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 17
-  },
-  {
-   "query": "nba liga",
-   "page": "https://www.quotaguru.it/guide/nba-stagione-play-in-playoff/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 50
-  },
-  {
-   "query": "nba liga rezultati",
-   "page": "https://www.quotaguru.it/basket/nba/risultati/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 36
-  },
-  {
    "query": "nba los angeles lakers",
    "page": "https://www.quotaguru.it/basket/nba/squadre/lakers/",
    "clic": 0,
@@ -24344,14 +23592,6 @@
    "posizione": 8
   },
   {
-   "query": "nba pellicans",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/pelicans/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 7
-  },
-  {
    "query": "nba pistons",
    "page": "https://www.quotaguru.it/basket/nba/squadre/pistons/",
    "clic": 0,
@@ -24361,35 +23601,19 @@
   },
   {
    "query": "nba regular season",
-   "page": "https://www.quotaguru.it/guide/nba-stagione-play-in-playoff",
-   "clic": 0,
-   "impressioni": 39,
-   "ctr": 0,
-   "posizione": 8.9
-  },
-  {
-   "query": "nba regular season",
    "page": "https://www.quotaguru.it/guide/nba-stagione-play-in-playoff/",
    "clic": 0,
-   "impressioni": 76,
+   "impressioni": 16,
    "ctr": 0,
-   "posizione": 9.8
-  },
-  {
-   "query": "nba rezultatai",
-   "page": "https://www.quotaguru.it/basket/nba/risultati/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 37
+   "posizione": 10.4
   },
   {
    "query": "nba risultati",
    "page": "https://www.quotaguru.it/basket/nba/risultati/",
    "clic": 0,
-   "impressioni": 4,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 58
+   "posizione": 50
   },
   {
    "query": "nba s",
@@ -24398,30 +23622,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 34
-  },
-  {
-   "query": "nba season",
-   "page": "https://www.quotaguru.it/guide/nba-stagione-play-in-playoff",
-   "clic": 0,
-   "impressioni": 11,
-   "ctr": 0,
-   "posizione": 11
-  },
-  {
-   "query": "nba spielsystem",
-   "page": "https://www.quotaguru.it/guide/nba-stagione-play-in-playoff",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 83
-  },
-  {
-   "query": "nba temporada regular",
-   "page": "https://www.quotaguru.it/guide/nba-stagione-play-in-playoff/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
   },
   {
    "query": "nba timberwolves",
@@ -24438,22 +23638,6 @@
    "impressioni": 2,
    "ctr": 0,
    "posizione": 14
-  },
-  {
-   "query": "nba tot",
-   "page": "https://www.quotaguru.it/basket/nba/risultati/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 33
-  },
-  {
-   "query": "nba tot",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 32
   },
   {
    "query": "neres statistiche",
@@ -24478,14 +23662,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 4
-  },
-  {
-   "query": "nets - hornets",
-   "page": "https://www.quotaguru.it/basket/nba/nets-hornets-2026-10-22/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 89
   },
   {
    "query": "nets celtics",
@@ -24611,9 +23787,9 @@
    "query": "no pelicans",
    "page": "https://www.quotaguru.it/basket/nba/squadre/pelicans/",
    "clic": 0,
-   "impressioni": 3,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 59.3
+   "posizione": 57.5
   },
   {
    "query": "noah okafor",
@@ -24627,9 +23803,9 @@
    "query": "nop nba",
    "page": "https://www.quotaguru.it/basket/nba/squadre/pelicans/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 6
+   "posizione": 5
   },
   {
    "query": "norman powell",
@@ -24638,14 +23814,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 42
-  },
-  {
-   "query": "nuggets - pelicans",
-   "page": "https://www.quotaguru.it/basket/nba/nuggets-pelicans-2026-10-25/",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 16.3
   },
   {
    "query": "nuggets - raptors",
@@ -25048,14 +24216,6 @@
    "posizione": 53.7
   },
   {
-   "query": "partite basket serie a",
-   "page": "https://www.quotaguru.it/basket",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 98
-  },
-  {
    "query": "partite campionato inglese",
    "page": "https://www.quotaguru.it/calcio/premier-league/risultati/",
    "clic": 0,
@@ -25091,17 +24251,9 @@
    "query": "partite di premier league",
    "page": "https://www.quotaguru.it/calcio/premier-league/risultati/",
    "clic": 0,
-   "impressioni": 5,
+   "impressioni": 4,
    "ctr": 0,
-   "posizione": 79.2
-  },
-  {
-   "query": "partite di racing club de lens - como 1907",
-   "page": "https://www.quotaguru.it/calcio/champions-league/rc-lens-como-1907-2026-11-04/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 10.5
+   "posizione": 85.8
   },
   {
    "query": "partite premier league",
@@ -25256,28 +24408,12 @@
    "posizione": 9
   },
   {
-   "query": "pelicans",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/pelicans/",
-   "clic": 0,
-   "impressioni": 13,
-   "ctr": 0,
-   "posizione": 9.5
-  },
-  {
    "query": "pelicans - hawks",
    "page": "https://www.quotaguru.it/basket/nba/pelicans-hawks-2026-11-01/",
    "clic": 0,
    "impressioni": 50,
    "ctr": 0,
    "posizione": 14.2
-  },
-  {
-   "query": "pelicans - nuggets",
-   "page": "https://www.quotaguru.it/basket/nba/nuggets-pelicans-2026-10-25",
-   "clic": 0,
-   "impressioni": 9,
-   "ctr": 0,
-   "posizione": 12
   },
   {
    "query": "pelicans nba",
@@ -25334,14 +24470,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 14
-  },
-  {
-   "query": "pellicans nba",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/pelicans/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 7
   },
   {
    "query": "peterson",
@@ -25475,9 +24603,9 @@
    "query": "pistons",
    "page": "https://www.quotaguru.it/basket/nba/squadre/pistons/",
    "clic": 0,
-   "impressioni": 3,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 28
+   "posizione": 36
   },
   {
    "query": "pistons - sixers",
@@ -25539,7 +24667,7 @@
    "query": "play in nba",
    "page": "https://www.quotaguru.it/guide/nba-stagione-play-in-playoff/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
    "posizione": 9
   },
@@ -25635,9 +24763,9 @@
    "query": "porto estoril pronostico",
    "page": "https://www.quotaguru.it/calcio/primeira-liga/porto-estoril-praia-2026-10-31/",
    "clic": 0,
-   "impressioni": 9,
+   "impressioni": 4,
    "ctr": 0,
-   "posizione": 11.7
+   "posizione": 13.3
   },
   {
    "query": "porto estoril pronostico",
@@ -25728,22 +24856,6 @@
    "posizione": 74
   },
   {
-   "query": "posizione serie a calcio",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 13
-  },
-  {
-   "query": "postepay spa",
-   "page": "https://www.quotaguru.it/siti-scommesse",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 8
-  },
-  {
    "query": "precedenti psg barcellona",
    "page": "https://www.quotaguru.it/pronostici/champions-league/psg-barcelona/",
    "clic": 0,
@@ -25816,36 +24928,12 @@
    "posizione": 30
   },
   {
-   "query": "programma di hornets",
-   "page": "https://www.quotaguru.it/basket/nba/hornets-76ers-2026-10-31/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 9
-  },
-  {
-   "query": "programma di hornets",
-   "page": "https://www.quotaguru.it/basket/nba/hornets-pistons-2026-11-03",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 8
-  },
-  {
    "query": "programma di pelicans",
    "page": "https://www.quotaguru.it/pronostici/nba/pelicans-grizzlies/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 11
-  },
-  {
-   "query": "programma di timberwolves",
-   "page": "https://www.quotaguru.it/basket/nba/timberwolves-bucks-2026-11-03/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
   },
   {
    "query": "programma di timberwolves",
@@ -25870,14 +24958,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 9
-  },
-  {
-   "query": "programma di trail blazers",
-   "page": "https://www.quotaguru.it/basket/nba/lakers-trail-blazers-2026-10-28/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
   },
   {
    "query": "programma di utah jazz",
@@ -25918,14 +24998,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 79
-  },
-  {
-   "query": "pronostici bundesliga",
-   "page": "https://www.quotaguru.it/calcio/bundesliga/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 85.5
   },
   {
    "query": "pronostici calcio serie b",
@@ -26043,9 +25115,9 @@
    "query": "pronostico braga famalicao",
    "page": "https://www.quotaguru.it/calcio/primeira-liga/braga-famalicao-2026-11-01/",
    "clic": 0,
-   "impressioni": 4,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 18
+   "posizione": 40
   },
   {
    "query": "pronostico calcio serie b",
@@ -26078,14 +25150,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 74
-  },
-  {
-   "query": "pronostico elversberg mainz",
-   "page": "https://www.quotaguru.it/calcio/bundesliga/elversberg-mainz-2026-10-30/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 29
   },
   {
    "query": "pronostico feyenoord inter",
@@ -26376,14 +25440,6 @@
    "posizione": 30
   },
   {
-   "query": "punteggio calcio",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 33
-  },
-  {
    "query": "punti atp slam",
    "page": "https://www.quotaguru.it/guide/tornei-di-tennis/",
    "clic": 0,
@@ -26422,14 +25478,6 @@
    "impressioni": 2,
    "ctr": 0,
    "posizione": 3.5
-  },
-  {
-   "query": "quando si gioca porto napoli",
-   "page": "https://www.quotaguru.it/calcio/champions-league/porto-napoli-2026-11-04/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
   },
   {
    "query": "quando è nato dybala",
@@ -26499,9 +25547,9 @@
    "query": "quote atalanta cagliari",
    "page": "https://www.quotaguru.it/calcio/serie-a/atalanta-cagliari-2026-09-12/",
    "clic": 0,
-   "impressioni": 6,
+   "impressioni": 4,
    "ctr": 0,
-   "posizione": 91.8
+   "posizione": 92
   },
   {
    "query": "quote atalanta frosinone",
@@ -26707,9 +25755,9 @@
    "query": "quote sassuolo roma",
    "page": "https://www.quotaguru.it/calcio/serie-a/roma-sassuolo-2026-11-07/",
    "clic": 0,
-   "impressioni": 6,
+   "impressioni": 5,
    "ctr": 0,
-   "posizione": 68
+   "posizione": 64.2
   },
   {
    "query": "quote sassuolo roma",
@@ -26718,14 +25766,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 82
-  },
-  {
-   "query": "racing strasburgo - monaco",
-   "page": "https://www.quotaguru.it/calcio/ligue-1/strasbourg-monaco-2026-09-12/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 67
   },
   {
    "query": "radunovic",
@@ -26763,9 +25803,9 @@
    "query": "rankingi serie a",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 30,
+   "impressioni": 19,
    "ctr": 0,
-   "posizione": 15.8
+   "posizione": 18.4
   },
   {
    "query": "ranocchia palermo",
@@ -26912,14 +25952,6 @@
    "posizione": 14
   },
   {
-   "query": "real madrid che squadra è",
-   "page": "https://www.quotaguru.it/calcio/squadre/real-madrid/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
-  },
-  {
    "query": "real madrid roma quote",
    "page": "https://www.quotaguru.it/calcio/champions-league/roma-real-madrid-2026-10-14/",
    "clic": 0,
@@ -26947,9 +25979,9 @@
    "query": "real sociedad levante",
    "page": "https://www.quotaguru.it/calcio/liga/real-sociedad-levante-2026-10-25/",
    "clic": 0,
-   "impressioni": 3,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 9
+   "posizione": 3
   },
   {
    "query": "real sociedad levante",
@@ -26992,28 +26024,12 @@
    "posizione": 12
   },
   {
-   "query": "regular season basketball",
+   "query": "regular season nba",
    "page": "https://www.quotaguru.it/guide/nba-stagione-play-in-playoff/",
    "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 7
-  },
-  {
-   "query": "regular season nba",
-   "page": "https://www.quotaguru.it/guide/nba-stagione-play-in-playoff",
-   "clic": 0,
-   "impressioni": 1,
+   "impressioni": 2,
    "ctr": 0,
    "posizione": 8
-  },
-  {
-   "query": "regular season nba",
-   "page": "https://www.quotaguru.it/guide/nba-stagione-play-in-playoff/",
-   "clic": 0,
-   "impressioni": 4,
-   "ctr": 0,
-   "posizione": 8.5
   },
   {
    "query": "rennes olympiacos pronostico",
@@ -27096,36 +26112,12 @@
    "posizione": 50
   },
   {
-   "query": "risultati calcio brasile",
-   "page": "https://www.quotaguru.it/calcio/brasileirao/risultati/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 43
-  },
-  {
    "query": "risultati campionati inglese",
    "page": "https://www.quotaguru.it/calcio/premier-league/risultati/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 45
-  },
-  {
-   "query": "risultati campionati stranieri",
-   "page": "https://www.quotaguru.it/calcio/premier-league/risultati/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 80
-  },
-  {
-   "query": "risultati campionato brasile",
-   "page": "https://www.quotaguru.it/calcio/brasileirao/risultati/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 44
   },
   {
    "query": "risultati champion",
@@ -27147,17 +26139,9 @@
    "query": "risultati champions",
    "page": "https://www.quotaguru.it/calcio/champions-league/risultati/",
    "clic": 0,
-   "impressioni": 11,
+   "impressioni": 10,
    "ctr": 0,
-   "posizione": 24.9
-  },
-  {
-   "query": "risultati champions in tempo reale",
-   "page": "https://www.quotaguru.it/calcio/champions-league/risultati/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 99
+   "posizione": 20.6
   },
   {
    "query": "risultati champions league",
@@ -27171,25 +26155,17 @@
    "query": "risultati champions league di ieri",
    "page": "https://www.quotaguru.it/calcio/champions-league/risultati/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 42.5
+   "posizione": 46
   },
   {
    "query": "risultati champions league ieri",
    "page": "https://www.quotaguru.it/calcio/champions-league/risultati/",
    "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 46
-  },
-  {
-   "query": "risultati coppa campioni",
-   "page": "https://www.quotaguru.it/calcio/champions-league/risultati/",
-   "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 81
+   "posizione": 45
   },
   {
    "query": "risultati della champion",
@@ -27256,14 +26232,6 @@
    "posizione": 52
   },
   {
-   "query": "risultati nba stanotte",
-   "page": "https://www.quotaguru.it/basket/nba/risultati/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 17
-  },
-  {
    "query": "risultati partite champions",
    "page": "https://www.quotaguru.it/calcio/champions-league/risultati/",
    "clic": 0,
@@ -27299,17 +26267,9 @@
    "query": "risultati premier league",
    "page": "https://www.quotaguru.it/calcio/premier-league/risultati/",
    "clic": 0,
-   "impressioni": 6,
+   "impressioni": 5,
    "ctr": 0,
-   "posizione": 54.5
-  },
-  {
-   "query": "risultati premier league inglese",
-   "page": "https://www.quotaguru.it/calcio/premier-league/risultati/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 49
+   "posizione": 45.4
   },
   {
    "query": "risultati premier league oggi",
@@ -27331,9 +26291,9 @@
    "query": "risultati serie a classifica",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 67
+   "posizione": 68
   },
   {
    "query": "risultato champions league",
@@ -27414,14 +26374,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 31
-  },
-  {
-   "query": "rockets - hawks",
-   "page": "https://www.quotaguru.it/basket/nba/hawks-rockets-2026-10-25",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 19
   },
   {
    "query": "rodrigo castillo",
@@ -27627,9 +26579,9 @@
    "query": "rosa levante",
    "page": "https://www.quotaguru.it/calcio/squadre/levante/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 18
+   "posizione": 15
   },
   {
    "query": "rosa lione",
@@ -27651,9 +26603,9 @@
    "query": "rosa milan",
    "page": "https://www.quotaguru.it/calcio/squadre/milan/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 89
+   "posizione": 81
   },
   {
    "query": "rosa monaco",
@@ -27760,14 +26712,6 @@
    "posizione": 66
   },
   {
-   "query": "roster kings",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/kings/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 18
-  },
-  {
    "query": "roster knicks",
    "page": "https://www.quotaguru.it/basket/nba/squadre/knicks/",
    "clic": 0,
@@ -27835,9 +26779,9 @@
    "query": "sacramento kings",
    "page": "https://www.quotaguru.it/basket/nba/squadre/kings/",
    "clic": 0,
-   "impressioni": 7,
+   "impressioni": 5,
    "ctr": 0,
-   "posizione": 10.6
+   "posizione": 11
   },
   {
    "query": "sacramento kings nba",
@@ -28259,9 +27203,9 @@
    "query": "seria a classifica",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 41.5
+   "posizione": 70
   },
   {
    "query": "serie a 8 giornata",
@@ -28270,14 +27214,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 85
-  },
-  {
-   "query": "serie a calcio classifica",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 14
   },
   {
    "query": "serie a clasifica",
@@ -28291,9 +27227,9 @@
    "query": "serie a classifica",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 228,
+   "impressioni": 75,
    "ctr": 0,
-   "posizione": 16.3
+   "posizione": 20.2
   },
   {
    "query": "serie a classifica 2023",
@@ -28315,9 +27251,9 @@
    "query": "serie a classifica in tempo reale",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 42.5
+   "posizione": 42
   },
   {
    "query": "serie a classifica oggi",
@@ -28347,9 +27283,9 @@
    "query": "serie a oggi classifica",
    "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
    "clic": 0,
-   "impressioni": 4,
+   "impressioni": 3,
    "ctr": 0,
-   "posizione": 24
+   "posizione": 24.7
   },
   {
    "query": "serie a tim classifica",
@@ -28358,14 +27294,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 43
-  },
-  {
-   "query": "serie a. classifica",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 53
   },
   {
    "query": "serie b 2024 25 classifica",
@@ -28491,9 +27419,9 @@
    "query": "siti scommesse che accettano satispay",
    "page": "https://www.quotaguru.it/siti-scommesse/",
    "clic": 0,
-   "impressioni": 4,
+   "impressioni": 3,
    "ctr": 0,
-   "posizione": 50.5
+   "posizione": 51.7
   },
   {
    "query": "siti scommesse che accettano visa",
@@ -28856,14 +27784,6 @@
    "posizione": 12
   },
   {
-   "query": "souphamton",
-   "page": "https://www.quotaguru.it/calcio/squadre/southampton/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 53
-  },
-  {
    "query": "southa",
    "page": "https://www.quotaguru.it/calcio/squadre/southampton/",
    "clic": 0,
@@ -28910,14 +27830,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 43
-  },
-  {
-   "query": "sport classifica serie a",
-   "page": "https://www.quotaguru.it/calcio/serie-a/classifica/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 42
   },
   {
    "query": "sporting casa pia",
@@ -29040,14 +27952,6 @@
    "posizione": 74
   },
   {
-   "query": "squadra basket",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 33
-  },
-  {
    "query": "squadra basket new york",
    "page": "https://www.quotaguru.it/basket/nba/squadre/knicks/",
    "clic": 0,
@@ -29080,28 +27984,12 @@
    "posizione": 88
   },
   {
-   "query": "squadra di basket",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 82
-  },
-  {
    "query": "squadra lazio",
    "page": "https://www.quotaguru.it/calcio/squadre/lazio/",
    "clic": 0,
    "impressioni": 2,
    "ctr": 0,
    "posizione": 73.5
-  },
-  {
-   "query": "squadre di basket",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 71
   },
   {
    "query": "statistiche arouca - cd nacional",
@@ -29576,44 +28464,12 @@
    "posizione": 10.4
   },
   {
-   "query": "statistiche giocatore della partita dallas mavericks oklahoma city thunder",
-   "page": "https://www.quotaguru.it/basket/nba/mavericks-thunder-2026-10-29/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 36
-  },
-  {
-   "query": "statistiche giocatore della partita denver nuggets - pelicans",
-   "page": "https://www.quotaguru.it/basket/nba/nuggets-pelicans-2026-10-25",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 9
-  },
-  {
    "query": "statistiche giocatore della partita denver nuggets - san antonio spurs",
    "page": "https://www.quotaguru.it/basket/nba/squadre/spurs/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 55
-  },
-  {
-   "query": "statistiche giocatore della partita denver nuggets pelicans",
-   "page": "https://www.quotaguru.it/basket/nba/nuggets-pelicans-2026-10-25/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 29
-  },
-  {
-   "query": "statistiche giocatore della partita golden state warriors - grizzlies",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/grizzlies/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 15
   },
   {
    "query": "statistiche giocatore della partita golden state warriors - grizzlies",
@@ -29638,30 +28494,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 33
-  },
-  {
-   "query": "statistiche giocatore della partita houston rockets - atlanta hawks",
-   "page": "https://www.quotaguru.it/basket/nba/hawks-rockets-2026-10-25",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 12.3
-  },
-  {
-   "query": "statistiche giocatore della partita houston rockets - atlanta hawks",
-   "page": "https://www.quotaguru.it/basket/nba/hawks-rockets-2026-10-25/",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 13
-  },
-  {
-   "query": "statistiche giocatore della partita knicks - orlando magic",
-   "page": "https://www.quotaguru.it/basket/nba/knicks-magic-2026-10-26/",
-   "clic": 0,
-   "impressioni": 21,
-   "ctr": 0,
-   "posizione": 10.4
   },
   {
    "query": "statistiche giocatore della partita lakers - clippers",
@@ -29690,14 +28522,6 @@
   {
    "query": "statistiche giocatore della partita miami heat lakers",
    "page": "https://www.quotaguru.it/basket/nba/squadre/heat/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 38
-  },
-  {
-   "query": "statistiche giocatore della partita oklahoma city thunder - denver nuggets",
-   "page": "https://www.quotaguru.it/basket/nba/thunder-nuggets-2026-10-23/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
@@ -29984,14 +28808,6 @@
    "posizione": 13.7
   },
   {
-   "query": "suns - warriors",
-   "page": "https://www.quotaguru.it/basket/nba/suns-warriors-2026-10-25",
-   "clic": 0,
-   "impressioni": 9,
-   "ctr": 0,
-   "posizione": 14.2
-  },
-  {
    "query": "suns basket",
    "page": "https://www.quotaguru.it/basket/nba/squadre/suns/",
    "clic": 0,
@@ -30224,14 +29040,6 @@
    "posizione": 13
   },
   {
-   "query": "timberwolves - raptors",
-   "page": "https://www.quotaguru.it/basket/nba/timberwolves-raptors-2026-10-26/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
-  },
-  {
    "query": "timberwolves - san antonio spurs",
    "page": "https://www.quotaguru.it/pronostici/nba/spurs-timberwolves/",
    "clic": 0,
@@ -30400,22 +29208,6 @@
    "posizione": 60
   },
   {
-   "query": "tottenham crystal palace",
-   "page": "https://www.quotaguru.it/calcio/premier-league/tottenham-crystal-palace-2026-10-31/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 33
-  },
-  {
-   "query": "tottenham crystal palace pronostico",
-   "page": "https://www.quotaguru.it/calcio/premier-league/tottenham-crystal-palace-2026-10-31/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 29.5
-  },
-  {
    "query": "tottenham vs crystal palace",
    "page": "https://www.quotaguru.it/pronostici/premier-league/tottenham-crystal-palace/",
    "clic": 0,
@@ -30446,22 +29238,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 19
-  },
-  {
-   "query": "trail blazers - spurs",
-   "page": "https://www.quotaguru.it/basket/nba/trail-blazers-spurs-2026-11-08/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 25.5
-  },
-  {
-   "query": "trail blazers - suns",
-   "page": "https://www.quotaguru.it/basket/nba/trail-blazers-suns-2026-10-22",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 17
   },
   {
    "query": "trail blazers - suns",
@@ -30920,28 +29696,12 @@
    "posizione": 37
   },
   {
-   "query": "warriors suns",
-   "page": "https://www.quotaguru.it/basket/nba/suns-warriors-2026-10-25",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 15.5
-  },
-  {
    "query": "washington dc wizards",
    "page": "https://www.quotaguru.it/basket/nba/squadre/wizards/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 100
-  },
-  {
-   "query": "washington wizards",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/wizards/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 65
   },
   {
    "query": "washington wizards bucks",
@@ -31043,9 +29803,9 @@
    "query": "wizard nba",
    "page": "https://www.quotaguru.it/basket/nba/squadre/wizards/",
    "clic": 0,
-   "impressioni": 4,
+   "impressioni": 1,
    "ctr": 0,
-   "posizione": 16.3
+   "posizione": 36
   },
   {
    "query": "wizard washington",
@@ -31054,14 +29814,6 @@
    "impressioni": 1,
    "ctr": 0,
    "posizione": 95
-  },
-  {
-   "query": "wizards",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/wizards/",
-   "clic": 0,
-   "impressioni": 5,
-   "ctr": 0,
-   "posizione": 7.2
   },
   {
    "query": "wizards - hornets",
@@ -31078,14 +29830,6 @@
    "impressioni": 2,
    "ctr": 0,
    "posizione": 33
-  },
-  {
-   "query": "wizards nba",
-   "page": "https://www.quotaguru.it/basket/nba/squadre/wizards/",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 8.3
   },
   {
    "query": "wizards pistons",
@@ -31267,89 +30011,82 @@
  "dispositivi": [
   {
    "device": "MOBILE",
-   "clic": 106,
-   "impressioni": 6908,
-   "ctr": 0.0153,
-   "posizione": 14.2
+   "clic": 105,
+   "impressioni": 5848,
+   "ctr": 0.018,
+   "posizione": 14.4
   },
   {
    "device": "DESKTOP",
-   "clic": 18,
-   "impressioni": 6942,
-   "ctr": 0.0026,
-   "posizione": 23.2
+   "clic": 16,
+   "impressioni": 4467,
+   "ctr": 0.0036,
+   "posizione": 28.6
   },
   {
    "device": "TABLET",
    "clic": 1,
-   "impressioni": 94,
-   "ctr": 0.0106,
-   "posizione": 19.5
+   "impressioni": 78,
+   "ctr": 0.0128,
+   "posizione": 21
   }
  ],
  "paesi": [
   {
    "country": "ita",
-   "clic": 123,
-   "impressioni": 9103,
-   "ctr": 0.0135,
-   "posizione": 21.3
+   "clic": 120,
+   "impressioni": 7962,
+   "ctr": 0.0151,
+   "posizione": 22
   },
   {
    "country": "are",
    "clic": 1,
-   "impressioni": 24,
-   "ctr": 0.0417,
-   "posizione": 11.6
+   "impressioni": 7,
+   "ctr": 0.1429,
+   "posizione": 10.6
   },
   {
    "country": "che",
    "clic": 1,
-   "impressioni": 125,
-   "ctr": 0.008,
-   "posizione": 19.5
-  },
-  {
-   "country": "ago",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 11
+   "impressioni": 51,
+   "ctr": 0.0196,
+   "posizione": 20.7
   },
   {
    "country": "alb",
    "clic": 0,
-   "impressioni": 22,
+   "impressioni": 12,
    "ctr": 0,
-   "posizione": 23.1
+   "posizione": 30.6
   },
   {
    "country": "arg",
    "clic": 0,
-   "impressioni": 116,
+   "impressioni": 45,
    "ctr": 0,
-   "posizione": 15.3
+   "posizione": 22.3
   },
   {
    "country": "aus",
    "clic": 0,
-   "impressioni": 182,
+   "impressioni": 53,
    "ctr": 0,
-   "posizione": 11.7
+   "posizione": 14.3
   },
   {
    "country": "aut",
    "clic": 0,
-   "impressioni": 27,
+   "impressioni": 8,
    "ctr": 0,
-   "posizione": 17.3
+   "posizione": 18.4
   },
   {
    "country": "bel",
    "clic": 0,
-   "impressioni": 44,
+   "impressioni": 19,
    "ctr": 0,
-   "posizione": 15.4
+   "posizione": 16.5
   },
   {
    "country": "bfa",
@@ -31361,51 +30098,44 @@
   {
    "country": "bgd",
    "clic": 0,
-   "impressioni": 34,
+   "impressioni": 31,
    "ctr": 0,
-   "posizione": 26.5
+   "posizione": 27.8
   },
   {
    "country": "bgr",
    "clic": 0,
-   "impressioni": 10,
+   "impressioni": 7,
    "ctr": 0,
-   "posizione": 16.7
+   "posizione": 15
   },
   {
    "country": "bih",
    "clic": 0,
-   "impressioni": 7,
+   "impressioni": 5,
    "ctr": 0,
-   "posizione": 27.9
+   "posizione": 29.8
   },
   {
    "country": "bol",
    "clic": 0,
-   "impressioni": 241,
+   "impressioni": 102,
    "ctr": 0,
-   "posizione": 10
+   "posizione": 9.9
   },
   {
    "country": "bra",
    "clic": 0,
-   "impressioni": 536,
+   "impressioni": 170,
    "ctr": 0,
-   "posizione": 18.2
-  },
-  {
-   "country": "brn",
-   "clic": 0,
-   "impressioni": 7,
-   "ctr": 0,
-   "posizione": 11.4
+   "posizione": 32.9
   },
   {
    "country": "can",
    "clic": 0,
-   "impressioni": 344,
+   "impressioni": 167,
    "ctr": 0,
-   "posizione": 11.5
+   "posizione": 11.8
   },
   {
    "country": "chl",
@@ -31417,9 +30147,9 @@
   {
    "country": "chn",
    "clic": 0,
-   "impressioni": 32,
+   "impressioni": 16,
    "ctr": 0,
-   "posizione": 12.9
+   "posizione": 14
   },
   {
    "country": "civ",
@@ -31436,25 +30166,18 @@
    "posizione": 10
   },
   {
-   "country": "cod",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
-  },
-  {
    "country": "col",
    "clic": 0,
-   "impressioni": 17,
+   "impressioni": 11,
    "ctr": 0,
-   "posizione": 18.4
+   "posizione": 22.6
   },
   {
    "country": "cri",
    "clic": 0,
-   "impressioni": 27,
+   "impressioni": 26,
    "ctr": 0,
-   "posizione": 12.4
+   "posizione": 10.2
   },
   {
    "country": "cym",
@@ -31466,23 +30189,23 @@
   {
    "country": "cyp",
    "clic": 0,
-   "impressioni": 4,
+   "impressioni": 3,
    "ctr": 0,
-   "posizione": 50.8
+   "posizione": 63.3
   },
   {
    "country": "cze",
    "clic": 0,
-   "impressioni": 4,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 35.8
+   "posizione": 30
   },
   {
    "country": "deu",
    "clic": 0,
-   "impressioni": 94,
+   "impressioni": 47,
    "ctr": 0,
-   "posizione": 15.8
+   "posizione": 14.9
   },
   {
    "country": "dma",
@@ -31494,9 +30217,30 @@
   {
    "country": "dnk",
    "clic": 0,
-   "impressioni": 9,
+   "impressioni": 5,
    "ctr": 0,
-   "posizione": 12
+   "posizione": 11.8
+  },
+  {
+   "country": "dom",
+   "clic": 0,
+   "impressioni": 151,
+   "ctr": 0,
+   "posizione": 9.7
+  },
+  {
+   "country": "dza",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 10.5
+  },
+  {
+   "country": "ecu",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 19
   }
  ],
  "sitemap": [
@@ -31523,13 +30267,13 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-11-23T13:25:43.764Z",
+   "lastDownloaded": "2026-11-29T17:53:24.220Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "786",
+     "submitted": "777",
      "indexed": "0"
     }
    ]
