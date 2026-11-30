@@ -40,6 +40,8 @@ manca, la sezione *Problemi* dice cosa (di solito un accesso non ancora concesso
 
 Facoltativo: variabile `GSC_SITE` se la proprietà Search Console non è `sc-domain:quotaguru.it`.
 
+I dati GA4 esportati sono solo quelli di `www.quotaguru.it`: la stessa proprietà riceve anche il flusso dell'app Android "Guardiani dei Reami", che lo script esclude filtrando per host (`GA4_HOSTNAME` in `scripts/fetch-site-analytics.mjs`).
+
 ## Clic verso i bookmaker
 
 Il riepilogo ha la sezione **Clic verso i bookmaker**, con i clic sui pulsanti "Vai al sito" (evento `outbound_click`)

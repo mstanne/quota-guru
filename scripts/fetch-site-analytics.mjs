@@ -8,6 +8,8 @@
 //                                         the account must be "Visualizzatore" on GA4 and a user of Search Console
 //   variable GA4_PROPERTY_ID              numeric GA4 property id (Amministrazione → Dettagli della proprietà)
 //   variable GSC_SITE                     Search Console property, default "sc-domain:quotaguru.it"
+// Env GA4_HOSTNAME (not in the workflow, so the default applies): host whose GA4 traffic is exported, default
+// "www.quotaguru.it"; set it to an empty string to export the whole property.
 // Without the secret the script stops without errors. GA4 and Search Console are independent: if one is not set up
 // or fails, the other is still exported.
 //
@@ -28,6 +30,10 @@ const DAYS = Number(process.env.ANALYTICS_DAYS || 28);
 const WEEK = 7;
 const GSC_SITE = process.env.GSC_SITE || "sc-domain:quotaguru.it";
 const GA4_PROPERTY = (process.env.GA4_PROPERTY_ID || "").replace(/^properties\//, "").trim();
+// The GA4 property also receives an Android app's data stream ("Guardiani dei Reami", another project): every GA4
+// report is limited to the site's host, so the app's sessions, Google Play installs and ad clicks (google / cpc) are
+// not counted as visits to the site. Empty variable = whole property.
+const GA4_HOSTNAME = (process.env.GA4_HOSTNAME ?? "www.quotaguru.it").trim();
 
 const SCOPES = [
   "https://www.googleapis.com/auth/analytics.readonly",
@@ -73,11 +79,13 @@ const daysAgo = (n) => day(new Date(Date.now() - n * 86400000));
 async function ga4(token) {
   const url = `https://analyticsdata.googleapis.com/v1beta/properties/${GA4_PROPERTY}:runReport`;
   const range = [{ startDate: `${DAYS}daysAgo`, endDate: "yesterday" }];
+  const exact = (fieldName, value) => ({ filter: { fieldName, stringFilter: { matchType: "EXACT", value } } });
   const report = async (dimensions, metrics, { limit = 100, orderBy, event, days } = {}) => {
+    // only the site's own traffic (see GA4_HOSTNAME); plus only one event (e.g. outbound_click) when `event` is given
+    const filters = [...(GA4_HOSTNAME ? [exact("hostName", GA4_HOSTNAME)] : []), ...(event ? [exact("eventName", event)] : [])];
     const r = await call(token, url, {
       dateRanges: days ? [{ startDate: `${days}daysAgo`, endDate: "yesterday" }] : range,
-      // only one event (e.g. outbound_click) when `event` is given
-      ...(event ? { dimensionFilter: { filter: { fieldName: "eventName", stringFilter: { matchType: "EXACT", value: event } } } } : {}),
+      ...(filters.length ? { dimensionFilter: filters.length === 1 ? filters[0] : { andGroup: { expressions: filters } } } : {}),
       dimensions: dimensions.map((name) => ({ name })),
       metrics: metrics.map((name) => ({ name })),
       limit,
