@@ -30,9 +30,8 @@ const DAYS = Number(process.env.ANALYTICS_DAYS || 28);
 const WEEK = 7;
 const GSC_SITE = process.env.GSC_SITE || "sc-domain:quotaguru.it";
 const GA4_PROPERTY = (process.env.GA4_PROPERTY_ID || "").replace(/^properties\//, "").trim();
-// The GA4 property also receives an Android app's data stream ("Guardiani dei Reami", another project): every GA4
-// report is limited to the site's host, so the app's sessions, Google Play installs and ad clicks (google / cpc) are
-// not counted as visits to the site. Empty variable = whole property.
+// Every GA4 report is limited to the site's host, so only visits to www.quotaguru.it are counted (not, for example,
+// tests on the workers.dev address or another stream added to the property later). Empty variable = whole property.
 const GA4_HOSTNAME = (process.env.GA4_HOSTNAME ?? "www.quotaguru.it").trim();
 
 const SCOPES = [
