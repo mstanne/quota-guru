@@ -5,6 +5,7 @@ import { BetSlipProvider } from "./context/BetSlipContext";
 import { Header } from "./components/Header";
 import { HeroSection } from "./components/HeroSection";
 import { HowPredictionsWork } from "./components/HowPredictionsWork";
+import { FantaCard } from "./components/fantacalcio/FantaLinks";
 import { TelegramBanner } from "./components/TelegramBanner";
 import { BonusSection } from "./components/BonusSection";
 import { Footer } from "./components/Footer";
@@ -262,7 +263,8 @@ function HomePage() {
       <HeroSection />
       <BonusSection onViewAllClick={() => navigate(paths.bonus)} />
       <UpcomingMatches />
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-4 space-y-4">
+        <FantaCard />
         <TelegramBanner topic="home" />
       </div>
       <HowPredictionsWork />

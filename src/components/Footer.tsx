@@ -42,6 +42,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link to={paths.fantacalcio} className="text-slate-400 hover:text-white transition-colors">
+                  Consigli Fantacalcio
+                </Link>
+              </li>
+              <li>
                 <Link to={paths.tennis} className="text-slate-400 hover:text-white transition-colors">
                   Tennis
                 </Link>

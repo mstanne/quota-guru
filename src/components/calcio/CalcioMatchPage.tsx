@@ -60,6 +60,7 @@ import { matchBroadcast } from "../../lib/tvSchedule";
 import { BroadcastRow } from "../media/BroadcastInfo";
 import { ArchivedOrNotFound } from "../../lib/archive";
 import { TelegramBanner } from "../TelegramBanner";
+import { FantaCard } from "../fantacalcio/FantaLinks";
 import { SummaryVideo } from "../media/SummaryVideo";
 import { matchVideo } from "../../data/matchVideos";
 import { track } from "../../lib/analytics";
@@ -592,6 +593,9 @@ export function MatchView({ data, match, event }: { data: CompetitionData; match
             </dl>
           </section>
           <MiniStandings competition={competition} match={match} />
+          {!finished && competition.slug === "serie-a" && (
+            <FantaCard stacked about={`${teamName(match.homeTeam)} – ${teamName(match.awayTeam)}`} />
+          )}
           {!finished && (
             <TelegramBanner topic={competition.slug === "serie-a" ? "formazioni" : "partita"} stacked />
           )}

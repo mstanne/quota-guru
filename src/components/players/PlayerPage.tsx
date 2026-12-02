@@ -12,6 +12,7 @@ import { NotFoundPage } from "../NotFoundPage";
 import { PlayerSeasonDetail } from "./PlayerSeasonDetail";
 import { PlayerHistory } from "./PlayerHistory";
 import { PageHeader } from "../layout/PageHeader";
+import { FantaPlayerLine } from "../fantacalcio/FantaLinks";
 import { TeamBadge } from "../calcio/MatchRow";
 import { Card, Facts, SectionTitle, age, formatDate, num } from "../teams/TeamUi";
 import { teamName } from "../../lib/teamDisplay.mjs";
@@ -210,6 +211,7 @@ function NextMatchCard({ player: p }: { player: FootballPlayer }) {
       >
         Pronostico {teamName(n.home)} – {teamName(n.away)} e probabili marcatori →
       </Link>
+      {n.competition.slug === "serie-a" && <FantaPlayerLine name={p.name} />}
     </Card>
   );
 }
