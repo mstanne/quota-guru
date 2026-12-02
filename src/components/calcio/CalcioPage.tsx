@@ -3,7 +3,7 @@ import { hasStrengthRanking, strengthRankingPath } from "../../lib/strengthRanki
 import { PUNTO_BASE, hasPunto } from "../../lib/punto";
 import { useParams } from "react-router";
 import { Link } from "../../lib/links";
-import { BarChart3, CalendarCheck, CalendarDays, History, ListOrdered, Trophy } from "lucide-react";
+import { BarChart3, CalendarCheck, CalendarDays, History, ListOrdered, Shirt, Trophy } from "lucide-react";
 import { hasSeasons, seasonsHubPath, seasonsIndex, seasonsPath } from "../../lib/seasons";
 import {
   competitionPath,
@@ -242,6 +242,12 @@ export function CalcioPage() {
             <Link to={competition ? seasonsPath(competition.slug) : seasonsHubPath} className={headerLinkClass}>
               <History className="w-4 h-4 text-slate-300" aria-hidden="true" />
               {competition ? "Stagioni passate" : "Albo d'oro e stagioni passate"}
+            </Link>
+          )}
+          {competition?.slug === "serie-a" && (
+            <Link to="/fantacalcio" className={headerLinkClass}>
+              <Shirt className="w-4 h-4 text-slate-300" aria-hidden="true" />
+              Consigli Fantacalcio
             </Link>
           )}
           {!competition && hasPunto() && (
