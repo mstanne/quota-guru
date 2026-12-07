@@ -851,11 +851,15 @@
   "live:formazioni:1550226": {
    "at": "2026-12-07T17:00:46.339Z",
    "messageId": 190
+  },
+  "live:academy:2026-12-07": {
+   "at": "2026-12-07T17:07:51.354Z",
+   "messageId": 191
   }
  },
  "academy": {
   "test": 2,
-  "live": 6
+  "live": 7
  },
  "tris": {
   "test": {
