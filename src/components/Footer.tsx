@@ -5,6 +5,7 @@ import { paths } from "../routes";
 import { isFilled, site } from "../data/site";
 import { ResponsibleFooterBlock } from "./responsible/ResponsibleGambling";
 import { ConsentSettingsLink } from "./privacy/ConsentBanner";
+import { seasonsHubPath, seasonsIndex } from "../lib/seasons";
 
 // Only profiles configured in src/data/site.ts are shown (no dead "#" links).
 const socialLinks = [
@@ -61,11 +62,14 @@ export function Footer() {
                   Squadre di calcio
                 </Link>
               </li>
-              <li>
-                <Link to="/calcio/stagioni" className="text-slate-400 hover:text-white transition-colors">
-                  Albo d'oro e stagioni passate
-                </Link>
-              </li>
+              {/* only when the build has the season pages (scripts/derive-seasons.mjs): never a link to a 404 */}
+              {seasonsIndex.length > 0 && (
+                <li>
+                  <Link to={seasonsHubPath} className="text-slate-400 hover:text-white transition-colors">
+                    Albo d'oro e stagioni passate
+                  </Link>
+                </li>
+              )}
               <li>
                 <Link to={paths.squadreNba} className="text-slate-400 hover:text-white transition-colors">
                   Squadre NBA
