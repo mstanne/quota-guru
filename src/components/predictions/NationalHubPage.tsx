@@ -7,7 +7,7 @@ import { competitionPath, isLive, isUpcoming, romeDay, standingsPath } from "../
 import { useNationalCompetitionData } from "../../lib/footballData";
 import { nationalHubMeta } from "../../lib/nationalHub";
 import { nationalTrackRecord } from "../../lib/trackRecordFootball";
-import { hasSeasons, seasonsPath } from "../../lib/seasons";
+import { hasSeasons, seasonsHubPath, seasonsIndex, seasonsPath } from "../../lib/seasons";
 import { findFootballRef, teamPaths } from "../../lib/teams";
 import { usePageMeta } from "../../lib/pageMeta";
 import { PageHeader } from "../layout/PageHeader";
@@ -135,12 +135,14 @@ export function NationalHubPage() {
                 Il tris delle nazionali: le 3 partite più prevedibili di ogni finestra
               </Link>
             </li>
-            <li>
-              <Link to="/calcio/stagioni" className={`${linkCls} inline-flex items-center gap-2`}>
-                <Trophy className="w-4 h-4" aria-hidden="true" />
-                Albo d'oro ed edizioni passate di Mondiali, Europei, Nations League e degli altri tornei
-              </Link>
-            </li>
+            {seasonsIndex.length > 0 && (
+              <li>
+                <Link to={seasonsHubPath} className={`${linkCls} inline-flex items-center gap-2`}>
+                  <Trophy className="w-4 h-4" aria-hidden="true" />
+                  Albo d'oro ed edizioni passate di Mondiali, Europei, Nations League e degli altri tornei
+                </Link>
+              </li>
+            )}
             <li>
               <Link to="/bilancio-pronostici" className={`${linkCls} inline-flex items-center gap-2`}>
                 <ShieldCheck className="w-4 h-4" aria-hidden="true" />

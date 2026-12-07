@@ -7,10 +7,15 @@
 //        src/data/results/football-<competition>.json                 match pages that exist (links)
 // Writes src/data/seasons/<competition>/<season>.json                 one file per season page (loaded on demand)
 //        src/data/seasons/index.json                                  competitions, seasons, winners (routes, links)
-//        data/stagioni/                                               copy of the above, kept with the data
+//        .cache/match-details/stagioni/                               copy of the above, kept between runs
 //
 // The archive is in the full data runs only. Without it (quick live-score runs, local builds) the pages are rebuilt
-// from data/stagioni/ (part of the data snapshot of the last full run) or, failing that, the committed files stay.
+// from the copy in .cache/match-details/stagioni/ (workflow cache shared by deploy.yml and live-scores.yml, and saved
+// with the state in the private data repository) or, failing that, from data/stagioni/ (where the copy was kept until
+// December 2026: it was never in the data snapshot of live-scores.yml, so every quick run published the site without
+// the season pages). Without either copy the committed files stay.
+// A run whose archive yields no season at all (e.g. the archive could not be restored and was started from scratch)
+// keeps the last good copy instead of replacing it with an empty one.
 //
 // Only complete past seasons get a page: the current one is on the competition's own pages. Standings: the official
 // final table (API-Football) when the archive has it, otherwise computed from the results (and the page says so).
@@ -24,7 +29,8 @@ import { isCalendarSeason, isNationalCup } from "./lib/leagues.mjs";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const ARCHIVE = path.join(root, "data", "archivio");
 const OUT = path.join(root, "src", "data", "seasons");
-const KEEP = path.join(root, "data", "stagioni");
+const KEEP = path.join(root, ".cache", "match-details", "stagioni");
+const OLD_KEEP = path.join(root, "data", "stagioni");
 
 // competitions kept in the archive only (scripts/backfill-archive.mjs), shown after the site's ones. Coppa Italia was
 // one of them until it became a competition of the site (November 2026, scripts/lib/leagues.mjs)
@@ -345,10 +351,8 @@ function nationalEditions(c, calcio, progress, linkOf, crestOf) {
 function main() {
   const calcio = path.join(ARCHIVE, "calcio");
   if (!fs.existsSync(calcio)) {
-    if (fs.existsSync(path.join(KEEP, "index.json"))) {
-      copyDir(KEEP, OUT);
-      console.log("Stagioni passate: archivio assente, uso la copia dell'ultimo aggiornamento completo.");
-    } else console.log("Stagioni passate: archivio assente, restano i file presenti.");
+    if (useKeptCopy()) console.log("Stagioni passate: archivio assente, uso la copia dell'ultimo aggiornamento completo.");
+    else console.log("Stagioni passate: archivio assente e nessuna copia salvata, restano i file presenti.");
     return;
   }
 
@@ -454,8 +458,22 @@ function main() {
       console.log(`Edizioni passate ${c.name}: ${seasons.length}`);
     }
   }
+  if (!index.competitions.length && useKeptCopy()) {
+    console.warn("Stagioni passate: l'archivio non ha nessuna stagione completa, uso la copia dell'ultimo aggiornamento completo.");
+    return;
+  }
   write(path.join(OUT, "index.json"), index);
   copyDir(OUT, KEEP);
+}
+
+/** Copies the last good season pages (with at least one competition) into src/data/seasons; false if there is none. */
+function useKeptCopy() {
+  for (const dir of [KEEP, OLD_KEEP]) {
+    if (!read(path.join(dir, "index.json"), { competitions: [] }).competitions?.length) continue;
+    copyDir(dir, OUT);
+    return true;
+  }
+  return false;
 }
 
 try {
