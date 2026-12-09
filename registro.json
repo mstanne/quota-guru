@@ -939,11 +939,15 @@
   "live:studio-pronostico:1001635650": {
    "at": "2026-12-09T16:07:48.842Z",
    "messageId": 212
+  },
+  "live:academy:2026-12-09": {
+   "at": "2026-12-09T17:07:45.480Z",
+   "messageId": 213
   }
  },
  "academy": {
   "test": 2,
-  "live": 7
+  "live": 8
  },
  "tris": {
   "test": {
