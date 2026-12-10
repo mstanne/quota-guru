@@ -154,15 +154,20 @@ export function LeadersPage() {
           />
         </div>
         <p className="text-slate-400 text-sm">
-          Dati API-Football, solo {c.name}. Vedi anche la{" "}
-          <Link to={standingsPath(c)} className="text-action-text hover:text-action-text-hover">
-            classifica
-          </Link>{" "}
-          e le{" "}
-          <Link to={goalStatsPath(c)} className="text-action-text hover:text-action-text-hover">
-            statistiche Under/Over
-          </Link>
-          .
+          Dati API-Football, solo {c.name}.
+          {c.standings.length > 0 && (
+            <>
+              {" "}Vedi anche la{" "}
+              <Link to={standingsPath(c)} className="text-action-text hover:text-action-text-hover">
+                classifica
+              </Link>{" "}
+              e le{" "}
+              <Link to={goalStatsPath(c)} className="text-action-text hover:text-action-text-hover">
+                statistiche Under/Over
+              </Link>
+              .
+            </>
+          )}
         </p>
       </div>
     </div>
