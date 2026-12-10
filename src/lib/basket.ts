@@ -186,10 +186,11 @@ export function nbaCard(
 }
 
 /** Visible H1 of a game page (same text as BasketGamePage). */
-export function gameHeadline(g: BasketGame) {
+/** `published`: false for a final game with no prediction published before tip-off (none is shown). */
+export function gameHeadline(g: BasketGame, published = true) {
   const t = `${g.home.shortName ?? g.home.name} – ${g.away.shortName ?? g.away.name}`;
   return isGameFinished(g)
-    ? `${t} ${g.score.home}-${g.score.away}: risultato e pronostico (${formatLongDate(g.utcDate)})`
+    ? `${t} ${g.score.home}-${g.score.away}: risultato ${published ? "e pronostico" : "e statistiche"} (${formatLongDate(g.utcDate)})`
     : `Pronostico ${t} (${formatLongDate(g.utcDate)})`;
 }
 
@@ -199,6 +200,8 @@ export function gameMeta(
   predicted = false,
   video?: { video: string; title: string; published: string },
   venue?: EventVenue | null,
+  /** the page shows a prediction (published before tip-off once the game has started): headline wording */
+  shown = predicted,
 ) {
   const when = `${formatDay(g.utcDate)} ore ${formatTime(g.utcDate)}`;
   const path = gamePath(g);
@@ -219,7 +222,7 @@ export function gameMeta(
       : `${shortPair(g)}: ${predicted ? "pronostico NBA e probabilità" : "orario NBA"} (${day})`,
     description,
     archive: isGameFinished(g),
-    ...(canonical === path ? { article: { headline: gameHeadline(g), section: "NBA" } } : {}),
+    ...(canonical === path ? { article: { headline: gameHeadline(g, shown), section: "NBA" } } : {}),
     jsonLd: canonical !== path ? [] : nbaEventLd(g, path, description, video, venue),
   };
 }
@@ -285,7 +288,7 @@ export function basketRoutes(
     nbaMeta,
     ...(lbaStandings.length ? [lbaMeta] : []),
     ...(hasNbaStandings() ? [nbaStandingsMeta()] : []),
-    ...nbaGames.map((g) => withCard(gameMeta(g, predicted(g.id), video(g.id), venue(g)), g)),
+    ...nbaGames.map((g) => withCard(gameMeta(g, predicted(g.id), video(g.id), venue(g), !!shownPrediction(g)), g)),
     ...nbaPairSlugs().map((slug) => {
       const next = nextOfNbaPair(nbaPairGames(slug));
       const g = next ?? nbaPairGames(slug).at(-1)!;

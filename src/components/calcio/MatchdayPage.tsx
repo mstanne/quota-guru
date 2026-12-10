@@ -60,9 +60,9 @@ function roundSummary(d: Matchday, data: CompetitionData) {
 }
 
 function MatchCard({ c, m, data }: { c: Competition; m: Match; data: CompetitionData }) {
-  // started matches: the prediction as it was published (archive), else the recalculated one
+  // started matches: only the prediction as it was published (archive), never one recalculated afterwards
   const archived = !isUpcoming(m) ? data.archived(m.id) : undefined;
-  const p = archived ? { ...archived.prediction, pre: true } : data.prediction(m.id);
+  const p = archived ? { ...archived.prediction, pre: true } : isUpcoming(m) ? data.prediction(m.id) : undefined;
   const finished = isFinished(m);
   const live = isLive(m);
   const pending = isResultPending(m);

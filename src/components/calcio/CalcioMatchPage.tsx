@@ -260,6 +260,7 @@ export function CalcioMatchPage() {
           isFinished(match) ? highlightFor(competition.slug, match.id) : undefined,
           undefined,
           isFinished(match) ? footballDetailsFor(match.id) : undefined,
+          isUpcoming(match) ? !!data.prediction(match.id) : !!data.archived(match.id),
         )
       : null,
   );
@@ -285,9 +286,10 @@ export function MatchView({ data, match, event }: { data: CompetitionData; match
   const home = standingOf(competition, match.homeTeam.id);
   const away = standingOf(competition, match.awayTeam.id);
   const h2h = data.headToHead(match);
-  // once the match has started, show the prediction as it was published (archive), else the recalculated one
+  // once the match has started, only the prediction as it was published (archive): a match with no published
+  // prediction (before the archive began, 27 October 2026) shows none, never one recalculated afterwards
   const archived = !isUpcoming(match) ? data.archived(match.id) : undefined;
-  const prediction = archived ? { ...archived.prediction, pre: true } : data.prediction(match.id);
+  const prediction = archived ? { ...archived.prediction, pre: true } : isUpcoming(match) ? data.prediction(match.id) : undefined;
   const highlight = finished ? highlightFor(competition.slug, match.id) : undefined;
   // full details once downloaded; until then (and while the match is played) the live data of the quick updates
   const details = finished ? (footballDetailsFor(match.id) ?? match.live) : undefined;
@@ -338,7 +340,7 @@ export function MatchView({ data, match, event }: { data: CompetitionData; match
             )}
           </nav>
 
-          <h1 className="text-white text-2xl sm:text-3xl leading-tight text-center mb-4">{matchHeadline(match, !info)}</h1>
+          <h1 className="text-white text-2xl sm:text-3xl leading-tight text-center mb-4">{matchHeadline(match, !info, !isFinished(match) || !!prediction)}</h1>
           <div className="flex flex-wrap items-center justify-center gap-2 mb-6 text-sm">
             <span className="px-2 py-0.5 rounded-md bg-slate-800 text-slate-300">{competition.name}</span>
             {roundLabel(match) &&

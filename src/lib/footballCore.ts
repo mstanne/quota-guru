@@ -564,11 +564,12 @@ export function footballCard(c: CompetitionRef, m: Match, p: Prediction | undefi
 }
 
 /** Visible H1 of a match page: "Pronostico Juventus – Inter (22 novembre 2026)" / "Juventus – Inter 2-1: …". */
-/** `predictions`: false for the lower divisions shown only for information (no prediction on their pages). */
-export function matchHeadline(m: Match, predictions = true) {
+/** `predictions`: false for the lower divisions shown only for information (no prediction on their pages).
+ *  `published`: false for a finished match with no prediction published before kick-off (none is shown). */
+export function matchHeadline(m: Match, predictions = true, published = true) {
   const teams = `${teamName(m.homeTeam)} – ${teamName(m.awayTeam)}`;
   const date = formatLongDate(m.utcDate);
-  if (!predictions)
+  if (!predictions || (isFinished(m) && !published))
     return isFinished(m)
       ? `${teams} ${m.score.fullTime.home}-${m.score.fullTime.away}: risultato e tabellino (${date})`
       : `${teams}: orario, classifica e precedenti (${date})`;
@@ -601,6 +602,8 @@ export function matchMeta(
   video?: { video: string; title: string; published: string },
   venue?: EventVenue | null,
   details?: FootballDetails | null,
+  /** the page shows a prediction (published before kick-off once the match has started): headline wording */
+  shown = predicted,
 ) {
   const teams = `${teamName(m.homeTeam)} – ${teamName(m.awayTeam)}`;
   const when = `${formatDay(m.utcDate)} ore ${formatTime(m.utcDate)}`;
@@ -632,7 +635,7 @@ export function matchMeta(
           : `${teams} (${formatDayMonth(m.utcDate)}): ${predicted ? "pronostico, orario e precedenti" : "orario, classifica e precedenti"}`,
     description,
     archive: isFinished(m),
-    ...(canonical === path ? { article: { headline: matchHeadline(m, !c.info), section: c.name } } : {}),
+    ...(canonical === path ? { article: { headline: matchHeadline(m, !c.info, shown), section: c.name } } : {}),
     // lower divisions (information only, no prediction) and cup matches the model cannot predict (clubs of leagues it
     // does not follow): reachable, but kept out of the index and of the sitemap
     ...(c.info || (c.cup && !predicted) ? { index: false } : {}),

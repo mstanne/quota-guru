@@ -22,6 +22,7 @@ import crypto from "node:crypto";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { writeCard } from "./lib/og-cards.mjs";
 import { outOfIndex } from "./lib/search-index.mjs";
+import { cleanStoredPage, needsCleaning, readPublished } from "./lib/unpublished-predictions.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const dist = path.join(root, "dist");
@@ -489,16 +490,24 @@ for (const meta of routes) {
 }
 
 // ---------- archived pages (finished matches no longer in the data) ----------
+// predictions actually published before kick-off (scripts/archive-predictions.mjs): stored pages of older matches
+// lose the recalculated one they showed (scripts/lib/unpublished-predictions.mjs)
+const published = readPublished(path.resolve(root, process.env.PREDICTION_ARCHIVE_DIR ?? ".cache/predictions-archive"));
+let cleaned = 0;
 let restored = 0;
 let unreadable = 0;
 if (fs.existsSync(archiveDir)) {
   for (const name of fs.readdirSync(archiveDir).filter((n) => n.endsWith(".json.gz"))) {
-    const entry = readArchive(path.join(archiveDir, name));
+    let entry = readArchive(path.join(archiveDir, name));
     if (!entry?.meta?.path || typeof entry.html !== "string") {
       unreadable++;
       continue;
     }
     if (live.has(entry.meta.path)) continue;
+    if (needsCleaning(entry.meta, published)) {
+      entry = { ...entry, ...cleanStoredPage(entry.html, entry.meta) };
+      cleaned++;
+    }
     // the same match is published under its new URL (renamed team, new date): the old copy becomes a bridge below
     const now = entry.meta.key && keyPaths[entry.meta.key];
     if (now && now !== entry.meta.path && live.has(now)) {
@@ -569,6 +578,7 @@ nextState.moved = autoMoved;
 if (autoBridges) console.log(`prerender: ${autoBridges} pagine ponte per partite che hanno cambiato indirizzo`);
 
 // old round URLs (/calcio/<lega>/giornata/<n>) of rounds published only from the archive: bridge to the new URL
+if (cleaned) console.log(`prerender: ${cleaned} partite archiviate senza il pronostico ricalcolato (mai pubblicato prima della partita)`);
 let roundBridges = 0;
 for (const p of [...live]) {
   const m = p.match(/^\/pronostici\/([^/]+)\/(?:fase-campionato-)?giornata-(\d{1,3})$/);
