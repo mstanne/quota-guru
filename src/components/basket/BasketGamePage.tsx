@@ -55,7 +55,11 @@ const card = "rounded-xl border border-slate-800 bg-slate-900 p-5";
 export function BasketGamePage() {
   const { partita } = useParams();
   const game = findGame(partita);
-  usePageMeta(game ? gameMeta(game, !!basketPredictionFor(game.id)) : null);
+  usePageMeta(
+    game
+      ? gameMeta(game, !!basketPredictionFor(game.id), undefined, undefined, game.status === "scheduled" ? !!basketPredictionFor(game.id) : !!archivedBasketPredictionFor(game.id))
+      : null,
+  );
   if (!game) return <ArchivedOrNotFound />;
   return <GameView game={game} />;
 }
@@ -83,9 +87,10 @@ export function GameView({ game, event = false }: { game: BasketGame; event?: bo
           time: formatTime(game.utcDate),
         }
       : undefined;
-  // once the game has started, show the prediction as it was published (archive), else the recalculated one
+  // once the game has started, only the prediction as it was published (archive): a game with no published
+  // prediction (before the archive began) shows none, never one recalculated afterwards
   const archived = game.status !== "scheduled" ? archivedBasketPredictionFor(game.id) : undefined;
-  const prediction = archived ? { ...archived.prediction, pre: true } : basketPredictionFor(game.id);
+  const prediction = archived ? { ...archived.prediction, pre: true } : game.status === "scheduled" ? basketPredictionFor(game.id) : undefined;
   const highlight = finished ? highlightFor("nba", game.id) : undefined;
   const details = finished ? nbaDetailsFor(game.id) : undefined;
 
@@ -119,7 +124,7 @@ export function GameView({ game, event = false }: { game: BasketGame; event?: bo
             )}
           </nav>
           <h1 className="text-white text-2xl sm:text-3xl leading-tight text-center mb-4">
-            {gameHeadline(game)}
+            {gameHeadline(game, !finished || !!prediction)}
           </h1>
           <div className="flex flex-wrap items-center justify-center gap-2 mb-6 text-sm">
             <span className="px-2 py-0.5 rounded-md bg-slate-800 text-slate-300">NBA</span>

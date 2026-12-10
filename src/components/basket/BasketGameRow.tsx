@@ -129,6 +129,6 @@ function nbaOutcome(g: BasketGame): PickOutcome | undefined {
     spoken: `vittoria ${(p.fav === 0 ? g.home : g.away).name}`,
     prob: p.p[p.fav],
     hit: winner === p.fav,
-    published: true,
+    published: !!archived,
   };
 }

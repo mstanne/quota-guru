@@ -109,13 +109,9 @@ export const routes = [trackRecordMeta(), ...(hasStrengthRanking() ? [strengthRa
   (id) => !!basketPredictionFor(id),
   (id) => highlightFor("nba", id),
   (g) => nbaVenues.get(g.home.id) ?? null,
-  // the prediction the page shows: as published before tip-off once the game has started
-  // (same rule as BasketGamePage: a final game shows only a prediction made before tip-off)
-  (g) => {
-    const archived = g.status !== "scheduled" ? archivedBasketPredictionFor(g.id)?.prediction : undefined;
-    const p = archived ?? basketPredictionFor(g.id);
-    return g.status === "final" && !archived && !basketPredictionFor(g.id)?.pre ? undefined : p;
-  },
+  // the prediction the page shows (same rule as BasketGamePage): the current one before tip-off, then only the one
+  // published before tip-off (archive), never one recalculated afterwards
+  (g) => (g.status === "scheduled" ? basketPredictionFor(g.id) : archivedBasketPredictionFor(g.id)?.prediction),
 ), ...tennisRoutes(), ...guideRoutes(), ...offerRoutes(), ...operatorRoutes(), ...topicRoutes(), ...teamRoutes(), ...resultsRoutes(), ...seasonsRoutes()];
 
 /** `archivedHtml`: stored HTML of a finished match no longer in the data (see src/lib/archive.tsx). */

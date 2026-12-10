@@ -28,6 +28,7 @@ export function footballRoutes(venueOf: (teamId: number) => EventVenue | null = 
         highlightOf(competition, match),
         venueOf(match.homeTeam.id),
         isFinished(match) ? footballDetailsFor(match.id) : undefined,
+        !!shownPrediction(match),
       );
       const card = meta.article ? footballCard(competition, match, shownPrediction(match)) : null;
       return card ? { ...meta, card } : meta;
@@ -37,14 +38,12 @@ export function footballRoutes(venueOf: (teamId: number) => EventVenue | null = 
   ];
 }
 
-/** The prediction a match page shows: as published before kick-off once the match has started. */
-/** Same rule as the match page (CalcioMatchPage): the archived copy once the match has started, else the current one;
- *  a finished match shows a prediction only if it was made before kick-off. */
+/** The prediction a match page shows (same rule as CalcioMatchPage): the current one before kick-off, then only the
+ *  one published before kick-off (archive), never one recalculated afterwards. */
 function shownPrediction(m: Match) {
-  const archived = isUpcoming(m) ? undefined : archivedPredictionFor(m.id);
-  if (archived) return { ...archived.prediction, pre: true };
-  const p = predictionFor(m.id);
-  return isFinished(m) && !p?.pre ? undefined : p;
+  if (isUpcoming(m)) return predictionFor(m.id);
+  const archived = archivedPredictionFor(m.id);
+  return archived ? { ...archived.prediction, pre: true } : undefined;
 }
 
 /** One evergreen page per fixture (home team, away team) with a meeting in the data. */
