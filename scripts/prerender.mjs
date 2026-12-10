@@ -96,6 +96,44 @@ function trackKey(key, p) {
 }
 
 const archiveFile = (p) => path.join(archiveDir, `${sha1(p).slice(0, 20)}.json.gz`);
+// Internal links that would only redirect or answer 404 (Search Console, December 2026): old hubs /calcio/<lega>
+// (now /pronostici/<lega>), matches and pairs renamed since (autoMoved), and player links built from an abbreviated
+// name ("s-musah-432519") while the page uses the full one (src/data/players/slugs.json). Each is pointed straight at
+// the page that exists, so crawlers neither follow a 301 nor meet a 404. Pages with a route of their own never change.
+const routePaths = new Set(routes.filter((r) => !r.redirect).map((r) => r.path));
+const playerSlugs = readJsonFile(path.join(root, "src", "data", "players", "slugs.json"));
+const directCache = new Map();
+/** Final page of an internal path that only redirects, null if the path is a page (or unknown). */
+function directTarget(p) {
+  if (directCache.has(p)) return directCache.get(p);
+  let t = null;
+  const player = p.match(/^\/calcio\/giocatori\/([^/]+)-(\d+)$/);
+  if (player) {
+    const slug = playerSlugs[player[2]];
+    if (slug && slug !== player[1]) t = `/calcio/giocatori/${slug}-${player[2]}`;
+  } else if (!routePaths.has(p)) {
+    let cur = p;
+    for (let i = 0; i < 5; i++) {
+      const next = autoMoved[cur] ?? legacyTarget(cur);
+      if (!next || next === cur) break;
+      cur = next;
+      if (routePaths.has(cur)) break;
+    }
+    // only towards a page that is published: one with a route, or a finished match kept in the archive
+    if (cur !== p && (routePaths.has(cur) || fs.existsSync(archiveFile(cur)))) t = cur;
+  }
+  directCache.set(p, t);
+  return t;
+}
+const linkPrefix = new RegExp(`href="${basename.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(/(?:calcio|basket|pronostici)/[^"?#]*)([?#][^"]*)?"`, "g");
+/** Internal links of a rendered page pointed straight at their final URL (see directTarget). */
+const directLinks = (html) =>
+  html.replace(linkPrefix, (all, p, rest = "") => {
+    const slash = p.endsWith("/");
+    const target = directTarget(slash ? p.slice(0, -1) : p);
+    return target ? `href="${basename}${target}${slash ? "/" : ""}${rest}"` : all;
+  });
+
 function readArchive(file) {
   try {
     return JSON.parse(zlib.gunzipSync(fs.readFileSync(file)).toString("utf8"));
@@ -374,8 +412,10 @@ const pageTitles = new Map();
 // the build (14 November 2026: peak 15.4 GB; with this, 5 GB). Needs `node --expose-gc` (package.json, "build").
 let emitted = 0;
 const GC_EVERY = 500;
-function emit(meta0, appHtml, main = mainContent(appHtml), { restoredFromArchive = false } = {}) {
+function emit(meta0, rendered, stored, { restoredFromArchive = false } = {}) {
   if (++emitted % GC_EVERY === 0) globalThis.gc?.();
+  const appHtml = directLinks(rendered);
+  const main = stored === undefined ? mainContent(appHtml) : directLinks(stored);
   // an evergreen match page is "resting" (only the last result) when live with `archive`, or restored from the archive
   const resting = !!meta0.event && (meta0.archive === true || restoredFromArchive);
   const reason = meta0.index !== false && outOfIndex(meta0.path, { ...searchPolicy, today, resting });
@@ -493,6 +533,14 @@ if (fs.existsSync(archiveDir)) {
 // GitHub Pages has no redirects: the old URL gets a bridge page while its target exists. An old URL used again by a
 // real page is forgotten; one whose target is gone (match out of the data and not archived) waits for later builds.
 let autoBridges = 0;
+/** Published hub of the competition (or section) of a path: /pronostici/<lega>, /calcio/<lega>, /calcio/squadre... */
+function hubOf(p) {
+  const m = p.match(/^\/(?:calcio|pronostici)\/([^/]+)/);
+  if (!m) return null;
+  const old = `/calcio/${m[1]}`;
+  for (const c of [legacyTarget(old), `/pronostici/${m[1]}`, old]) if (c && live.has(c) && c !== p) return c;
+  return null;
+}
 const finalTarget = (p) => {
   const seen = new Set();
   while (autoMoved[p] && !seen.has(p)) {
@@ -508,8 +556,11 @@ for (const from of Object.keys(autoMoved)) {
     continue;
   }
   autoMoved[from] = to;
-  if (!live.has(to)) continue;
-  emitBridge(from, to, pageTitles.get(to) ?? "Pagina spostata");
+  // target not published in this build (match out of the data and not archived): until it comes back, the old URL
+  // leads to its competition, so it does not answer 404 (Search Console); the next builds retry the target itself
+  const dest = live.has(to) ? to : hubOf(from);
+  if (!dest) continue;
+  emitBridge(from, dest, pageTitles.get(dest) ?? "Pagina spostata");
   live.add(from);
   autoBridges++;
 }

@@ -111,11 +111,13 @@ function RestingEvent({ data, list }: { data: CompetitionData; list: Match[] }) 
                 Tutti i pronostici di {c.name}
               </Link>
             </li>
-            <li>
-              <Link to={standingsPath(c)} className="text-action-text hover:text-action-text-hover">
-                Classifica {c.name}
-              </Link>
-            </li>
+            {c.standings.length > 0 && (
+              <li>
+                <Link to={standingsPath(c)} className="text-action-text hover:text-action-text-hover">
+                  Classifica {c.name}
+                </Link>
+              </li>
+            )}
           </ul>
         </aside>
 
