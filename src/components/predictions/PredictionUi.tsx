@@ -304,9 +304,8 @@ export function FairOddsStrip({ items }: { items: { label: string; p: number }[]
           Cos'è la quota equa?
         </summary>
         <p className="mt-2 text-slate-400 text-xs leading-relaxed">
-          La quota equa è 1 ÷ la probabilità stimata: il prezzo dell'esito senza il margine dell'operatore. Non è una quota
-          offerta da un bookmaker. Una quota di mercato più alta della quota equa indica solo che il mercato stima
-          quell'esito meno probabile del modello, non che la giocata sia conveniente: il modello può sbagliare.{" "}
+          1 ÷ la probabilità stimata, senza margine: non è la quota di un bookmaker e non indica una giocata
+          conveniente.{" "}
           <Link to={FAIR_ODDS_GUIDE} className="text-action-text hover:text-action-text-hover">
             Come si legge
           </Link>
@@ -359,8 +358,7 @@ export function PredictionPanel({
       </div>
       <p className="text-slate-400 text-sm mb-5">
         {publishedAt ? <PublishedNote iso={publishedAt} /> : null}
-        Probabilità stimate da un modello statistico sui risultati delle ultime stagioni, con la quota equa
-        corrispondente. Non sono quote di un operatore né consigli di gioco.
+        Stime del modello statistico, non quote né consigli di gioco.
       </p>
 
       <ProbabilityBar prediction={p} home={home} away={away} />
@@ -435,8 +433,7 @@ export function PredictionPanel({
       <p className="mt-5 flex items-start gap-2 text-slate-400 text-xs">
         <Info className="w-4 h-4 shrink-0 mt-px" aria-hidden="true" />
         <span>
-          Il modello considera solo i gol segnati e subiti (con più peso alle partite recenti) e il fattore campo: non
-          conosce infortuni, squalifiche o turnover. Come funziona:{" "}
+          Non conosce infortuni, squalifiche e turnover:{" "}
           <Link to={`${paths.metodologia}#pronostici`} className="text-action-text hover:text-action-text-hover">
             metodologia dei pronostici
           </Link>

@@ -66,6 +66,51 @@ export function footballReasons(p: Prediction, c: Competition, m: Match): string
   return out.slice(0, 3);
 }
 
+/**
+ * What sets this match apart from the others of its round, from the model's own numbers: the most (or fewest) goals
+ * expected, the clearest favourite, the most balanced match. One sentence or null (nothing stands out, a knockout
+ * round, too few predictions). A fact only this page can state, unlike the explanations every match page shares
+ * (12 December 2026, see scripts/lib/search-index.mjs).
+ */
+export function matchStandout(
+  p: Prediction,
+  c: Competition,
+  m: Match,
+  predictionOf: (id: number) => Prediction | undefined,
+): string | null {
+  if (!m.matchday || (m.stage !== "REGULAR_SEASON" && m.stage !== "LEAGUE_STAGE")) return null;
+  const round = c.matches
+    .filter((x) => x.matchday === m.matchday && x.stage === m.stage && x.status !== "CANCELLED")
+    .map((x) => ({ x, q: x.id === m.id ? p : predictionOf(x.id) }))
+    .filter((r): r is { x: Match; q: Prediction } => !!r.q);
+  if (round.length < 5 || !round.some((r) => r.x.id === m.id)) return null;
+  const label = m.stage === "LEAGUE_STAGE" ? `${m.matchday}ª giornata della fase campionato` : `${m.matchday}ª giornata`;
+  const pc = (x: number) => `${Math.round(x * 100)}%`;
+  /** True when this match alone has the highest value of `f` in the round (a shared first place says nothing). */
+  const alone = (f: (q: Prediction) => number) => {
+    const mine = f(p);
+    return round.every((r) => r.x.id === m.id || f(r.q) < mine - 1e-9);
+  };
+  const total = (q: Prediction) => q.xg[0] + q.xg[1];
+  const avg = round.reduce((n, r) => n + total(r.q), 0) / round.length;
+  const fav = (q: Prediction) => Math.max(q.p[0], q.p[2]);
+  const gap = (q: Prediction) => -Math.abs(q.p[0] - q.p[2]);
+  const home = teamName(m.homeTeam);
+  const away = teamName(m.awayTeam);
+
+  if (alone(total) && total(p) - avg >= 0.3)
+    return `Per il modello è la partita con più gol attesi della ${label}: ${n2(total(p))}, contro una media di ${n2(avg)}.`;
+  if (alone((q) => -total(q)) && avg - total(p) >= 0.3)
+    return `Per il modello è la partita con meno gol attesi della ${label}: ${n2(total(p))}, contro una media di ${n2(avg)}.`;
+  if (alone(fav) && fav(p) >= 0.55) {
+    const who = p.p[0] >= p.p[2] ? home : away;
+    return `La favorita più netta della ${label} è ${who}, con il ${pc(fav(p))} di probabilità di vittoria.`;
+  }
+  if (alone(gap) && -gap(p) <= 0.08)
+    return `È la partita più equilibrata della ${label}: ${home} ${pc(p.p[0])}, ${away} ${pc(p.p[2])}, pareggio ${pc(p.p[1])}.`;
+  return null;
+}
+
 // ---------------------------------------------------------------------------------------------- NBA
 
 export interface NbaReasonInput {

@@ -82,6 +82,13 @@ export function PlayerPage() {
           <SectionTitle id="profilo-titolo" icon={User}>
             Profilo
           </SectionTitle>
+          {p.insights?.length ? (
+            <div className="mb-4 space-y-2 text-slate-200">
+              {p.insights.map((s) => (
+                <p key={s}>{s}</p>
+              ))}
+            </div>
+          ) : null}
           <Facts rows={facts} />
           {(p.ranks?.scorers || p.ranks?.assists) && (
             <ul className="mt-4 space-y-1 text-sm text-slate-300">
