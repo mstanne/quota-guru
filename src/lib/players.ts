@@ -154,6 +154,9 @@ export interface FootballPlayer {
   /** out or doubtful for the next match */
   availability?: { doubtful: boolean; reason: string | null; date: string } | null;
   history?: PlayerHistory | null;
+  /** Sentences from his own numbers: rank among the players of his role in the league, change from last season
+   * (scripts/lib/player-insights.mjs). Missing when there is nothing notable. */
+  insights?: string[];
   current?: PlayerCurrent;
   seasons: PlayerSeason[];
 }

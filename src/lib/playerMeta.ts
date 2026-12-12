@@ -14,9 +14,12 @@ export function playerMeta(p: FootballPlayer) {
     // few minutes this season: the page stays for visitors, out of the index and the sitemap
     index: p.index !== false,
     title: `${p.name}: statistiche ${cur?.label ?? ""} e carriera`.replace(/\s+/g, " "),
-    description: `${p.name}, ${role}del ${teamName(p.team)}${p.nationality ? ` (${p.nationality})` : ""}: ${stats}, ${
-      p.current?.detail ? "tiri, passaggi chiave, duelli, " : ""
-    }voto medio, ${p.current?.last.length ? "ultime partite " : ""}e statistiche stagione per stagione.${nextScorerText(p)}`,
+    // with a sentence of his own (rank among his peers) the description says it instead of the list of sections
+    description: p.insights?.length
+      ? `${p.name}, ${role}del ${teamName(p.team)}: ${stats}. ${p.insights[0]}`
+      : `${p.name}, ${role}del ${teamName(p.team)}${p.nationality ? ` (${p.nationality})` : ""}: ${stats}, ${
+          p.current?.detail ? "tiri, passaggi chiave, duelli, " : ""
+        }voto medio, ${p.current?.last.length ? "ultime partite " : ""}e statistiche stagione per stagione.${nextScorerText(p)}`,
     jsonLd: [
       {
         "@type": "Person",

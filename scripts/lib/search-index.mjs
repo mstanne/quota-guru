@@ -15,6 +15,12 @@
 //     scripts/derive-nba-players.mjs).
 // Everything else stays on the site (links, visitors) with "noindex" and out of the sitemap, and can be reopened by
 // editing these lists once the domain's impressions recover.
+//
+// 12 December 2026: four weeks later impressions were still near zero (only brand searches). Measured on the live
+// pages, with names, numbers and tables masked, 90-98% of the text of player, NBA team and match pages was the same
+// from page to page: Google sees thousands of pages made from one template. Player pages (~400, most of the
+// impressions before the fall but no clicks) and finished round pages go out too, until the player pages carry the
+// sentences derived from their own numbers (src/lib/playerInsights.ts) and the impressions start again.
 import { COMPETITIONS } from "./leagues.mjs";
 
 /** Competitions whose pages stay in the index. */
@@ -43,10 +49,14 @@ const ITALY = /(^|-)italia(-|$)/;
 const SEASON_ARCHIVES = new Set(["serie-a", "champions-league"]);
 /** National-team pages kept. */
 const NATIONAL_TEAMS_KEPT = new Set(["italia"]);
+/** Player pages kept in the index, by sport ("calcio", "nba"): none for now, see the note at the top. */
+export const PLAYERS_INDEXED = new Set([]);
 /** Days a finished match's dated page stays in the index after the match. */
 export const MATCH_DAYS = 7;
 
 const DATED_MATCH = /-(\d{4}-\d{2}-\d{2})$/;
+/** Round page slug: "giornata-12", "fase-campionato-giornata-3". */
+const ROUND = /^(fase-campionato-)?giornata-\d{1,3}$/;
 const DAY = 86400e3;
 
 /** True when the dated slug's day is more than MATCH_DAYS before `today` (YYYY-MM-DD). */
@@ -60,11 +70,20 @@ function old(page, today) {
  * `teamCompetition(slug)`: the competition of a football club page ("nazionali" for national teams), from
  * src/data/teams/index.json; undefined for unknown teams (left as they are).
  * `today`: day of the build (YYYY-MM-DD). `resting`: an evergreen match page with no meeting to come (it shows the
- * last result: live meta with `archive`, or restored from the archive).
+ * last result: live meta with `archive`, or restored from the archive). `finished`: the page is the archive of
+ * something that is over (meta `archive`: a round whose matches are all played).
  */
-export function outOfIndex(pathname, { teamCompetition = () => undefined, today = new Date().toISOString().slice(0, 10), resting = false } = {}) {
+export function outOfIndex(
+  pathname,
+  { teamCompetition = () => undefined, today = new Date().toISOString().slice(0, 10), resting = false, finished = false } = {},
+) {
   const seg = pathname.replace(/^\/+|\/+$/g, "").split("/");
   const [section, slug, page] = seg;
+
+  if (section === "calcio" && slug === "giocatori" && page) return PLAYERS_INDEXED.has("calcio") ? null : "giocatore";
+  if (section === "basket" && slug === "nba" && page === "giocatori" && seg[3])
+    return PLAYERS_INDEXED.has("nba") ? null : "giocatore NBA";
+  if (section === "pronostici" && seg.length === 3 && ROUND.test(page) && finished) return "giornata conclusa";
 
   if (section === "pronostici" && seg.length >= 2) {
     if (slug === "nba") return seg.length === 3 && resting ? "sfida senza partita in programma" : null;

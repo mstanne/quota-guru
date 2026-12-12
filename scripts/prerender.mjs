@@ -418,7 +418,7 @@ function emit(meta0, rendered, stored, { restoredFromArchive = false } = {}) {
   const main = stored === undefined ? mainContent(appHtml) : directLinks(stored);
   // an evergreen match page is "resting" (only the last result) when live with `archive`, or restored from the archive
   const resting = !!meta0.event && (meta0.archive === true || restoredFromArchive);
-  const reason = meta0.index !== false && outOfIndex(meta0.path, { ...searchPolicy, today, resting });
+  const reason = meta0.index !== false && outOfIndex(meta0.path, { ...searchPolicy, today, resting, finished: meta0.archive === true || restoredFromArchive });
   if (reason) keptOut.set(reason, (keptOut.get(reason) ?? 0) + 1);
   const meta = withCard(reason ? { ...meta0, index: false } : meta0);
   pageTitles.set(meta.path, meta.title);

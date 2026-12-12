@@ -151,8 +151,7 @@ export function BasketPredictionPanel({
       </div>
       <p className="text-slate-400 text-sm mb-5">
         {publishedAt ? <PublishedNote iso={publishedAt} /> : null}
-        Probabilità stimate da un modello statistico sui punteggi delle ultime due stagioni, con la quota equa
-        corrispondente. Non sono quote di un operatore né consigli di gioco.
+        Stime del modello statistico, non quote né consigli di gioco.
       </p>
 
       <div role="img" aria-label={label(p, home, away)}>
@@ -280,8 +279,7 @@ export function BasketPredictionPanel({
       <p className="mt-5 flex items-start gap-2 text-slate-400 text-xs">
         <Info className="w-4 h-4 shrink-0 mt-px" aria-hidden="true" />
         <span>
-          Il modello considera punti segnati e subiti (con più peso alle partite recenti), fattore campo e partite in due
-          giorni consecutivi: non conosce infortuni, assenze e turni di riposo. Come funziona:{" "}
+          Non conosce infortuni, assenze e turni di riposo:{" "}
           <Link to={`${paths.metodologia}#pronostici-basket`} className="text-action-text hover:text-action-text-hover">
             metodologia dei pronostici
           </Link>

@@ -203,8 +203,7 @@ export function SlipPicksBox({ children }: { children: ReactNode }) {
         Aggiungi un esito alla schedina
       </h3>
       <p className="mt-1 text-slate-400 text-xs leading-relaxed">
-        La schedina calcola la probabilità stimata che si verifichino tutti gli esiti scelti. Puoi unire più mercati della
-        stessa partita (es. 1 + Over 1,5): la probabilità tiene conto di come dipendono l'uno dall'altro.
+        Probabilità che si verifichino tutti gli esiti scelti, anche più mercati della stessa partita.
       </p>
       {children}
     </div>
@@ -277,8 +276,7 @@ export function SlipHint() {
 export function FairOddsLegend({ className = "" }: { className?: string }) {
   return (
     <p className={`text-slate-500 text-xs ${className}`}>
-      Sotto ogni percentuale, più piccola, la quota equa: 1 ÷ la probabilità stimata, cioè il prezzo dell'esito senza il
-      margine dell'operatore. Non è una quota offerta da un bookmaker.{" "}
+      Sotto ogni percentuale la quota equa (1 ÷ la probabilità, non è una quota di un bookmaker).{" "}
       <Link to="/guide/quota-equa-e-valore-atteso" className="text-slate-400 underline hover:text-white">
         Cos'è la quota equa
       </Link>

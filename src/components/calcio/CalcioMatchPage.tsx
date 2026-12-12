@@ -28,7 +28,7 @@ import {
 import { useCompetitionData, type CompetitionData } from "../../lib/footballData";
 import { PRONOSTICI, eventPath, goalStatsPath, matchHeadline, matchPath, nextOfPair, pairMatches, pairSlug } from "../../lib/footballCore";
 import { highlightFor } from "../../lib/highlights";
-import { footballReasons } from "../../lib/predictionReasons";
+import { footballReasons, matchStandout } from "../../lib/predictionReasons";
 import { matchdaysOf } from "../../lib/matchdaysCore";
 import { isMatchdayStage, matchdayPath } from "../../lib/footballCore";
 import { usePageMeta } from "../../lib/pageMeta";
@@ -458,7 +458,13 @@ export function MatchView({ data, match, event }: { data: CompetitionData; match
               home={teamName(match.homeTeam)}
               away={teamName(match.awayTeam)}
               result={finished && ft.home !== null && ft.away !== null ? { home: ft.home, away: ft.away } : null}
-              reasons={isUpcoming(match) ? footballReasons(prediction, competition, match) : []}
+              reasons={
+                isUpcoming(match)
+                  ? [matchStandout(prediction, competition, match, (id) => data.prediction(id)), ...footballReasons(prediction, competition, match)].filter(
+                      (r): r is string => !!r,
+                    )
+                  : []
+              }
               publishedAt={archived?.published}
               slip={isUpcoming(match) && !prediction.pre ? footballSlip(competition.name, match) : undefined}
             />

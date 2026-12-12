@@ -19,6 +19,7 @@ import { absenceIt, country, leagueIt, placeIt, positionIt, transferTypeIt } fro
 import { playerName, playerPart, playerUrl } from "../src/lib/playerNames.mjs";
 import { isCalendarSeason } from "./lib/leagues.mjs";
 import { scorerModel } from "./lib/scorers.mjs";
+import { playerInsights } from "./lib/player-insights.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(root, "src", "data", "players");
@@ -206,6 +207,8 @@ let belowThreshold = 0;
 
 const parts = Array.from({ length: 32 }, () => ({}));
 const ids = [];
+/** Numbers of every player for the sentences of scripts/lib/player-insights.mjs (computed after the loop). */
+const insightInput = [];
 for (const [id, list] of rows) {
   // the club of the current season (the most recent row of a club whose league is in its current season)
   const now = list
@@ -275,7 +278,22 @@ for (const [id, list] of rows) {
   };
   parts[playerPart(id)][id] = player;
   ids.push(id);
+  // last season: the club where he played most
+  const prev = list.filter(({ y }) => y === now.y - 1).sort((a, b) => b.p.min - a.p.min)[0];
+  insightInput.push({
+    id,
+    league: comp ? { slug: comp.slug, name: comp.name } : null,
+    position: player.position,
+    teamName: now.team.shortName,
+    min: p.min, goals: p.goals, assists: p.assists, rating: p.rating, detail: p.detail ?? null,
+    prev: prev
+      ? { label: label(prev.y, compBySlug.get(prev.team.competition)?.code ?? comp?.code), team: prev.team.shortName,
+          min: prev.p.min, goals: prev.p.goals, assists: prev.p.assists, rating: prev.p.rating }
+      : null,
+  });
 }
+const insights = playerInsights(insightInput);
+for (const [id, sentences] of insights) parts[playerPart(id)][id].insights = sentences;
 
 fs.mkdirSync(OUT, { recursive: true });
 for (const f of fs.readdirSync(OUT)) if (/^part-\d+\.json$/.test(f)) fs.rmSync(path.join(OUT, f));
@@ -285,5 +303,5 @@ const slugs = {};
 for (const part of parts) for (const [id, p] of Object.entries(part)) slugs[id] = p.url.slice(p.url.lastIndexOf("/") + 1, -(`-${id}`.length));
 fs.writeFileSync(path.join(OUT, "slugs.json"), JSON.stringify(slugs) + "\n");
 console.log(
-  `Pagine giocatore: ${ids.length} (fuori dall'indice: ${belowThreshold}: fuori dalla Serie A o meno di ${MIN_MINUTES} minuti, in proporzione fino alla ${FULL_ROUNDS}ª giornata)`,
+  `Pagine giocatore: ${ids.length}, con frasi dai loro numeri: ${insights.size} (fuori dall'indice: ${belowThreshold}: fuori dalla Serie A o meno di ${MIN_MINUTES} minuti, in proporzione fino alla ${FULL_ROUNDS}ª giornata)`,
 );

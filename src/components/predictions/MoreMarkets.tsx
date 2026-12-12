@@ -97,7 +97,7 @@ export function MoreMarkets({
       ? [
           {
             title: "Marcatori",
-            note: "Probabilità che il giocatore segni almeno un gol nei 90 minuti (autogol esclusi). Dai suoi gol e minuti in stagione, e un po' da quelli della scorsa, divisi in proporzione ai gol attesi della squadra. Non conosce le formazioni ufficiali: chi parte dalla panchina ha meno probabilità. Non si combina con gli altri mercati della partita in schedina.",
+            note: "Almeno un gol nei 90 minuti, dai gol e minuti in stagione; non conosce le formazioni. Non si unisce agli altri mercati in schedina.",
             groups: (["h", "a"] as const).map((side) => ({
               id: `sc-${side}`,
               title: side === "h" ? home : away,
@@ -115,7 +115,7 @@ export function MoreMarkets({
       : []),
     {
       title: "Primo e secondo tempo",
-      note: "I gol di ogni tempo sono una quota fissa dei gol attesi (nel primo tempo circa il 44%, misurato sulle partite dell'archivio). Gli esiti dei tempi non si combinano con gli altri mercati della partita in schedina.",
+      note: "Circa il 44% dei gol attesi nel primo tempo. Non si unisce agli altri mercati in schedina.",
       groups: halfMarkets(prediction, home, away),
     },
     ...(prediction.corners
@@ -144,8 +144,7 @@ export function MoreMarkets({
         Altri mercati
       </h3>
       <p className="text-slate-400 text-xs mb-3">
-        Tutti calcolati dalla stessa stima dei gol, sul risultato dei 90 minuti: probabilità e, in grigio, quota equa.
-        {slip && " Tocca un esito per metterlo in schedina: puoi unire più mercati di questa partita."}
+        Dalla stessa stima dei gol, sui 90 minuti.{slip && " Tocca un esito per la schedina."}
       </p>
       <div className="space-y-2">
         {sections.map((s, i) => (
@@ -304,8 +303,7 @@ function AsianHandicap({ grid, home, away }: { grid: Grid; home: string; away: s
       <div>
         <h4 className="text-slate-300 text-sm">Handicap asiatico</h4>
         <p className="text-slate-500 text-xs">
-          Il pareggio con l'handicap rimborsa la puntata; le linee da ¼ sono metà su ciascuna delle due linee vicine.
-          Quote eque, con la linea più equilibrata in evidenza. Non va in schedina.
+          Quote eque; in evidenza la linea più equilibrata. Non va in schedina.
         </p>
         <table className="mt-1.5 w-full text-sm tabular-nums">
           <thead>
