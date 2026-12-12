@@ -1,0 +1,255 @@
+{
+ "videos": {
+  "1001636263": {
+   "id": 1001636263,
+   "label": "Hapoel Beer Sheva – Juventus",
+   "where": "Europa League",
+   "kickoff": "2026-12-10T17:45:00Z",
+   "path": "/calcio/europa-league/hapoel-beer-sheva-juventus-2026-12-10",
+   "generated": "2026-12-09T06:51:23Z",
+   "seconds": 43,
+   "p": [
+    0.121,
+    0.202,
+    0.676
+   ],
+   "key": "analisi/calcio/2026-12-10/hapoel-beer-sheva-juventus-2026-12-10"
+  },
+  "1001636467": {
+   "id": 1001636467,
+   "label": "Riga – Atalanta",
+   "where": "Conference League",
+   "kickoff": "2026-12-10T17:45:00Z",
+   "path": "/calcio/conference-league/riga-atalanta-2026-12-10",
+   "generated": "2026-12-09T06:51:23Z",
+   "seconds": 43,
+   "p": [
+    0.137,
+    0.183,
+    0.68
+   ],
+   "key": "analisi/calcio/2026-12-10/riga-atalanta-2026-12-10"
+  },
+  "1001636209": {
+   "id": 1001636209,
+   "label": "Milan – Sunderland",
+   "where": "Europa League",
+   "kickoff": "2026-12-10T20:00:00Z",
+   "path": "/calcio/europa-league/milan-sunderland-2026-12-10",
+   "generated": "2026-12-09T09:51:14Z",
+   "seconds": 51,
+   "p": [
+    0.61,
+    0.226,
+    0.164
+   ],
+   "key": "analisi/calcio/2026-12-10/milan-sunderland-2026-12-10"
+  },
+  "1001636226": {
+   "id": 1001636226,
+   "label": "Bayer Leverkusen – Beşiktaş",
+   "where": "Europa League",
+   "kickoff": "2026-12-10T20:00:00Z",
+   "path": "/calcio/europa-league/bayer-leverkusen-besiktas-2026-12-10",
+   "generated": "2026-12-09T09:51:14Z",
+   "seconds": 43,
+   "p": [
+    0.693,
+    0.168,
+    0.139
+   ],
+   "key": "analisi/calcio/2026-12-10/bayer-leverkusen-besiktas-2026-12-10"
+  },
+  "1001636394": {
+   "id": 1001636394,
+   "label": "Brighton – Monaco",
+   "where": "Conference League",
+   "kickoff": "2026-12-10T20:00:00Z",
+   "path": "/calcio/conference-league/brighton-monaco-2026-12-10",
+   "generated": "2026-12-09T09:51:14Z",
+   "seconds": 51,
+   "p": [
+    0.747,
+    0.159,
+    0.094
+   ],
+   "key": "analisi/calcio/2026-12-10/brighton-monaco-2026-12-10"
+  },
+  "1001636470": {
+   "id": 1001636470,
+   "label": "St. Truiden – Ajax",
+   "where": "Conference League",
+   "kickoff": "2026-12-10T20:00:00Z",
+   "path": "/calcio/conference-league/st-truiden-ajax-2026-12-10",
+   "generated": "2026-12-09T09:51:14Z",
+   "seconds": 43,
+   "p": [
+    0.269,
+    0.232,
+    0.499
+   ],
+   "key": "analisi/calcio/2026-12-10/st-truiden-ajax-2026-12-10"
+  },
+  "1001550229": {
+   "id": 1001550229,
+   "label": "Como 1907 – Bologna",
+   "where": "Serie A",
+   "kickoff": "2026-12-12T19:45:00Z",
+   "path": "/calcio/serie-a/como-1907-bologna-2026-12-12",
+   "generated": "2026-12-11T09:51:28Z",
+   "seconds": 51,
+   "p": [
+    0.568,
+    0.228,
+    0.204
+   ],
+   "key": "analisi/calcio/2026-12-12/como-1907-bologna-2026-12-12"
+  },
+  "1001550232": {
+   "id": 1001550232,
+   "label": "Lazio – Roma",
+   "where": "Serie A",
+   "kickoff": "2026-12-13T11:30:00Z",
+   "path": "/calcio/serie-a/lazio-roma-2026-12-13",
+   "generated": "2026-12-12T00:51:20Z",
+   "seconds": 51,
+   "p": [
+    0.335,
+    0.247,
+    0.418
+   ],
+   "key": "analisi/calcio/2026-12-13/lazio-roma-2026-12-13"
+  },
+  "1001550234": {
+   "id": 1001550234,
+   "label": "Napoli – Milan",
+   "where": "Serie A",
+   "kickoff": "2026-12-13T19:45:00Z",
+   "path": "/calcio/serie-a/napoli-milan-2026-12-13",
+   "generated": "2026-12-12T09:51:28Z",
+   "seconds": 51,
+   "p": [
+    0.397,
+    0.254,
+    0.348
+   ],
+   "key": "analisi/calcio/2026-12-13/napoli-milan-2026-12-13"
+  },
+  "1001650874": {
+   "id": 1001650874,
+   "label": "Stati Uniti – Giamaica",
+   "where": "Amichevoli internazionali",
+   "kickoff": "2026-12-13T20:30:00Z",
+   "path": "/calcio/amichevoli-nazionali/stati-uniti-giamaica-2026-12-13",
+   "generated": "2026-12-12T09:51:28Z",
+   "seconds": 43,
+   "p": [
+    0.754,
+    0.169,
+    0.077
+   ],
+   "key": "analisi/calcio/2026-12-13/stati-uniti-giamaica-2026-12-13"
+  }
+ },
+ "rounds": {
+  "Champions League|g5": {
+   "chosen": [
+    1001635703,
+    1001635673,
+    1001635649,
+    1001635692
+   ],
+   "decided": "2026-11-25T16:32:53Z"
+  },
+  "Conference League|g4": {
+   "chosen": [
+    1001636386,
+    1001636395,
+    1001636410
+   ],
+   "decided": "2026-11-25T16:32:53Z"
+  },
+  "Europa League|g5": {
+   "chosen": [
+    1001636307,
+    1001636277,
+    1001636255
+   ],
+   "decided": "2026-11-25T16:32:53Z"
+  },
+  "Serie A|g13": {
+   "chosen": [
+    1001550209,
+    1001550211,
+    1001550214
+   ],
+   "decided": "2026-11-27T06:51:37Z"
+  },
+  "Coppa Italia|2026-12-01": {
+   "chosen": [
+    1001639884
+   ],
+   "decided": "2026-11-30T09:51:23Z"
+  },
+  "Coppa Italia|2026-12-02": {
+   "chosen": [
+    1001637926
+   ],
+   "decided": "2026-12-01T09:51:23Z"
+  },
+  "Coppa Italia|2026-12-03": {
+   "chosen": [
+    1001638134
+   ],
+   "decided": "2026-12-02T10:01:23Z"
+  },
+  "Serie A|g14": {
+   "chosen": [
+    1001550220,
+    1001550218,
+    1001550223
+   ],
+   "decided": "2026-12-03T09:51:22Z"
+  },
+  "Champions League|g6": {
+   "chosen": [
+    1001635615,
+    1001635650,
+    1001635637,
+    1001635699
+   ],
+   "decided": "2026-12-07T09:04:03Z"
+  },
+  "Conference League|g5": {
+   "chosen": [
+    1001636467,
+    1001636394,
+    1001636470
+   ],
+   "decided": "2026-12-09T06:51:23Z"
+  },
+  "Europa League|g6": {
+   "chosen": [
+    1001636209,
+    1001636263,
+    1001636226
+   ],
+   "decided": "2026-12-09T06:51:23Z"
+  },
+  "Serie A|g15": {
+   "chosen": [
+    1001550232,
+    1001550229,
+    1001550234
+   ],
+   "decided": "2026-12-11T09:51:28Z"
+  },
+  "Nazionali|2026-12-13": {
+   "chosen": [
+    1001650874
+   ],
+   "decided": "2026-12-12T09:51:28Z"
+  }
+ },
+ "updated": "2026-12-12T09:51:28Z"
+}
