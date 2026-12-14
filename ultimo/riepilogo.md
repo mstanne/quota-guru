@@ -2,23 +2,23 @@
 
 ## Visitatori (GA4, 2026-11-16 → 2026-12-13)
 
-Ultimi 28 giorni: utenti 50 (nuovi 46) · sessioni 100 · pagine viste 535 · coinvolgimento 67.0% · durata media 221 s
+Ultimi 28 giorni: utenti 48 (nuovi 43) · sessioni 95 · pagine viste 526 · coinvolgimento 66.3% · durata media 243 s
 
-Ultimi 7 giorni (2026-12-07 → 2026-12-13): utenti 18 (nuovi 16) · sessioni 24 · pagine viste 165 · coinvolgimento 58.3% · durata media 236 s
+Ultimi 7 giorni (2026-12-07 → 2026-12-13): utenti 16 (nuovi 14) · sessioni 22 · pagine viste 185 · coinvolgimento 63.6% · durata media 331 s
 
-**Canali:** AI Assistant 44 · Organic Search 30 · Direct 24 · Unassigned 2 · Referral 1
+**Canali:** AI Assistant 43 · Organic Search 28 · Direct 22 · Unassigned 2 · Referral 1
 
 **Pagine più viste:**
-- / — 93
-- /pronostici/oggi/ — 47
-- /pronostici/ — 38
-- /calcio/ — 36
-- /pronostici/serie-a/ — 25
+- / — 91
+- /pronostici/oggi/ — 53
+- /pronostici/ — 39
+- /calcio/ — 33
+- /pronostici/serie-a/ — 20
 - /pronostici/domani/ — 18
+- /pronostici/serie-a/napoli-milan/ — 10
 - /siti-scommesse/deposito-minimo-5-euro/ — 10
 - /calcio/serie-a/lazio-roma-2026-12-13/ — 8
 - /pronostici/multiple/ — 8
-- /pronostici/champions-league/galatasaray-aston-villa/ — 7
 
 ## Clic verso i bookmaker (pulsanti "Vai al sito")
 
