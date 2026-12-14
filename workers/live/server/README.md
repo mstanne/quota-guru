@@ -11,7 +11,9 @@ certificato HTTPS lo prende e lo rinnova da solo; gli aggiornamenti di sicurezza
 1. **Server** (es. Hetzner Cloud, il modello più piccolo, Ubuntu 24.04, con IPv4): al momento della creazione,
    nella casella *Cloud config*, incolla `cloud-config.yaml` sostituendo `api.quotaguru.it` (se usi un altro nome) e
    `SEGRETO` con una parola d'ordine lunga e casuale.
-2. **DNS su OVH**: record **A** `api` → indirizzo IPv4 del server. Dopo qualche minuto il server ottiene da solo il
+2. **DNS su Cloudflare** (dashboard → dominio `quotaguru.it` → *DNS* → *Records*): record **A** `api` → indirizzo
+   IPv4 del server, con il proxy **spento** (nuvola grigia, *DNS only*): così il Worker raggiunge direttamente il
+   server e Caddy può ottenere il certificato. Dopo qualche minuto il server ottiene da solo il
    certificato HTTPS. Prova: `https://api.quotaguru.it/status` deve rispondere *403* (giusto: manca la parola d'ordine).
 3. **GitHub** → *Settings* → *Secrets and variables* → *Actions*:
    - segreto `LIVE_PROXY_SECRET` = la parola d'ordine del punto 1
