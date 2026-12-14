@@ -1175,11 +1175,15 @@
   "live:formazioni:1550227": {
    "at": "2026-12-14T17:00:52.656Z",
    "messageId": 272
+  },
+  "live:academy:2026-12-14": {
+   "at": "2026-12-14T17:07:42.589Z",
+   "messageId": 273
   }
  },
  "academy": {
   "test": 2,
-  "live": 8
+  "live": 1
  },
  "tris": {
   "test": {
