@@ -717,22 +717,24 @@ export function PrivacyPage() {
       </ul>
       <h2>Destinatari</h2>
       <p>
-        Fornitori che trattano dati per conto del Titolare come responsabili del trattamento: hosting del sito (GitHub
-        Pages, servizio di GitHub, Inc.), dominio e posta elettronica (OVH SAS, Francia)
+        Fornitori che trattano dati per conto del Titolare come responsabili del trattamento: hosting e distribuzione
+        del sito, dei video e dei dati delle partite in diretta (Cloudflare, Inc.), posta elettronica con cui
+        rispondiamo alle richieste (Gmail, servizio di Google)
         {stats ? <> e statistiche ({stats.name}, fornito da {stats.company})</> : null}. Non vendiamo dati a terzi e
         non li condividiamo con gli operatori di gioco.
       </p>
       <h2>Trasferimenti fuori dall'UE</h2>
       <p>
-        GitHub, Inc. ha sede negli Stati Uniti: i dati tecnici di navigazione possono essere trattati su server fuori
-        dall'Unione europea, sulla base della decisione di adeguatezza della Commissione europea del 10 luglio 2023
-        (EU-US Data Privacy Framework) e delle clausole contrattuali standard.
+        Cloudflare, Inc. ha sede negli Stati Uniti: i dati tecnici di navigazione possono essere trattati su server
+        fuori dall'Unione europea. Lo stesso vale per i messaggi email gestiti da Google. I trasferimenti si basano
+        sulla decisione di adeguatezza della Commissione europea del 10 luglio 2023 (EU-US Data Privacy Framework), a
+        cui Cloudflare, Inc. e Google LLC aderiscono, e sulle clausole contrattuali standard.
         {stats ? <> {stats.outsideEu}</> : null}
       </p>
       <h2>Conservazione</h2>
       <p>
-        Dati tecnici: il Gestore non li conserva; restano nei registri dei server di GitHub, per finalità di
-        sicurezza, per il tempo indicato nell'informativa privacy di GitHub.
+        Dati tecnici: il Gestore non li conserva; restano nei registri dei server di Cloudflare, per finalità di
+        sicurezza, per il tempo indicato nell'informativa privacy di Cloudflare.
         {stats ? <> Statistiche: {stats.retention}.</> : null} Richieste via email: per il tempo necessario a
         gestirle e comunque non oltre 12 mesi dalla loro chiusura, salvo obblighi di legge o necessità di difesa in
         giudizio.

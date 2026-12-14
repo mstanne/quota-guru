@@ -16,7 +16,7 @@ export const site = {
   privacyEmail: "info.quotaguru@gmail.com",
   pec: "",
   /** Date of the last review of the legal pages, e.g. "13 ottobre 2026". */
-  legalUpdatedAt: "25 ottobre 2026",
+  legalUpdatedAt: "14 dicembre 2026",
   /** Social profiles: leave empty ("") to hide the icon. */
   social: {
     facebook: "",
