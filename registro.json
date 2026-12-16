@@ -1223,11 +1223,15 @@
   "live:video-pronostico:1001639883": {
    "at": "2026-12-16T14:07:45.389Z",
    "messageId": 284
+  },
+  "live:academy:2026-12-16": {
+   "at": "2026-12-16T17:00:09.798Z",
+   "messageId": 285
   }
  },
  "academy": {
   "test": 2,
-  "live": 1
+  "live": 2
  },
  "tris": {
   "test": {
