@@ -1,0 +1,400 @@
+{
+ "proprieta": "sc-domain:quotaguru.it",
+ "periodo": {
+  "da": "2026-11-21",
+  "a": "2026-12-18"
+ },
+ "totali": {
+  "clic": 29,
+  "impressioni": 46,
+  "ctr": 0.6304,
+  "posizione": 3.3
+ },
+ "periodo7giorni": {
+  "da": "2026-12-12",
+  "a": "2026-12-18"
+ },
+ "totali7giorni": {
+  "clic": 7,
+  "impressioni": 11,
+  "ctr": 0.6364,
+  "posizione": 1.2
+ },
+ "perGiorno": [
+  {
+   "date": "2026-11-21",
+   "clic": 0,
+   "impressioni": 0,
+   "ctr": 0,
+   "posizione": 0
+  },
+  {
+   "date": "2026-11-22",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 4
+  },
+  {
+   "date": "2026-11-23",
+   "clic": 6,
+   "impressioni": 8,
+   "ctr": 0.75,
+   "posizione": 1.8
+  },
+  {
+   "date": "2026-11-24",
+   "clic": 5,
+   "impressioni": 5,
+   "ctr": 1,
+   "posizione": 1.6
+  },
+  {
+   "date": "2026-11-25",
+   "clic": 2,
+   "impressioni": 2,
+   "ctr": 1,
+   "posizione": 1
+  },
+  {
+   "date": "2026-11-26",
+   "clic": 2,
+   "impressioni": 2,
+   "ctr": 1,
+   "posizione": 1.5
+  },
+  {
+   "date": "2026-11-27",
+   "clic": 2,
+   "impressioni": 3,
+   "ctr": 0.6667,
+   "posizione": 1.7
+  },
+  {
+   "date": "2026-11-28",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 3
+  },
+  {
+   "date": "2026-11-29",
+   "clic": 0,
+   "impressioni": 0,
+   "ctr": 0,
+   "posizione": 0
+  },
+  {
+   "date": "2026-11-30",
+   "clic": 1,
+   "impressioni": 1,
+   "ctr": 1,
+   "posizione": 1
+  },
+  {
+   "date": "2026-12-01",
+   "clic": 1,
+   "impressioni": 1,
+   "ctr": 1,
+   "posizione": 2
+  },
+  {
+   "date": "2026-12-02",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 5
+  },
+  {
+   "date": "2026-12-03",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 2
+  },
+  {
+   "date": "2026-12-04",
+   "clic": 1,
+   "impressioni": 1,
+   "ctr": 1,
+   "posizione": 1
+  },
+  {
+   "date": "2026-12-05",
+   "clic": 0,
+   "impressioni": 0,
+   "ctr": 0,
+   "posizione": 0
+  },
+  {
+   "date": "2026-12-06",
+   "clic": 1,
+   "impressioni": 1,
+   "ctr": 1,
+   "posizione": 1
+  },
+  {
+   "date": "2026-12-07",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 1
+  },
+  {
+   "date": "2026-12-08",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 5
+  },
+  {
+   "date": "2026-12-09",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 76
+  },
+  {
+   "date": "2026-12-10",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 1
+  },
+  {
+   "date": "2026-12-11",
+   "clic": 1,
+   "impressioni": 1,
+   "ctr": 1,
+   "posizione": 1
+  },
+  {
+   "date": "2026-12-12",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 3
+  },
+  {
+   "date": "2026-12-13",
+   "clic": 0,
+   "impressioni": 0,
+   "ctr": 0,
+   "posizione": 0
+  },
+  {
+   "date": "2026-12-14",
+   "clic": 1,
+   "impressioni": 1,
+   "ctr": 1,
+   "posizione": 1
+  },
+  {
+   "date": "2026-12-15",
+   "clic": 1,
+   "impressioni": 1,
+   "ctr": 1,
+   "posizione": 1
+  },
+  {
+   "date": "2026-12-16",
+   "clic": 0,
+   "impressioni": 0,
+   "ctr": 0,
+   "posizione": 0
+  },
+  {
+   "date": "2026-12-17",
+   "clic": 2,
+   "impressioni": 4,
+   "ctr": 0.5,
+   "posizione": 1
+  },
+  {
+   "date": "2026-12-18",
+   "clic": 3,
+   "impressioni": 4,
+   "ctr": 0.75,
+   "posizione": 1
+  }
+ ],
+ "ricerche": [],
+ "pagine": [
+  {
+   "page": "https://www.quotaguru.it/",
+   "clic": 28,
+   "impressioni": 44,
+   "ctr": 0.6364,
+   "posizione": 1.8
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/serie-a/marcatori/",
+   "clic": 1,
+   "impressioni": 1,
+   "ctr": 1,
+   "posizione": 1
+  },
+  {
+   "page": "http://quotaguru.it/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 1
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/filip-ugrinic-48465/",
+   "clic": 0,
+   "impressioni": 9,
+   "ctr": 0,
+   "posizione": 1
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/konstantinos-tsimikas-1600/",
+   "clic": 0,
+   "impressioni": 10,
+   "ctr": 0,
+   "posizione": 1.1
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/giocatori/yoann-cathline-266814/",
+   "clic": 0,
+   "impressioni": 6,
+   "ctr": 0,
+   "posizione": 1.2
+  },
+  {
+   "page": "https://www.quotaguru.it/calcio/ligue-1/paris-fc-strasbourg-2026-09-19/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 76
+  },
+  {
+   "page": "https://www.quotaguru.it/pronostici/serie-a/fiorentina-juventus/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 3
+  },
+  {
+   "page": "https://www.quotaguru.it/pronostici/serie-a/genoa-milan/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 6
+  }
+ ],
+ "ricerchePerPagina": [],
+ "dispositivi": [
+  {
+   "device": "MOBILE",
+   "clic": 25,
+   "impressioni": 34,
+   "ctr": 0.7353,
+   "posizione": 1.6
+  },
+  {
+   "device": "DESKTOP",
+   "clic": 4,
+   "impressioni": 12,
+   "ctr": 0.3333,
+   "posizione": 8.2
+  }
+ ],
+ "paesi": [
+  {
+   "country": "ita",
+   "clic": 29,
+   "impressioni": 38,
+   "ctr": 0.7632,
+   "posizione": 3.4
+  },
+  {
+   "country": "bgr",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 4
+  },
+  {
+   "country": "grc",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 1
+  },
+  {
+   "country": "nga",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 3.5
+  },
+  {
+   "country": "tun",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 3
+  },
+  {
+   "country": "tur",
+   "clic": 0,
+   "impressioni": 2,
+   "ctr": 0,
+   "posizione": 5
+  },
+  {
+   "country": "usa",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 1
+  }
+ ],
+ "sitemap": [
+  {
+   "path": "https://www.quotaguru.it/sitemap-partite.xml",
+   "lastSubmitted": "2026-11-19T11:46:19.623Z",
+   "isPending": false,
+   "isSitemapsIndex": false,
+   "type": "sitemap",
+   "lastDownloaded": "2026-12-19T09:25:09.742Z",
+   "warnings": "0",
+   "errors": "0",
+   "contents": [
+    {
+     "type": "web",
+     "submitted": "332",
+     "indexed": "0"
+    }
+   ]
+  },
+  {
+   "path": "https://www.quotaguru.it/sitemap-pagine.xml",
+   "lastSubmitted": "2026-11-19T11:45:53.339Z",
+   "isPending": false,
+   "isSitemapsIndex": false,
+   "type": "sitemap",
+   "lastDownloaded": "2026-12-20T14:26:58.553Z",
+   "warnings": "0",
+   "errors": "0",
+   "contents": [
+    {
+     "type": "web",
+     "submitted": "396",
+     "indexed": "0"
+    }
+   ]
+  },
+  {
+   "path": "https://www.quotaguru.it/sitemap.xml",
+   "lastSubmitted": "2026-11-16T18:36:07.728Z",
+   "isPending": false,
+   "isSitemapsIndex": true,
+   "lastDownloaded": "2026-12-18T14:04:04.874Z",
+   "warnings": "0",
+   "errors": "0"
+  }
+ ]
+}

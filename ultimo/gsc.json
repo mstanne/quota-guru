@@ -1,75 +1,26 @@
 {
  "proprieta": "sc-domain:quotaguru.it",
  "periodo": {
-  "da": "2026-11-14",
-  "a": "2026-12-11"
+  "da": "2026-11-21",
+  "a": "2026-12-18"
  },
  "totali": {
-  "clic": 26,
-  "impressioni": 51,
-  "ctr": 0.5098,
-  "posizione": 13
+  "clic": 29,
+  "impressioni": 46,
+  "ctr": 0.6304,
+  "posizione": 3.3
  },
  "periodo7giorni": {
-  "da": "2026-12-05",
-  "a": "2026-12-11"
+  "da": "2026-12-12",
+  "a": "2026-12-18"
  },
  "totali7giorni": {
-  "clic": 2,
-  "impressioni": 8,
-  "ctr": 0.25,
-  "posizione": 11.4
+  "clic": 7,
+  "impressioni": 11,
+  "ctr": 0.6364,
+  "posizione": 1.2
  },
  "perGiorno": [
-  {
-   "date": "2026-11-14",
-   "clic": 1,
-   "impressioni": 7,
-   "ctr": 0.1429,
-   "posizione": 48.4
-  },
-  {
-   "date": "2026-11-15",
-   "clic": 1,
-   "impressioni": 2,
-   "ctr": 0.5,
-   "posizione": 19
-  },
-  {
-   "date": "2026-11-16",
-   "clic": 1,
-   "impressioni": 4,
-   "ctr": 0.25,
-   "posizione": 17.5
-  },
-  {
-   "date": "2026-11-17",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 38
-  },
-  {
-   "date": "2026-11-18",
-   "clic": 1,
-   "impressioni": 1,
-   "ctr": 1,
-   "posizione": 1
-  },
-  {
-   "date": "2026-11-19",
-   "clic": 0,
-   "impressioni": 0,
-   "ctr": 0,
-   "posizione": 0
-  },
-  {
-   "date": "2026-11-20",
-   "clic": 0,
-   "impressioni": 0,
-   "ctr": 0,
-   "posizione": 0
-  },
   {
    "date": "2026-11-21",
    "clic": 0,
@@ -216,199 +167,100 @@
    "impressioni": 1,
    "ctr": 1,
    "posizione": 1
-  }
- ],
- "ricerche": [
-  {
-   "query": "alexander nba",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 96
   },
   {
-   "query": "di pardo",
+   "date": "2026-12-12",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 72
+   "posizione": 3
   },
   {
-   "query": "klay thompson",
+   "date": "2026-12-13",
    "clic": 0,
-   "impressioni": 1,
+   "impressioni": 0,
    "ctr": 0,
-   "posizione": 78
+   "posizione": 0
+  },
+  {
+   "date": "2026-12-14",
+   "clic": 1,
+   "impressioni": 1,
+   "ctr": 1,
+   "posizione": 1
+  },
+  {
+   "date": "2026-12-15",
+   "clic": 1,
+   "impressioni": 1,
+   "ctr": 1,
+   "posizione": 1
+  },
+  {
+   "date": "2026-12-16",
+   "clic": 0,
+   "impressioni": 0,
+   "ctr": 0,
+   "posizione": 0
+  },
+  {
+   "date": "2026-12-17",
+   "clic": 2,
+   "impressioni": 4,
+   "ctr": 0.5,
+   "posizione": 1
+  },
+  {
+   "date": "2026-12-18",
+   "clic": 3,
+   "impressioni": 4,
+   "ctr": 0.75,
+   "posizione": 1
   }
  ],
+ "ricerche": [],
  "pagine": [
   {
    "page": "https://www.quotaguru.it/",
-   "clic": 26,
-   "impressioni": 41,
-   "ctr": 0.6341,
+   "clic": 28,
+   "impressioni": 44,
+   "ctr": 0.6364,
    "posizione": 1.8
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/giocatori/alex-caruso-631/",
-   "clic": 0,
+   "page": "https://www.quotaguru.it/calcio/serie-a/marcatori/",
+   "clic": 1,
    "impressioni": 1,
-   "ctr": 0,
-   "posizione": 3
+   "ctr": 1,
+   "posizione": 1
   },
   {
-   "page": "https://www.quotaguru.it/basket/nba/giocatori/klay-thompson-514/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 78
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/giocatori/norman-powell-434/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 61
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/giocatori/r-fleming-4270/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 67
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/giocatori/shai-gilgeous-alexander-972/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 96
-  },
-  {
-   "page": "https://www.quotaguru.it/basket/nba/giocatori/ty-jerome-1870/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 4
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio-in-tv-oggi/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 6
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/bundesliga/giornata/8/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 9
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/eredivisie/den-haag-heerenveen-2026-10-24/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 5
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/eredivisie/marcatori/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 3
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/giocatori/adam-daghim-362564/",
-   "clic": 0,
-   "impressioni": 3,
-   "ctr": 0,
-   "posizione": 8
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/giocatori/alessandro-di-pardo-56287/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 37.5
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/giocatori/anis-hadj-moussa-326067/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 8
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/giocatori/carlos-quomah-baleba-356041/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 6
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/giocatori/filip-ugrinic-48465/",
-   "clic": 0,
-   "impressioni": 9,
-   "ctr": 0,
-   "posizione": 1.2
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/giocatori/guela-doue-161747/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 10
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/giocatori/janis-blaswich-37246/",
+   "page": "http://quotaguru.it/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 1
   },
   {
-   "page": "https://www.quotaguru.it/calcio/giocatori/joao-pedro-415085/",
+   "page": "https://www.quotaguru.it/calcio/giocatori/filip-ugrinic-48465/",
    "clic": 0,
-   "impressioni": 1,
+   "impressioni": 9,
    "ctr": 0,
-   "posizione": 77
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/giocatori/koke-50/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 3
+   "posizione": 1
   },
   {
    "page": "https://www.quotaguru.it/calcio/giocatori/konstantinos-tsimikas-1600/",
    "clic": 0,
    "impressioni": 10,
    "ctr": 0,
-   "posizione": 1.5
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/giocatori/lasse-gunther-162079/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 9
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/giocatori/rafik-belghali-303362/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 6
+   "posizione": 1.1
   },
   {
    "page": "https://www.quotaguru.it/calcio/giocatori/yoann-cathline-266814/",
    "clic": 0,
-   "impressioni": 7,
+   "impressioni": 6,
    "ctr": 0,
-   "posizione": 1.7
+   "posizione": 1.2
   },
   {
    "page": "https://www.quotaguru.it/calcio/ligue-1/paris-fc-strasbourg-2026-09-19/",
@@ -418,111 +270,44 @@
    "posizione": 76
   },
   {
-   "page": "https://www.quotaguru.it/calcio/ligue-1/rennes-strasbourg-2026-10-25/",
+   "page": "https://www.quotaguru.it/pronostici/serie-a/fiorentina-juventus/",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 3
+  },
+  {
+   "page": "https://www.quotaguru.it/pronostici/serie-a/genoa-milan/",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 6
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/qualificazioni-coppa-d-africa/somalia-costa-d-avorio-2026-09-29/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 2
-  },
-  {
-   "page": "https://www.quotaguru.it/calcio/squadre/parma/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 4
-  },
-  {
-   "page": "https://www.quotaguru.it/pronostici/liga/giornata-8/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 8
-  },
-  {
-   "page": "https://www.quotaguru.it/pronostici/nba/hornets-cavaliers/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 7
-  },
-  {
-   "page": "https://www.quotaguru.it/pronostici/nba/raptors-grizzlies/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 3.5
-  },
-  {
-   "page": "https://www.quotaguru.it/pronostici/nba/suns-spurs/",
-   "clic": 0,
-   "impressioni": 2,
-   "ctr": 0,
-   "posizione": 2.5
   }
  ],
- "ricerchePerPagina": [
-  {
-   "query": "alexander nba",
-   "page": "https://www.quotaguru.it/basket/nba/giocatori/shai-gilgeous-alexander-972/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 96
-  },
-  {
-   "query": "di pardo",
-   "page": "https://www.quotaguru.it/calcio/giocatori/alessandro-di-pardo-56287/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 72
-  },
-  {
-   "query": "klay thompson",
-   "page": "https://www.quotaguru.it/basket/nba/giocatori/klay-thompson-514/",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 78
-  }
- ],
+ "ricerchePerPagina": [],
  "dispositivi": [
   {
    "device": "MOBILE",
-   "clic": 20,
-   "impressioni": 28,
-   "ctr": 0.7143,
-   "posizione": 1.7
+   "clic": 25,
+   "impressioni": 34,
+   "ctr": 0.7353,
+   "posizione": 1.6
   },
   {
    "device": "DESKTOP",
-   "clic": 6,
-   "impressioni": 23,
-   "ctr": 0.2609,
-   "posizione": 26.8
+   "clic": 4,
+   "impressioni": 12,
+   "ctr": 0.3333,
+   "posizione": 8.2
   }
  ],
  "paesi": [
   {
    "country": "ita",
-   "clic": 26,
+   "clic": 29,
    "impressioni": 38,
-   "ctr": 0.6842,
-   "posizione": 11.8
-  },
-  {
-   "country": "arg",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 67
+   "ctr": 0.7632,
+   "posizione": 3.4
   },
   {
    "country": "bgr",
@@ -532,32 +317,11 @@
    "posizione": 4
   },
   {
-   "country": "bra",
+   "country": "grc",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
    "posizione": 1
-  },
-  {
-   "country": "can",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 1
-  },
-  {
-   "country": "ind",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 37
-  },
-  {
-   "country": "mdg",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 4
   },
   {
    "country": "nga",
@@ -567,11 +331,11 @@
    "posizione": 3.5
   },
   {
-   "country": "rus",
+   "country": "tun",
    "clic": 0,
    "impressioni": 1,
    "ctr": 0,
-   "posizione": 85
+   "posizione": 3
   },
   {
    "country": "tur",
@@ -583,7 +347,7 @@
   {
    "country": "usa",
    "clic": 0,
-   "impressioni": 2,
+   "impressioni": 1,
    "ctr": 0,
    "posizione": 1
   }
@@ -595,13 +359,13 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-11-19T11:46:20.397Z",
+   "lastDownloaded": "2026-12-19T09:25:09.742Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "357",
+     "submitted": "332",
      "indexed": "0"
     }
    ]
@@ -612,13 +376,13 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-12-14T13:13:06.534Z",
+   "lastDownloaded": "2026-12-20T14:26:58.553Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "395",
+     "submitted": "396",
      "indexed": "0"
     }
    ]
@@ -628,7 +392,7 @@
    "lastSubmitted": "2026-11-16T18:36:07.728Z",
    "isPending": false,
    "isSitemapsIndex": true,
-   "lastDownloaded": "2026-11-16T18:36:09.468Z",
+   "lastDownloaded": "2026-12-18T14:04:04.874Z",
    "warnings": "0",
    "errors": "0"
   }
