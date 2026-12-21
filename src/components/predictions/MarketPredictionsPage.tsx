@@ -11,6 +11,7 @@ import {
   MARKETS,
   RECORD_THRESHOLD,
   WINDOW_DAYS,
+  marketAnswer,
   marketLists,
   marketMeta,
   marketPath,
@@ -18,6 +19,7 @@ import {
   type MarketKey,
   type MarketRow,
 } from "../../lib/marketPages";
+import { Rich } from "../content/Rich";
 import { dayPath } from "../../lib/dayPages";
 import { paths } from "../../routes";
 
@@ -57,6 +59,7 @@ export function MarketPredictionsPage({ market }: { market: MarketKey }) {
   usePageMeta(marketMeta(market));
   const def = MARKETS[market];
   const lists = marketLists(market);
+  const answer = marketAnswer(lists);
   const record = marketRecord(market);
   const empty = lists.every((l) => l.rows.length === 0);
 
@@ -70,7 +73,13 @@ export function MarketPredictionsPage({ market }: { market: MarketKey }) {
         meta={
           <MetaItems items={[`Prossimi ${WINDOW_DAYS} giorni`, `Dati aggiornati al ${formatUpdated(generatedAt)}`, "Stime statistiche, non consigli di gioco"]} />
         }
-      />
+      >
+        {answer && (
+          <p data-summary="" className="max-w-3xl text-slate-300 leading-relaxed">
+            <Rich text={answer} />
+          </p>
+        )}
+      </PageHeader>
 
       <div className="container mx-auto px-4 py-8 max-w-4xl space-y-10">
         <nav aria-label="Pronostici per tipo di esito" className="flex flex-wrap gap-2">

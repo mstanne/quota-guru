@@ -152,6 +152,19 @@ export function marketLists(k: MarketKey) {
   });
 }
 
+/**
+ * The answer in one sentence, shown at the top of the page: the most likely match of each list, with date and
+ * probability. Built from the same rows as the lists; links in the [text](path) form of components/content/Rich.
+ */
+export function marketAnswer(lists: ReturnType<typeof marketLists>): string | null {
+  const parts = lists.flatMap(({ side, rows: [r] }) =>
+    r ? [`${side.name} in [${r.label}](${r.path}) (${r.c.name}, ${r.when}), ${alPct(r.p)}`] : [],
+  );
+  if (!parts.length) return null;
+  const n = parts.length > 1 ? "le stime più alte sono" : "la stima più alta è";
+  return `Nei prossimi ${WINDOW_DAYS} giorni, per il modello statistico di QuotaGuru, ${n}: ${parts.join("; ")}.`;
+}
+
 export interface MarketRecord {
   side: string;
   n: number;
