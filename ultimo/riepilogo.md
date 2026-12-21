@@ -2,11 +2,11 @@
 
 ## Visitatori (GA4, 2026-11-23 → 2026-12-20)
 
-Ultimi 28 giorni: utenti 54 (nuovi 50) · sessioni 127 · pagine viste 824 · coinvolgimento 70.1% · durata media 296 s
+Ultimi 28 giorni: utenti 54 (nuovi 50) · sessioni 127 · pagine viste 824 · coinvolgimento 70.1% · durata media 306 s
 
-Ultimi 7 giorni (2026-12-14 → 2026-12-20): utenti 12 (nuovi 11) · sessioni 40 · pagine viste 336 · coinvolgimento 75.0% · durata media 412 s
+Ultimi 7 giorni (2026-12-14 → 2026-12-20): utenti 12 (nuovi 11) · sessioni 40 · pagine viste 336 · coinvolgimento 75.0% · durata media 445 s
 
-**Canali:** AI Assistant 55 · Organic Search 49 · Direct 22 · Unassigned 3 · Referral 1
+**Canali:** AI Assistant 55 · Organic Search 49 · Direct 22 · Referral 1
 
 **Pagine più viste:**
 - /pronostici/oggi/ — 162

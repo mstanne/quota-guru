@@ -8,7 +8,7 @@
   "sessions": 127,
   "screenPageViews": 824,
   "engagementRate": 0.7007874015748031,
-  "averageSessionDuration": 295.8883451653543,
+  "averageSessionDuration": 306.4675547401575,
   "newUsers": 50,
   "bounceRate": 0.2992125984251969
  },
@@ -21,7 +21,7 @@
   "sessions": 40,
   "screenPageViews": 336,
   "engagementRate": 0.75,
-  "averageSessionDuration": 411.69634852499996,
+  "averageSessionDuration": 445.285338925,
   "newUsers": 11,
   "bounceRate": 0.25
  },
@@ -1472,25 +1472,11 @@
    "averageSessionDuration": 327.0037911956522
   },
   {
-   "landingPage": "/calcio",
-   "sessions": 7,
-   "engagementRate": 0.42857142857142855,
-   "bounceRate": 0.5714285714285714,
-   "averageSessionDuration": 35.553385
-  },
-  {
    "landingPage": "/pronostici/coppa-italia/bologna-palermo",
    "sessions": 7,
    "engagementRate": 0.8571428571428571,
    "bounceRate": 0.14285714285714285,
-   "averageSessionDuration": 385.4318252857143
-  },
-  {
-   "landingPage": "/pronostici/oggi",
-   "sessions": 7,
-   "engagementRate": 0.5714285714285714,
-   "bounceRate": 0.42857142857142855,
-   "averageSessionDuration": 515.6516357142857
+   "averageSessionDuration": 550.5452402857143
   },
   {
    "landingPage": "/pronostici",
@@ -1498,6 +1484,20 @@
    "engagementRate": 1,
    "bounceRate": 0,
    "averageSessionDuration": 423.3625935
+  },
+  {
+   "landingPage": "/pronostici/oggi",
+   "sessions": 6,
+   "engagementRate": 0.6666666666666666,
+   "bounceRate": 0.3333333333333333,
+   "averageSessionDuration": 505.09827766666666
+  },
+  {
+   "landingPage": "/calcio",
+   "sessions": 5,
+   "engagementRate": 0.6,
+   "bounceRate": 0.4,
+   "averageSessionDuration": 22.679820799999998
   },
   {
    "landingPage": "(not set)",
@@ -1561,13 +1561,6 @@
    "engagementRate": 0.5,
    "bounceRate": 0.5,
    "averageSessionDuration": 26.9174935
-  },
-  {
-   "landingPage": "",
-   "sessions": 1,
-   "engagementRate": 0,
-   "bounceRate": 1,
-   "averageSessionDuration": 0
   },
   {
    "landingPage": "/basket/nba/nuggets-pelicans-2026-10-25",
@@ -1770,7 +1763,7 @@
    "sessions": 1,
    "engagementRate": 1,
    "bounceRate": 0,
-   "averageSessionDuration": 909.060001
+   "averageSessionDuration": 1811.272087
   },
   {
    "landingPage": "/pronostici/serie-b/cesena-palermo",
@@ -1821,12 +1814,6 @@
    "engagementRate": 0.6363636363636364
   },
   {
-   "sessionDefaultChannelGroup": "Unassigned",
-   "sessions": 3,
-   "activeUsers": 2,
-   "engagementRate": 0
-  },
-  {
    "sessionDefaultChannelGroup": "Referral",
    "sessions": 1,
    "activeUsers": 1,
@@ -1851,12 +1838,6 @@
    "sessions": 22,
    "activeUsers": 11,
    "engagementRate": 0.6363636363636364
-  },
-  {
-   "sessionSourceMedium": "(not set)",
-   "sessions": 3,
-   "activeUsers": 2,
-   "engagementRate": 0
   },
   {
    "sessionSourceMedium": "data.partnermatrix.com / referral",
