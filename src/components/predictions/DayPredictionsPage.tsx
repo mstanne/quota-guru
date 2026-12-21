@@ -29,7 +29,8 @@ export function DayPredictionsPage({ day }: { day: DayKey }) {
   const { football, nba } = dayMatches(day);
   const other: DayKey = day === "oggi" ? "domani" : "oggi";
 
-  // opening text: what is played, the clearest and the most open matches (src/lib/editorial/extraTexts.ts)
+  // the first text answers at once (the clearest and the most open matches), the others go under the lists
+  // (src/lib/editorial/extraTexts.ts)
   const intro = dayIntro({
     label,
     football: football.map((r) => ({ ...r, prediction: predictionFor(r.match.id) })),
@@ -86,7 +87,7 @@ export function DayPredictionsPage({ day }: { day: DayKey }) {
 
       <div className="container mx-auto px-4 py-8">
         {intro.length > 0 && (
-          <p className="mb-8 max-w-3xl text-slate-300 text-sm sm:text-base leading-relaxed">
+          <p data-summary="" className="mb-8 max-w-3xl text-slate-300 text-sm sm:text-base leading-relaxed">
             <Rich text={intro[0]} />
           </p>
         )}
@@ -166,7 +167,7 @@ export function DayPredictionsPage({ day }: { day: DayKey }) {
         {intro.length > 1 && (
           <section aria-labelledby="in-evidenza" className="mb-8 max-w-3xl">
             <h2 id="in-evidenza" className="text-white text-xl mb-3">
-              In evidenza {day === "oggi" ? "oggi" : "domani"}
+              I pronostici {day === "oggi" ? "di oggi" : "di domani"} in dettaglio
             </h2>
             <div className="space-y-3 text-slate-300 leading-relaxed">
               {intro.slice(1).map((p, i) => (

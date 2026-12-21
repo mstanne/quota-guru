@@ -434,7 +434,11 @@ export function competitionText(data: CompetitionData, track?: { n: number; hits
 
 // ------------------------------------------------------------------------------------ day pages
 
-/** Opening of /pronostici/oggi and /pronostici/domani. */
+/**
+ * Texts of /pronostici/oggi and /pronostici/domani. The first one, shown above the lists, answers on its own (the
+ * clearest and the most open match, with the date) so that it can be quoted as it is; what the page covers and how to
+ * read it come after.
+ */
 export function dayIntro({
   label,
   football,
@@ -465,9 +469,8 @@ export function dayIntro({
           : ` di ${comps[0][0]}`),
     );
   if (nba.length) what.push(`${num(nba.length, "partita", "partite")} NBA`);
-  paras.push(
-    `${cap(label)} il modello statistico di QuotaGuru ha calcolato le probabilità di ${joinIt(what)}. Per ogni partita trovi le probabilità di 1, X e 2, dell'Under/Over e del Goal/No goal; aprendo la partita ci sono i gol attesi, i risultati esatti più probabili e l'analisi con classifica, forma e precedenti.`,
-  );
+  const overview =
+    `${cap(label)} il modello statistico di QuotaGuru ha calcolato le probabilità di ${joinIt(what)}. Per ogni partita trovi le probabilità di 1, X e 2, dell'Under/Over e del Goal/No goal; aprendo la partita ci sono i gol attesi, i risultati esatti più probabili e l'analisi con classifica, forma e precedenti.`;
   const rows = football.flatMap(({ competition: c, match: m, prediction: p }) =>
     p && !p.pre && isUpcoming(m) ? [{ c, m, p }] : [],
   );
@@ -488,7 +491,7 @@ export function dayIntro({
       parts.push(`la partita più incerta è ${nm(tight)}, con nessun esito oltre ${withArt("il", pc(topP(tight)))}`);
     if (most !== clear && most !== tight)
       parts.push(`quella con più gol attesi è ${nm(most)} (${dec(goals(most), 1)})`);
-    if (parts.length) paras.push(`${cap(parts.join("; "))}.`);
+    if (parts.length) paras.push(`${cap(label)}, per il modello statistico di QuotaGuru, ${parts.join("; ")}.`);
   }
   if (nba.length >= 2) {
     const fav = [...nba].sort((a, b) => Math.max(...b.p) - Math.max(...a.p))[0];
@@ -502,6 +505,7 @@ export function dayIntro({
     );
   }
   paras.push(
+    overview,
     `Le probabilità sono stime e non tengono conto di assenze dell'ultima ora: come vengono calcolate lo spiega la ${link("metodologia", METHOD)}, e quante volte il modello ci prende è nel ${link("bilancio dei pronostici", TRACK)}.`,
   );
   return paras;
