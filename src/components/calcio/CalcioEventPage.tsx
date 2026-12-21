@@ -10,8 +10,11 @@ import {
   competitionPath,
   eventMeta,
   eventPath,
+  formatDay,
   formatShortDate,
+  formatTime,
   isFinished,
+  isUpcoming,
   matchPath,
   nextOfPair,
   pairMatches,
@@ -25,6 +28,7 @@ import { ArchivedOrNotFound } from "../../lib/archive";
 import { PageHeader } from "../layout/PageHeader";
 import { TeamBadge } from "./MatchRow";
 import { MatchView } from "./CalcioMatchPage";
+import { footballSummary } from "../editorial/MatchSummary";
 import { DataUpdatedNote } from "./DataUpdatedNote";
 import { teamName } from "../../lib/teamDisplay.mjs";
 
@@ -50,6 +54,15 @@ function RestingEvent({ data, list }: { data: CompetitionData; list: Match[] }) 
   const reverse = pairMatches(c, pairSlug({ homeTeam: last.awayTeam, awayTeam: last.homeTeam }));
   const reverseNext = nextOfPair(reverse);
   const h2h = data.headToHead(last);
+  // how it ended and what the model expected: only a prediction published before kick-off, never a recalculated one
+  const archived = data.archived(last.id);
+  const summary = footballSummary(last, c.name, archived ? { ...archived.prediction, pre: true } : undefined, {
+    finished: true,
+    live: false,
+  });
+  const reverseText = reverseNext && isUpcoming(reverseNext)
+    ? ` La sfida a campi invertiti, ${teamName(reverseNext.homeTeam)}–${teamName(reverseNext.awayTeam)}, si gioca ${formatDay(reverseNext.utcDate)} alle ${formatTime(reverseNext.utcDate)}.`
+    : "";
   return (
     <div className="min-h-screen bg-slate-950">
       <PageHeader
@@ -62,7 +75,14 @@ function RestingEvent({ data, list }: { data: CompetitionData; list: Match[] }) 
           { label: teams },
         ]}
         meta={<DataUpdatedNote generatedAt={data.generatedAt} />}
-      />
+      >
+        {/* inside the header, so it comes before the offers block */}
+        {summary && (
+          <p data-summary="" className="max-w-3xl text-slate-300 leading-relaxed">
+            {summary + reverseText}
+          </p>
+        )}
+      </PageHeader>
       <div className="container mx-auto px-4 py-8 grid gap-6 lg:grid-cols-3">
         <section className={`${card} lg:col-span-2`} aria-labelledby="ultima">
           <h2 id="ultima" className="flex items-center gap-2 text-white text-xl mb-4">
