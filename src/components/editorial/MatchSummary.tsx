@@ -16,6 +16,14 @@ function pickInSentence(p: Prediction, home: string, away: string) {
   return pickLabel(p, home, away);
 }
 
+/** The likelier side of the two goal markets: "l'Under 2,5 (54%) e il No goal (52%)". Same figures as the box above. */
+function goalsInSentence(p: Prediction) {
+  const over = p.over["2.5"];
+  const uo = over >= 0.5 ? `l'Over 2,5 (${fmtProb(over)})` : `l'Under 2,5 (${fmtProb(1 - over)})`;
+  const gg = p.btts >= 0.5 ? `il Goal (${fmtProb(p.btts)})` : `il No goal (${fmtProb(1 - p.btts)})`;
+  return `${uo} e ${gg}`;
+}
+
 export function footballSummary(
   match: Match,
   competitionName: string,
@@ -48,7 +56,8 @@ export function footballSummary(
   return (
     `${when} Per il modello statistico di QuotaGuru l'esito più probabile è ` +
     `${pickInSentence(prediction, home, away)}: ` +
-    `${home} ${fmtProb(p1)}, pareggio ${fmtProb(px)}, ${away} ${fmtProb(p2)}; gol attesi ${xg[0]} a ${xg[1]}.`
+    `${home} ${fmtProb(p1)}, pareggio ${fmtProb(px)}, ${away} ${fmtProb(p2)}; gol attesi ${xg[0]} a ${xg[1]}. ` +
+    `Più probabili ${goalsInSentence(prediction)}.`
   );
 }
 
