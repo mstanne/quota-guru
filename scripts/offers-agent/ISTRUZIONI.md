@@ -154,7 +154,9 @@ Rivedi la pull request del giorno e falla confluire in `main`. Per pubblicare un
 risolvi o elimina le voci di `issues` e imposta `"status": "approvata"`, direttamente nel ramo della pull
 request o in una successiva. Il build (`npm run build`) esegue `check-offers.mjs` e si ferma in caso di errori
 sulle offerte approvate.
-Per togliere un'offerta senza cancellarla: `"status": "ritirata"`.
+Per togliere un'offerta e la sua pagina senza cancellarla: `"status": "ritirata"`.
 
 Un'offerta approvata sparisce automaticamente dal sito quando supera `validUntil` o quando
-`verifiedAt` ha più di 14 giorni.
+`verifiedAt` ha più di 14 giorni. Spariscono importi e condizioni, non l'indirizzo: la pagina `/bonus/<id>` resta
+online e dice che al momento non c'è un'offerta verificata (lo stesso vale per una bozza). Per questo, quando un
+operatore cambia offerta, aggiorna la voce esistente e **non cambiare `id`**: l'indirizzo deve restare lo stesso.

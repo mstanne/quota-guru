@@ -2,23 +2,27 @@ import { Gift } from "lucide-react";
 import { Button } from "./ui/button";
 import { getOperator, isPlaceholder, type OperatorData } from "../data/operators";
 import { formatEuro, offerTotals, offersInSection, visibleOffers, type WelcomeOffer } from "../data/offers";
+import { Link } from "../lib/links";
+import { findOfferPage, offerPath } from "../lib/offerPages";
+import { paths } from "../routes";
 import { OfferDisclaimer, OperatorCta, OperatorLogo } from "./operator/OperatorUi";
 
 interface BonusSectionProps {
-  /** Offers to show. Default: up to 4 sport welcome offers from src/data/offers.json (drafts only in `npm run dev`). */
+  /** Offers to show. Default: up to 4 sport welcome offers, one per operator, from src/data/offers.json (drafts only in `npm run dev`). */
   offers?: WelcomeOffer[];
   /** Resolves an offer's operator (defaults to the template operator list). */
   resolveOperator?: (id: string) => OperatorData;
-  onViewAllClick?: () => void;
   /** Analytics placement of the buttons and terms links ("home-offers", "site-offers"). */
   placement?: string;
 }
 
 /** Home page block: sport welcome offers, informational (no ranking, no ratings, no "popular" badges). */
 export function BonusSection({
-  offers = offersInSection(visibleOffers({ includeDrafts: import.meta.env.DEV }), "sport").slice(0, 4),
+  // one per operator: two cards with the same name would look like a duplicate
+  offers = offersInSection(visibleOffers({ includeDrafts: import.meta.env.DEV }), "sport")
+    .filter((o, i, all) => all.findIndex((x) => x.operatorId === o.operatorId) === i)
+    .slice(0, 4),
   resolveOperator = getOperator,
-  onViewAllClick,
   placement = "home-offers",
 }: BonusSectionProps) {
   if (offers.length === 0) return null;
@@ -33,14 +37,17 @@ export function BonusSection({
             </h2>
             <span className="hidden sm:inline text-slate-400 text-sm">· totale massimo e quota per lo sport</span>
           </div>
+          {/* real links (not buttons): search engines follow them from every page with this block */}
           <Button
+            asChild
             variant="outline"
             size="sm"
             className="bg-slate-800 border-slate-700 text-slate-300 hover:bg-slate-700 hover:text-white"
-            onClick={onViewAllClick}
           >
-            <span className="sm:hidden">Tutte</span>
-            <span className="hidden sm:inline">Tutte le offerte</span>
+            <Link to={paths.bonus}>
+              <span className="sm:hidden">Confronta</span>
+              <span className="hidden sm:inline">Confronta le condizioni</span>
+            </Link>
           </Button>
         </div>
         {/* one row of compact cards that scrolls sideways (snaps card by card); from lg the four fit side by side */}
@@ -60,9 +67,17 @@ export function BonusSection({
                   <OperatorLogo operator={operator} width={36} height={36} className="rounded-md" />
                   <div className="min-w-0 flex-1">
                     <h3 className="text-white text-sm leading-tight truncate">{name}</h3>
-                    <p className="text-slate-400 text-xs truncate" title={offer.title}>
-                      {offer.title}
-                    </p>
+                    {findOfferPage(offer.id) ? (
+                      <Link
+                        to={offerPath(offer)}
+                        aria-label={`${offer.title} di ${name}: condizioni spiegate`}
+                        className="block text-slate-400 hover:text-white text-xs truncate underline underline-offset-2"
+                      >
+                        Condizioni
+                      </Link>
+                    ) : (
+                      <p className="text-slate-400 text-xs truncate">{offer.title}</p>
+                    )}
                   </div>
                   <p className="shrink-0 text-right leading-tight">
                     <span className="block text-slate-400 text-[10px]">fino a</span>

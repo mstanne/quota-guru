@@ -7,6 +7,9 @@ import { footballTrackRecord } from "./trackRecordFootball";
 import { nbaTrackRecord } from "./trackRecordNba";
 import { trackLead, ARCHIVE_FILES, TRACK_RECORD_PATH } from "./trackRecordMeta";
 import { guides } from "../data/guides";
+import { formatDate, visibleOffers } from "../data/offers";
+import { offerAnswer, offerKind, offerPath, operatorNameFor } from "./offerPages";
+import { methodPath, paymentMethods } from "./topicDefs";
 import { ARCHIVE_TERMS } from "./archiveLicense.mjs";
 
 export function llmsTxt(url: (path: string) => string) {
@@ -51,6 +54,10 @@ export function llmsTxt(url: (path: string) => string) {
     "## Operatori e offerte",
     link("Siti di scommesse legali", paths.sitiScommesse, "solo concessionari ADM"),
     link("Offerte di benvenuto", paths.bonus, "condizioni, requisiti di giocata e costo reale"),
+    ...visibleOffers().map((o) =>
+      link(`Bonus ${operatorNameFor(o)} ${offerKind(o)} (${o.title})`, offerPath(o), `${offerAnswer(o)} Condizioni verificate il ${formatDate(o.verifiedAt)}.`),
+    ),
+    ...paymentMethods.map((m) => link(`Siti scommesse: ${m.name}`, methodPath(m), "quali operatori ADM lo accettano, limiti e tempi")),
     "",
     "## Guide",
     ...guides.map((g) => link(g.title, `${paths.guide}/${g.slug}`)),

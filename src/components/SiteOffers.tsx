@@ -5,7 +5,7 @@
 // Not on the pure data pages either (players, clubs, standings, results, statistics, past seasons): there the same
 // block repeated on hundreds of pages was a large part of their text and added nothing to what the page is about
 // (12 December 2026, see scripts/lib/search-index.mjs).
-import { useLocation, useNavigate } from "react-router";
+import { useLocation } from "react-router";
 import { paths } from "../routes";
 import { BonusSection } from "./BonusSection";
 
@@ -22,8 +22,7 @@ const DATA_PAGE =
 
 export function SiteOffers() {
   const { pathname } = useLocation();
-  const navigate = useNavigate();
   const path = pathname.replace(/\/+$/, "") || "/";
   if (path === "/" || NO_SITE_OFFERS.some((p) => path === p || path.startsWith(`${p}/`)) || DATA_PAGE.test(path)) return null;
-  return <BonusSection placement="site-offers" onViewAllClick={() => navigate(paths.bonus)} />;
+  return <BonusSection placement="site-offers" />;
 }
