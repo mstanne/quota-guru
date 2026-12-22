@@ -465,7 +465,8 @@ export function ComponentTable({
               <td className="p-2 whitespace-nowrap">{times(c.wagering)}</td>
               <td className="p-2 whitespace-nowrap">{volumeText(c)}</td>
               <td className="p-2 whitespace-nowrap">{deadline(c)}</td>
-              <td className="p-2">
+              {/* minimum width: on phones the table scrolls sideways instead of growing very tall */}
+              <td className="p-2 min-w-[16rem]">
                 {conditions(c)}
                 {c.notes.length > 0 && (
                   <ul className="text-slate-400 text-xs mt-1 space-y-0.5">

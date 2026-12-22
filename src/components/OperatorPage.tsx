@@ -26,7 +26,7 @@ import { OfferDisclaimer, OperatorLogo } from "./operator/OperatorUi";
 import { OffersSidebar } from "./operator/OffersSidebar";
 import { isPlaceholder, responsibleGambling as rg, type OperatorData } from "../data/operators";
 import { amountFor, formatDate, formatEuro, offerTotals, productLabels, type WelcomeOffer } from "../data/offers";
-import { offerVolume, offerPath } from "../lib/offerPages";
+import { offerKind, offerVolume, offerPath, unavailablePagesOf } from "../lib/offerPages";
 import {
   findOperator,
   offersOfOperator,
@@ -210,6 +210,15 @@ function OperatorProfile({ op }: { op: OperatorData }) {
                   offerte di benvenuto
                 </Link>
                 .
+                {unavailablePagesOf(op.id).map((o) => (
+                  <span key={o.id}>
+                    {" "}
+                    <Link to={offerPath(o)} className="text-action-text hover:text-action-text-hover">
+                      Bonus {op.name} {offerKind(o)}: cosa controllare
+                    </Link>
+                    .
+                  </span>
+                ))}
               </p>
             ) : (
               <div className="space-y-8">

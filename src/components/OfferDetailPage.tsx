@@ -13,7 +13,20 @@ import { OffersSidebar } from "./operator/OffersSidebar";
 import { getOperator, isPlaceholder, responsibleGambling as rg } from "../data/operators";
 import { formatDate, formatEuro, productLabels, type OfferProduct, type WelcomeOffer } from "../data/offers";
 import { BONUS_COST_GUIDE, CASINO_RTP, SPORT_MARGIN_PER_EVENT, componentMath } from "../lib/bonusCost";
-import { findOffer, offerMeta, offerVolume, operatorNameFor } from "../lib/offerPages";
+import {
+  clarityAnswer,
+  findOffer,
+  findOfferPage,
+  limitsAnswer,
+  offerAnswer,
+  offerCost,
+  offerKind,
+  offerMeta,
+  offerVolume,
+  operatorNameFor,
+  unavailableReason,
+  worthAnswer,
+} from "../lib/offerPages";
 import { paths } from "../routes";
 import { findOperator, operatorPath } from "../lib/operatorPages";
 
@@ -21,10 +34,11 @@ const SHOW_DRAFTS = import.meta.env.DEV;
 
 export function OfferDetailPage() {
   const { offerta } = useParams();
-  const offer = findOffer(offerta, SHOW_DRAFTS);
+  const offer = findOfferPage(offerta);
   usePageMeta(offer ? offerMeta(offer) : null);
   if (!offer) return <NotFoundPage />;
-  return <OfferDetail offer={offer} />;
+  // fixed address: without a verified offer the page stays, but shows no amount and no condition
+  return findOffer(offer.id, SHOW_DRAFTS) ? <OfferDetail offer={offer} /> : <OfferUnavailable offer={offer} />;
 }
 
 function OfferDetail({ offer }: { offer: WelcomeOffer }) {
@@ -35,13 +49,15 @@ function OfferDetail({ offer }: { offer: WelcomeOffer }) {
   const volume = offerVolume(offer);
   const costs = offer.components.map(componentMath);
   const anyCostAboveCap = costs.some((m) => m.expectedCost !== null && m.expectedCost >= m.cap);
+  const total = offerCost(offer);
+  const totalCostAboveCap = total !== null && total.cost >= total.cap; // already said in the answer at the top
   const faqs = buildFaq(offer, name, volume);
 
   return (
     <div className="min-h-screen bg-slate-950">
       <PageHeader
         icon={Gift}
-        title={`Offerta di benvenuto ${name}: condizioni spiegate`}
+        title={`Bonus ${name} ${offerKind(offer)}: condizioni e ${offerCost(offer) ? "costo reale" : "limiti"}`}
         subtitle={`${offer.title}. Cosa comprende, quanto bisogna giocare per sbloccarla e quanto costa in media farlo, calcolato dai termini pubblicati dall'operatore.`}
         breadcrumb={[{ label: "Offerte", to: paths.bonus }, { label: name }]}
         meta={
@@ -63,7 +79,8 @@ function OfferDetail({ offer }: { offer: WelcomeOffer }) {
                   <h2 id="sintesi" className="text-white text-2xl mb-1">
                     In sintesi
                   </h2>
-                  <p className="text-slate-300">{offer.description}</p>
+                  <p className="text-white leading-relaxed">{offerAnswer(offer)}</p>
+                  <p className="text-slate-300 mt-3">{offer.description}</p>
                 </div>
               </div>
               <dl className="grid grid-cols-2 md:grid-cols-4 gap-3 text-sm">
@@ -77,11 +94,11 @@ function OfferDetail({ offer }: { offer: WelcomeOffer }) {
                 />
                 <Fact
                   label="Giocate richieste in totale"
-                  value={volume !== null ? formatEuro(volume) : "Nessun requisito"}
+                  value={volume !== null ? formatEuro(volume) : "Vedi le condizioni"}
                 />
                 <Fact label="Valida fino al" value={offer.validUntil ? formatDate(offer.validUntil) : "Non indicato"} />
               </dl>
-              {anyCostAboveCap && (
+              {anyCostAboveCap && !totalCostAboveCap && (
                 <p className="mt-4 rounded-lg border border-warn/30 bg-warn/10 p-4 text-sm text-slate-200">
                   Per almeno una parte dell'offerta, in media, completare il requisito costa più di quanto si può
                   ottenere. I dettagli sono qui sotto.
@@ -217,27 +234,7 @@ function OfferDetail({ offer }: { offer: WelcomeOffer }) {
               </Link>
             </nav>
 
-            <Card className="bg-warn/10 border-warn/30">
-              <div className="p-6 flex items-start gap-3">
-                <CircleAlert className="w-6 h-6 text-slate-300 shrink-0 mt-1" aria-hidden="true" />
-                <div>
-                  <h2 className="text-warn mb-2">Gioco responsabile</h2>
-                  <p className="text-slate-300 text-sm mb-3">
-                    Il gioco con vincita in denaro è vietato ai minori di {rg.minAge} anni e può causare dipendenza
-                    patologica. Un'offerta non è un motivo per giocare: gioca solo somme che puoi permetterti di
-                    perdere.
-                  </p>
-                  <p className="text-slate-400 text-sm flex flex-wrap items-center gap-x-2 gap-y-1">
-                    <Phone className="w-4 h-4 text-warn" aria-hidden="true" />
-                    {rg.helplineName} ({rg.helplineOrg}):
-                    <a href={rg.helplineHref} className="text-white underline underline-offset-2">
-                      {rg.helplineNumber}
-                    </a>
-                    · gratuito e anonimo
-                  </p>
-                </div>
-              </div>
-            </Card>
+            <ResponsibleBox />
           </div>
         </div>
         <div className="mt-10 lg:mt-0 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto rounded-xl">
@@ -245,6 +242,108 @@ function OfferDetail({ offer }: { offer: WelcomeOffer }) {
         </div>
       </div>
     </div>
+  );
+}
+
+/** The fixed address while no verified offer can be shown: why, what to check, where to compare. No amounts. */
+function OfferUnavailable({ offer }: { offer: WelcomeOffer }) {
+  const name = operatorNameFor(offer);
+  const kind = offerKind(offer);
+  const operator = getOperator(offer.operatorId);
+  const real = (v: string) => (isPlaceholder(v) ? "Non indicato" : v);
+  const linkCls = "text-action-text hover:text-action-text-hover underline underline-offset-2";
+  return (
+    <div className="min-h-screen bg-slate-950">
+      <PageHeader
+        icon={Gift}
+        title={`Bonus ${name} ${kind}: nessuna offerta verificata al momento`}
+        subtitle={unavailableReason(offer)}
+        breadcrumb={[{ label: "Offerte", to: paths.bonus }, { label: name }]}
+      />
+      <div className="container mx-auto px-4 py-10 lg:grid lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-8 lg:items-start">
+        <div className="min-w-0 space-y-10">
+          <section aria-labelledby="operatore">
+            <h2 id="operatore" className="text-white text-2xl mb-4">
+              Cosa sappiamo di {name}
+            </h2>
+            <dl className="grid grid-cols-2 gap-3 text-sm">
+              <Fact label="Concessione ADM" value={real(operator.admLicense)} />
+              <Fact label="Deposito minimo ordinario" value={real(operator.minDeposit)} />
+              <Fact label="Tempi di prelievo" value={real(operator.withdrawalTime)} />
+              <Fact label="Offerta di benvenuto" value="In attesa di verifica" />
+            </dl>
+            <p className="text-slate-300 text-sm mt-4">
+              {findOperator(offer.operatorId) && (
+                <>
+                  Pagamenti, limiti e assistenza sono nella{" "}
+                  <Link to={operatorPath({ id: offer.operatorId })} className={linkCls}>
+                    scheda di {name}
+                  </Link>
+                  .{" "}
+                </>
+              )}
+              Le offerte che abbiamo verificato sono nella pagina{" "}
+              <Link to={paths.bonus} className={linkCls}>
+                offerte di benvenuto a confronto
+              </Link>
+              .
+            </p>
+          </section>
+          <section aria-labelledby="controllare">
+            <h2 id="controllare" className="text-white text-2xl mb-4">
+              Cosa controllare nei termini ufficiali
+            </h2>
+            <ul className="list-disc pl-5 space-y-2 text-slate-300">
+              <li>Quanto bisogna giocare in tutto prima di poter prelevare, e in quanti giorni.</li>
+              <li>
+                {kind === "scommesse"
+                  ? "Quanti eventi servono in ogni scommessa e con quale quota minima."
+                  : "Su quali giochi vale il bonus e quanto conta ogni euro giocato."}
+              </li>
+              <li>Qual è l'importo massimo che si può davvero convertire o prelevare.</li>
+              <li>Quali metodi di deposito sono esclusi.</li>
+            </ul>
+            <p className="text-slate-300 text-sm mt-4">
+              Come fare il conto: <Link to={BONUS_COST_GUIDE} className={linkCls}>quanto costa davvero un bonus</Link> e{" "}
+              <Link to="/guide/bonus-requisiti-di-giocata" className={linkCls}>
+                come leggere i requisiti di giocata
+              </Link>
+              .
+            </p>
+          </section>
+          <ResponsibleBox />
+        </div>
+        <div className="mt-10 lg:mt-0 lg:sticky lg:top-24 lg:max-h-[calc(100vh-7rem)] lg:overflow-y-auto rounded-xl">
+          <OffersSidebar initial={offer.sections.includes("sport") ? "sport" : "casino"} />
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function ResponsibleBox() {
+  return (
+    <Card className="bg-warn/10 border-warn/30">
+      <div className="p-6 flex items-start gap-3">
+        <CircleAlert className="w-6 h-6 text-slate-300 shrink-0 mt-1" aria-hidden="true" />
+        <div>
+          <h2 className="text-warn mb-2">Gioco responsabile</h2>
+          <p className="text-slate-300 text-sm mb-3">
+            Il gioco con vincita in denaro è vietato ai minori di {rg.minAge} anni e può causare dipendenza
+            patologica. Un'offerta non è un motivo per giocare: gioca solo somme che puoi permetterti di
+            perdere.
+          </p>
+          <p className="text-slate-400 text-sm flex flex-wrap items-center gap-x-2 gap-y-1">
+            <Phone className="w-4 h-4 text-warn" aria-hidden="true" />
+            {rg.helplineName} ({rg.helplineOrg}):
+            <a href={rg.helplineHref} className="text-white underline underline-offset-2">
+              {rg.helplineNumber}
+            </a>
+            · gratuito e anonimo
+          </p>
+        </div>
+      </div>
+    </Card>
   );
 }
 
@@ -257,12 +356,15 @@ function buildFaq(offer: WelcomeOffer, name: string, volume: number | null) {
     q: `Quanto bisogna giocare per sbloccare il bonus ${name}?`,
     a:
       volume === null
-        ? "Le condizioni rilevate non indicano un requisito di giocata: il bonus va però usato secondo le regole indicate (numero di eventi, quota minima, scadenza)."
+        ? `Non c'è un importo unico, perché il requisito non è un semplice multiplo del bonus. ${offer.description}`
         : `In totale ${formatEuro(volume)} di giocate, sommando le parti dell'offerta che hanno un requisito` +
           (parts.length
             ? `: ${parts.map(({ c, m }) => `${formatEuro(m.volume!)} per ${formatEuro(c.maxAmount)} di bonus ${productLabels[c.product].toLowerCase()}`).join("; ")}.`
             : "."),
   });
+  out.push({ q: `Il bonus ${name} conviene?`, a: worthAnswer(offer) });
+  out.push({ q: `Quali limiti ha il bonus ${name}?`, a: limitsAnswer(offer) });
+  out.push({ q: `Le condizioni del bonus ${name} sono chiare?`, a: clarityAnswer(offer, formatDate(offer.verifiedAt)) });
   out.push({
     q: "Esiste un modo per sbloccarlo senza rischiare?",
     a: "No. Per completare un requisito bisogna giocare, e ogni giocata può essere persa. In media il margine dell'operatore fa perdere una parte di quanto si gioca.",

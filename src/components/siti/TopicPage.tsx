@@ -25,7 +25,8 @@ import { OperatorLogo } from "../operator/OperatorUi";
 import { OffersSidebar } from "../operator/OffersSidebar";
 import { NotFoundPage } from "../NotFoundPage";
 import { isPlaceholder, responsibleGambling as rg, type OperatorData } from "../../data/operators";
-import { formatEuro, offerTotals } from "../../data/offers";
+import { formatDate, formatEuro, offerTotals } from "../../data/offers";
+import { profileOf } from "../../data/operatorProfiles";
 import { operatorPath, publishedOperators } from "../../lib/operatorPages";
 import {
   bonusStatus,
@@ -229,6 +230,8 @@ interface ShellProps {
   icon: LucideIcon;
   crumbs: { label: string; to?: string }[];
   count: number;
+  /** "12 novembre 2026": last check of the operators' data shown on the page. */
+  checked?: string;
   intro: ReactNode;
   table: ReactNode;
   tableTitle: string;
@@ -262,6 +265,7 @@ function Shell(p: ShellProps) {
           <MetaItems
             items={[
               `${p.count} ${p.count === 1 ? "operatore" : "operatori"} su ${publishedOperators().length}`,
+              ...(p.checked ? [p.checked] : []),
               "Solo concessionari ADM",
               "In ordine alfabetico, senza voti",
               `Vietato ai minori di ${rg.minAge} anni`,
@@ -1223,6 +1227,14 @@ function operatorFees(list: OperatorData[], m: PaymentMethodInfo) {
   return [...byFee.entries()];
 }
 
+/** "Dati degli operatori letti tra il 31 ottobre 2026 e il 12 novembre 2026" (one date when they coincide). */
+function checkedText(ops: OperatorData[]) {
+  const d = ops.map((o) => profileOf(o.id)?.checkedAt).filter((x): x is string => !!x).sort();
+  if (!d.length) return undefined;
+  const [a, b] = [d[0], d[d.length - 1]];
+  return a === b ? `Dati letti il ${formatDate(a)}` : `Dati letti tra il ${formatDate(a)} e il ${formatDate(b)}`;
+}
+
 export function MethodPage({ method: m }: { method: PaymentMethodInfo }) {
   usePageMeta(methodMeta(m));
   const g = methodGuides[m.id];
@@ -1529,6 +1541,7 @@ export function MethodPage({ method: m }: { method: PaymentMethodInfo }) {
       icon={iconOf(hubPath)}
       crumbs={[{ label: "Metodi di pagamento", to: hubPath }, { label: m.name }]}
       count={list.length}
+      checked={checkedText(none ? publishedOperators() : list)}
       intro={
         <>
           <p>{m.about}</p>

@@ -261,7 +261,7 @@ function HomePage() {
   return (
     <>
       <HeroSection />
-      <BonusSection onViewAllClick={() => navigate(paths.bonus)} />
+      <BonusSection />
       <UpcomingMatches />
       <div className="container mx-auto px-4 space-y-4">
         <FantaCard />
