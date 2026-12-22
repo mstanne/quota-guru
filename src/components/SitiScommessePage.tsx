@@ -11,6 +11,7 @@ import {
   responsibleGambling as rg,
   type OperatorData,
 } from "../data/operators";
+import { findTopic, methodPath, paymentMethods, topicPath } from "../lib/topicDefs";
 import { formatEuro, offerTotals, visibleOffers, type WelcomeOffer } from "../data/offers";
 import { paths } from "../routes";
 import { operatorPath } from "../lib/operatorPages";
@@ -42,6 +43,13 @@ interface SitiScommessePageProps {
 const filledList = (list: string[]) => list.filter((v) => !isPlaceholder(v));
 
 /** /siti-scommesse – factual comparison of authorised operators, in alphabetical order. */
+const METHOD_LINKS = [
+  ...paymentMethods
+    .filter((m) => ["visa", "mastercard", "paypal", "postepay", "apple-pay", "skrill", "paysafecard", "bonifico"].includes(m.id))
+    .map((m) => ({ to: methodPath(m), label: m.name })),
+  { to: topicPath(findTopic("metodi")), label: "Tutti i metodi" },
+];
+
 export function SitiScommessePage({
   operators = defaultOperators,
   offers = visibleOffers({ includeDrafts: import.meta.env.DEV }),
@@ -75,7 +83,7 @@ export function SitiScommessePage({
     <div className="min-h-screen bg-slate-950">
       <PageHeader
         icon={Shield}
-        title="Operatori a confronto"
+        title="Siti scommesse legali in Italia a confronto"
         subtitle="Caratteristiche, metodi di pagamento, tempi di prelievo e condizioni degli operatori con concessione ADM"
         breadcrumb={[{ label: "Siti scommesse" }]}
         meta={
@@ -91,6 +99,24 @@ export function SitiScommessePage({
       />
       <div className="container mx-auto px-4 py-8 lg:grid lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-8 lg:items-start">
         <div className="min-w-0">
+          {/* links to the pages per payment method: they are searched on their own ("siti scommesse che accettano visa") */}
+          <nav aria-labelledby="per-metodo" className="mb-6">
+            <h2 id="per-metodo" className="text-white text-base mb-2">
+              Siti scommesse che accettano:
+            </h2>
+            <ul className="flex flex-wrap gap-2 text-sm">
+              {METHOD_LINKS.map((m) => (
+                <li key={m.to}>
+                  <Link
+                    to={m.to}
+                    className="inline-block px-3 py-1.5 rounded-md border border-slate-700 bg-slate-900 text-slate-300 hover:text-white"
+                  >
+                    {m.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
           {/* one row of filters (scrolls sideways on phones): the same choices are not repeated in a menu */}
           <div className="flex items-center gap-2 mb-6">
             <Funnel className="w-4 h-4 text-slate-400 shrink-0" aria-hidden="true" />

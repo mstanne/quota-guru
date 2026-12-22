@@ -49,7 +49,7 @@ export function BonusPage({
     <div className="min-h-screen bg-slate-950">
       <PageHeader
         icon={Gift}
-        title="Offerte di benvenuto a confronto"
+        title="Bonus benvenuto scommesse e casinò a confronto"
         subtitle="Le condizioni delle offerte per i nuovi iscritti degli operatori autorizzati, divise per prodotto: importi reali di ogni componente, requisiti di giocata, scadenze e termini."
         breadcrumb={[{ label: "Offerte" }]}
         meta={

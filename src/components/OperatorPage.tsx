@@ -26,7 +26,7 @@ import { OfferDisclaimer, OperatorLogo } from "./operator/OperatorUi";
 import { OffersSidebar } from "./operator/OffersSidebar";
 import { isPlaceholder, responsibleGambling as rg, type OperatorData } from "../data/operators";
 import { amountFor, formatDate, formatEuro, offerTotals, productLabels, type WelcomeOffer } from "../data/offers";
-import { offerKind, offerVolume, offerPath, unavailablePagesOf } from "../lib/offerPages";
+import { offerCost, offerKind, offerVolume, offerPath, unavailablePagesOf } from "../lib/offerPages";
 import {
   findOperator,
   offersOfOperator,
@@ -107,7 +107,7 @@ function OperatorProfile({ op }: { op: OperatorData }) {
     <div className="min-h-screen bg-slate-950">
       <PageHeader
         icon={Shield}
-        title={`${op.name}: scheda dell'operatore`}
+        title={`${op.name} scommesse: pagamenti, prelievi e bonus`}
         subtitle={real(op.description) ? op.description : undefined}
         breadcrumb={[{ label: "Siti scommesse", to: paths.sitiScommesse }, { label: op.name }]}
         meta={
@@ -632,6 +632,21 @@ function buildFaq(op: OperatorData, sport?: WelcomeOffer, profile?: OperatorProf
       ? `Sì: ${op.name} opera con la concessione ADM ${op.admLicense}${op.company ? `, intestata a ${op.company}` : ""}. Il numero si può verificare sull'elenco ufficiale dell'Agenzia delle Dogane e dei Monopoli.`
       : `${op.name} compare tra i concessionari ADM; il numero di concessione è in corso di verifica.`,
   });
+  // searched as a question (Search Console): the operator's facts and the general rule, never a recommendation
+  const facts = [
+    real(op.minDeposit) && `deposito minimo (${op.minDeposit})`,
+    real(op.withdrawalTime) && `tempi di prelievo (${op.withdrawalTime})`,
+    op.cashOut && "cash out su una parte degli eventi",
+  ].filter((x): x is string => !!x);
+  out.push({
+    q: `Conviene scommettere su ${op.name}?`,
+    a:
+      "Non diamo voti né consigli. In media scommettere non conviene con nessun operatore, perché ogni quota contiene il suo margine." +
+      (facts.length ? ` Per confrontare ${op.name} con gli altri puoi guardare ${facts.join("; ")}.` : ""),
+  });
+  const methods = realList(op.paymentMethods);
+  if (methods.length)
+    out.push({ q: `Quali metodi di pagamento accetta ${op.name}?`, a: `${methods.join(", ")}. Limiti e tempi sono nella sezione sui depositi e i prelievi.` });
   if (real(op.minDeposit))
     out.push({
       q: `Qual è il deposito minimo su ${op.name}?`,
@@ -676,6 +691,15 @@ function buildFaq(op: OperatorData, sport?: WelcomeOffer, profile?: OperatorProf
         (vol !== null ? `; per sbloccare tutte le sue parti servono in totale ${formatEuro(vol)} di giocate` : "") +
         ". Il dettaglio è nella pagina delle condizioni spiegate.",
     });
+    const c = offerCost(sport);
+    if (c)
+      out.push({
+        q: `Le promozioni di ${op.name} sono convenienti?`,
+        a:
+          `Per l'offerta di benvenuto stimiamo che le giocate richieste costino in media circa ${formatEuro(Math.round(c.cost))}, ` +
+          `${c.cost >= c.cap ? "più del massimo ottenibile" : "contro un massimo ottenibile"} di ${formatEuro(c.cap)}. ` +
+          "È una media: si può perdere di più, e un'offerta non è un motivo per giocare.",
+      });
   }
   return out;
 }
