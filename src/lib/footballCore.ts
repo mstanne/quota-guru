@@ -466,7 +466,7 @@ export function competitionMeta(c: Competition) {
     };
   return {
     path: competitionPath(c),
-    title: `Pronostici ${c.name}: calendario e risultati`,
+    title: `Pronostici ${c.name}: probabilità delle prossime partite`,
     description: `Pronostici con le probabilità 1X2, calendario, orari e risultati delle partite di ${c.name}${c.area ? ` (${c.area})` : ""}, con risultati e classifica aggiornati durante le partite.`,
   };
 }

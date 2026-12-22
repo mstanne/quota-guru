@@ -107,7 +107,7 @@ export const routes: RouteMeta[] = [
   },
   {
     path: paths.bonus,
-    title: "Bonus scommesse a confronto",
+    title: "Bonus benvenuto scommesse e casinò: condizioni e costo reale",
     description: "Le offerte dei bookmaker online con requisiti, deposito minimo e termini a confronto.",
   },
   {

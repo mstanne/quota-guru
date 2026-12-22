@@ -37,7 +37,7 @@ export function operatorMeta(o: OperatorData): RouteMeta {
   const bonus = t ? `, offerta di benvenuto fino a ${formatEuro(t.total)}${t.partLabel ? ` (${t.partLabel})` : ""}` : "";
   return {
     path: operatorPath(o),
-    title: `${o.name}: scommesse, pagamenti, prelievi e bonus`,
+    title: `${o.name} scommesse: pagamenti, prelievi e bonus`,
     description: `Scheda di ${o.name}${isPlaceholder(o.admLicense) ? "" : ` (concessione ADM ${o.admLicense})`}: prodotti, metodi di deposito e prelievo${bonus}, con le condizioni spiegate.`,
   };
 }
