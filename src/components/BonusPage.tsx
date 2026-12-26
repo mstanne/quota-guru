@@ -2,6 +2,7 @@ import { Calculator, ChevronDown, CircleAlert, FileText, Gift, Info, Phone } fro
 import { Link } from "../lib/links";
 import { BONUS_COST_GUIDE, CASINO_RTP, SPORT_MARGIN_PER_EVENT, componentMath } from "../lib/bonusCost";
 import { offerPath } from "../lib/offerPages";
+import { offerSiteHref } from "../lib/operatorPages";
 import { Accordion, AccordionItem, AccordionTrigger, AccordionContent } from "./ui/accordion";
 import { Badge } from "./ui/badge";
 import { Card } from "./ui/card";
@@ -340,6 +341,7 @@ function OfferCard({
               <OperatorCta
                 placement={`offer-${section}`}
                 operator={op}
+                href={offerSiteHref(offer, op)}
                 label="Vai al sito"
                 className="bg-action hover:bg-action-hover text-action-foreground"
               />
