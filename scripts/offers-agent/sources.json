@@ -150,7 +150,7 @@
           "url": "https://www.sisal.it/bonus/bonus-benvenuto/casino"
         }
       ],
-      "notes": "Usare innerText dopo il caricamento (textContent contiene i template non compilati). Esistono anche le varianti casino-real-funbonus, tutti-giochi, poker, giochi-di-carte, bingo e lotterie: non seguite."
+      "notes": "Usare innerText dopo il caricamento (textContent contiene i template non compilati). Esistono anche le varianti casino-real-funbonus, tutti-giochi, poker, giochi-di-carte, bingo e lotterie: non seguite. Scommesse: advertisedTotal è 3.150 € per scelta della redazione (gli 8.150 € dichiarati meno i 5.000 € virtuali di Salva il Bottino): non riportarlo a 8.150 €."
     },
     {
       "operatorId": "codere",
@@ -268,7 +268,7 @@
           "url": "https://www.lottomatica.it/bonus/bonus-di-benvenuto/bonus-benvenuto-casino"
         }
       ],
-      "notes": "Stessa società di Goldbet (GBO Italy S.p.A.). Termini in sezioni a scomparsa: leggere il textContent di <main>. L’offerta scommesse scade il 1/11/2026: controllare la nuova versione."
+      "notes": "Stessa società di Goldbet (GBO Italy S.p.A.). Termini in sezioni a scomparsa: leggere il textContent di <main>. L’offerta scommesse scade il 1/11/2026: controllare la nuova versione. Casinò: advertisedTotal è 5.030 € per scelta della redazione (i 10.030 € dichiarati meno i 5.000 € in PremiumPoints di Invita un amico): non riportarlo a 10.030 €."
     },
     {
       "operatorId": "daznbet",
@@ -332,7 +332,7 @@
           "sections": [
             "sport"
           ],
-          "url": "https://sportium.it/games/promozione/bonus-benvenuto-sport-freebet"
+          "url": "https://sportium.it/games/promozione/bonus-benvenuto-sport"
         }
       ],
       "notes": "Pagine caricate via JavaScript: serve il browser. Offerta casinò (/games/promozione/bonus-di-benvenuto-casino) non ancora inserita: da compilare."
