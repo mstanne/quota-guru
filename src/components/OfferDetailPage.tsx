@@ -53,7 +53,6 @@ function OfferDetail({ offer }: { offer: WelcomeOffer }) {
   const totalCostAboveCap = total !== null && total.cost >= total.cap; // already said in the answer at the top
   const faqs = buildFaq(offer, name, volume);
   const siteButton = (placement: string) =>
-    offer.status === "approvata" &&
     showsSiteButton(operator) && (
       <div className="mt-5 flex flex-col sm:flex-row sm:items-center gap-3">
         <OperatorCta

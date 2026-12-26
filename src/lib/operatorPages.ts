@@ -4,7 +4,7 @@
  * operator is the neutral "Vai al sito" button (OperatorCta). Operators still to be filled in ([NOME_OPERATORE_n]) get no page.
  */
 import { isPlaceholder, operators, type OperatorData } from "../data/operators";
-import { formatEuro, offerTotals, visibleOffers, type WelcomeOffer } from "../data/offers";
+import { formatEuro, isOfflineOperator, offerTotals, visibleOffers, type WelcomeOffer } from "../data/offers";
 import { paths, type RouteMeta } from "../routes";
 
 export const operatorPath = (o: Pick<OperatorData, "id">) => `${paths.sitiScommesse}/${o.id}`;
@@ -31,11 +31,8 @@ export function operatorSite(o: OperatorData) {
   }
 }
 
-/** Operators the editor keeps out for now: no "Vai al sito" button on their page or offers, even with an approved offer. */
-const WITHOUT_BUTTON = new Set(["eurobet", "bwin"]);
-
-/** True when the operator's page and offer pages may show the "Vai al sito" button. */
-export const showsSiteButton = (o: Pick<OperatorData, "id">) => !WITHOUT_BUTTON.has(o.id);
+/** True when the operator's page and offer pages show the "Vai al sito" button (offline operators: only in `npm run dev`). */
+export const showsSiteButton = (o: Pick<OperatorData, "id">) => import.meta.env.DEV || !isOfflineOperator(o.id);
 
 /** An affiliate/referral URL carries a path or a query; the operator's plain home page does not. */
 function isHomePage(url: string) {

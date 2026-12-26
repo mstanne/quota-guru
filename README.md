@@ -114,8 +114,9 @@ footer). Lo script del provider viene caricato **solo dopo il consenso**. Eventi
 
 - `outbound_click` – clic su "Vai al sito", con operatore, posizione del bottone (`placement`) e pagina. Pagine offerta:
   `offer-page-top` e `offer-page-terms`; schede operatore: `operator-page-top` e `operator-page-offer`. Dalle offerte si
-  arriva alla pagina dell'offerta sul sito dell'operatore (`offerSiteHref`), finché `affiliateUrl` è la sola home. Le
-  pagine degli operatori in `WITHOUT_BUTTON` (`src/lib/operatorPages.ts`: Eurobet e bwin) non hanno il pulsante;
+  arriva alla pagina dell'offerta sul sito dell'operatore (`offerSiteHref`), finché `affiliateUrl` è la sola home. Gli
+  operatori in `OFFLINE_OPERATORS` (`src/data/offers.ts`: Eurobet e bwin) hanno la stessa struttura, ma pulsanti e
+  offerte si vedono solo con `npm run dev`;
 - `bet_slip_add` – quota aggiunta alla schedina, con operatore e mercato.
 
 Prima di attivarle prepara informativa privacy e cookie policy (GDPR e linee guida del Garante sui cookie).

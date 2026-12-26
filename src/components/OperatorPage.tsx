@@ -611,7 +611,7 @@ function OfferBlock({ offer, op }: { offer: WelcomeOffer; op: OperatorData }) {
       <ComponentTable components={offer.components} showProduct={products.length > 1} />
       <OfferPractice components={offer.components} />
       <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
-        {offer.status === "approvata" && showsSiteButton(op) && (
+        {showsSiteButton(op) && (
           <OperatorCta
             placement="operator-page-offer"
             operator={op}

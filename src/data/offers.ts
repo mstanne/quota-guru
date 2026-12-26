@@ -150,10 +150,19 @@ export const isExpired = (o: WelcomeOffer, now = Date.now()) => o.validUntil !==
 export const isStale = (o: WelcomeOffer, now = Date.now()) =>
   now - new Date(`${o.verifiedAt}T00:00:00+01:00`).getTime() > MAX_VERIFICATION_AGE_DAYS * DAY;
 
-/** Offers shown on the site: approved, not expired, recently verified. Drafts too when `includeDrafts`. */
+/**
+ * Operators the editor keeps offline for now: their offers and the "Vai al sito" buttons of their page and offer pages
+ * are built like everyone else's but not published, even if an offer is approved. `npm run dev` shows them.
+ * To put an operator online: remove it from here and approve its offers in offers.json.
+ */
+const OFFLINE_OPERATORS = new Set(["eurobet", "bwin"]);
+export const isOfflineOperator = (operatorId: string) => OFFLINE_OPERATORS.has(operatorId);
+
+/** Offers shown on the site: approved, not expired, recently verified, operator online. Drafts and offline operators too when `includeDrafts`. */
 export function visibleOffers({ includeDrafts = false, now = Date.now() } = {}): WelcomeOffer[] {
   return allOffers.filter((o) => {
     if (isExpired(o, now)) return false;
+    if (!includeDrafts && isOfflineOperator(o.operatorId)) return false;
     if (o.status === "approvata") return !isStale(o, now);
     return includeDrafts && o.status === "bozza";
   });
