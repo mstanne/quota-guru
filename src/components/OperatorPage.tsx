@@ -1,6 +1,6 @@
 // /siti-scommesse/<operatore>: factual profile of one authorised operator, modelled on the structure of the big
 // review sites (summary box, products, welcome offer, payments, company card, strengths/limits, FAQ) but without
-// ratings, rankings or buttons to the operator. Data: src/data/operators.ts, offers.json.
+// ratings or rankings; the link to the operator is the neutral "Vai al sito" button. Data: src/data/operators.ts, offers.json.
 import { useParams } from "react-router";
 import {
   BookOpen,
@@ -22,18 +22,20 @@ import { usePageMeta } from "../lib/pageMeta";
 import { PageHeader, MetaItems } from "./layout/PageHeader";
 import { NotFoundPage } from "./NotFoundPage";
 import { ComponentTable, OfferPractice } from "./BonusPage";
-import { OfferDisclaimer, OperatorLogo } from "./operator/OperatorUi";
+import { OfferDisclaimer, OperatorCta, OperatorLogo } from "./operator/OperatorUi";
 import { OffersSidebar } from "./operator/OffersSidebar";
 import { isPlaceholder, responsibleGambling as rg, type OperatorData } from "../data/operators";
 import { amountFor, formatDate, formatEuro, offerTotals, productLabels, type WelcomeOffer } from "../data/offers";
 import { offerCost, offerKind, offerVolume, offerPath, unavailablePagesOf } from "../lib/offerPages";
 import {
   findOperator,
+  offerSiteHref,
   offersOfOperator,
   operatorMeta,
   operatorPath,
   operatorSite,
   publishedOperators,
+  showsSiteButton,
 } from "../lib/operatorPages";
 import { paths } from "../routes";
 import { profileOf, type OperatorProfile } from "../data/operatorProfiles";
@@ -153,6 +155,17 @@ function OperatorProfile({ op }: { op: OperatorData }) {
                 </div>
               ))}
             </dl>
+            {site && showsSiteButton(op) && (
+              <div className="mt-5 flex flex-col sm:flex-row sm:items-center gap-3">
+                <OperatorCta
+                  placement="operator-page-top"
+                  operator={op}
+                  label="Vai al sito"
+                  className="bg-action hover:bg-action-hover text-action-foreground"
+                />
+                <p className="text-slate-400 text-xs">18+ · Il gioco può causare dipendenza patologica</p>
+              </div>
+            )}
             <nav aria-label="In questa pagina" className="mt-5">
               <p className="text-slate-400 text-xs mb-2">In questa pagina</p>
               <ul className="flex flex-wrap gap-2">
@@ -223,7 +236,7 @@ function OperatorProfile({ op }: { op: OperatorData }) {
             ) : (
               <div className="space-y-8">
                 {offers.map((o) => (
-                  <OfferBlock key={o.id} offer={o} />
+                  <OfferBlock key={o.id} offer={o} op={op} />
                 ))}
               </div>
             )}
@@ -583,7 +596,7 @@ function Section({
   );
 }
 
-function OfferBlock({ offer }: { offer: WelcomeOffer }) {
+function OfferBlock({ offer, op }: { offer: WelcomeOffer; op: OperatorData }) {
   const products = [...new Set(offer.components.map((c) => c.product))];
   return (
     <div>
@@ -598,6 +611,15 @@ function OfferBlock({ offer }: { offer: WelcomeOffer }) {
       <ComponentTable components={offer.components} showProduct={products.length > 1} />
       <OfferPractice components={offer.components} />
       <div className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+        {offer.status === "approvata" && showsSiteButton(op) && (
+          <OperatorCta
+            placement="operator-page-offer"
+            operator={op}
+            href={offerSiteHref(offer, op)}
+            label="Vai al sito"
+            className="bg-action hover:bg-action-hover text-action-foreground"
+          />
+        )}
         {offer.status === "approvata" && (
           <Link
             to={offerPath(offer)}

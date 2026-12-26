@@ -1,5 +1,5 @@
-// /bonus/<offer id>: one welcome offer explained in plain numbers. Informational page: no outbound call to action,
-// only the link to the operator's official terms. Data: src/data/offers.json; arithmetic: src/lib/bonusCost.ts.
+// /bonus/<offer id>: one welcome offer explained in plain numbers. Informational page with
+// the neutral "Vai al sito" button and the link to the operator's official terms. Data: src/data/offers.json; arithmetic: src/lib/bonusCost.ts.
 import { useParams } from "react-router";
 import { BookOpen, Calculator, CircleAlert, FileText, Gift, Phone } from "lucide-react";
 import { Link } from "../lib/links";
@@ -8,7 +8,7 @@ import { PageHeader, MetaItems } from "./layout/PageHeader";
 import { Card } from "./ui/card";
 import { NotFoundPage } from "./NotFoundPage";
 import { ComponentTable, Fact, OfferPractice } from "./BonusPage";
-import { OfferDisclaimer, OperatorLogo } from "./operator/OperatorUi";
+import { OfferDisclaimer, OperatorCta, OperatorLogo } from "./operator/OperatorUi";
 import { OffersSidebar } from "./operator/OffersSidebar";
 import { getOperator, isPlaceholder, responsibleGambling as rg } from "../data/operators";
 import { formatDate, formatEuro, productLabels, type OfferProduct, type WelcomeOffer } from "../data/offers";
@@ -28,7 +28,7 @@ import {
   worthAnswer,
 } from "../lib/offerPages";
 import { paths } from "../routes";
-import { findOperator, operatorPath } from "../lib/operatorPages";
+import { findOperator, offerSiteHref, operatorPath, showsSiteButton } from "../lib/operatorPages";
 
 const SHOW_DRAFTS = import.meta.env.DEV;
 
@@ -52,6 +52,20 @@ function OfferDetail({ offer }: { offer: WelcomeOffer }) {
   const total = offerCost(offer);
   const totalCostAboveCap = total !== null && total.cost >= total.cap; // already said in the answer at the top
   const faqs = buildFaq(offer, name, volume);
+  const siteButton = (placement: string) =>
+    offer.status === "approvata" &&
+    showsSiteButton(operator) && (
+      <div className="mt-5 flex flex-col sm:flex-row sm:items-center gap-3">
+        <OperatorCta
+          placement={placement}
+          operator={op}
+          href={offerSiteHref(offer, operator)}
+          label="Vai al sito"
+          className="bg-action hover:bg-action-hover text-action-foreground"
+        />
+        <OfferDisclaimer termsUrl={offer.termsUrl} operator={offer.operatorId} offer={offer.id} placement={placement} />
+      </div>
+    );
 
   return (
     <div className="min-h-screen bg-slate-950">
@@ -98,6 +112,7 @@ function OfferDetail({ offer }: { offer: WelcomeOffer }) {
                 />
                 <Fact label="Valida fino al" value={offer.validUntil ? formatDate(offer.validUntil) : "Non indicato"} />
               </dl>
+              {siteButton("offer-page-top")}
               {anyCostAboveCap && !totalCostAboveCap && (
                 <p className="mt-4 rounded-lg border border-warn/30 bg-warn/10 p-4 text-sm text-slate-200">
                   Per almeno una parte dell'offerta, in media, completare il requisito costa più di quanto si può
@@ -158,13 +173,15 @@ function OfferDetail({ offer }: { offer: WelcomeOffer }) {
                   </li>
                 )}
               </ul>
-              <OfferDisclaimer
-                className="mt-4"
-                termsUrl={offer.termsUrl}
-                operator={offer.operatorId}
-                offer={offer.id}
-                placement="offer-page"
-              />
+              {siteButton("offer-page-terms") || (
+                <OfferDisclaimer
+                  className="mt-4"
+                  termsUrl={offer.termsUrl}
+                  operator={offer.operatorId}
+                  offer={offer.id}
+                  placement="offer-page"
+                />
+              )}
               <p className="mt-2 text-slate-500 text-xs">
                 In caso di differenze valgono i termini pubblicati sul sito dell'operatore.
               </p>

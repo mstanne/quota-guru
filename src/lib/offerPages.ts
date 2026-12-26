@@ -1,7 +1,7 @@
 /**
  * One explanatory page per welcome offer, at a fixed address: /bonus/<offer id>.
  * Informational ("condizioni spiegate"): what the offer contains, how much has to be wagered, what that costs on
- * average, the official terms. No outbound call to action to the operator (only the link to the official terms).
+ * average, the official terms, plus the neutral "Vai al sito" button to the operator's page of the offer.
  * The conditions are shown only while the offer is approved, current and recently verified (same rule as the /bonus
  * list). Otherwise the address stays online and says that no verified offer is available, without showing any
  * amount or condition: the page keeps its place in the search results until the next offer is approved.

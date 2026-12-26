@@ -112,7 +112,10 @@ Per attivarle, su GitHub → Settings → Secrets and variables → Actions → 
 Con il provider attivo compare il banner (Accetta statistiche / Rifiuta, modificabile da "Preferenze cookie" nel
 footer). Lo script del provider viene caricato **solo dopo il consenso**. Eventi registrati (`src/lib/analytics.ts`):
 
-- `outbound_click` – clic su "Vai al sito", con operatore, posizione del bottone (`placement`) e pagina;
+- `outbound_click` – clic su "Vai al sito", con operatore, posizione del bottone (`placement`) e pagina. Pagine offerta:
+  `offer-page-top` e `offer-page-terms`; schede operatore: `operator-page-top` e `operator-page-offer`. Dalle offerte si
+  arriva alla pagina dell'offerta sul sito dell'operatore (`offerSiteHref`), finché `affiliateUrl` è la sola home. Le
+  pagine degli operatori in `WITHOUT_BUTTON` (`src/lib/operatorPages.ts`: Eurobet e bwin) non hanno il pulsante;
 - `bet_slip_add` – quota aggiunta alla schedina, con operatore e mercato.
 
 Prima di attivarle prepara informativa privacy e cookie policy (GDPR e linee guida del Garante sui cookie).

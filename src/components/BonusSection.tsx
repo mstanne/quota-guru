@@ -4,6 +4,7 @@ import { getOperator, isPlaceholder, type OperatorData } from "../data/operators
 import { formatEuro, offerTotals, offersInSection, visibleOffers, type WelcomeOffer } from "../data/offers";
 import { Link } from "../lib/links";
 import { findOfferPage, offerPath } from "../lib/offerPages";
+import { offerSiteHref } from "../lib/operatorPages";
 import { paths } from "../routes";
 import { OfferDisclaimer, OperatorCta, OperatorLogo } from "./operator/OperatorUi";
 
@@ -90,6 +91,7 @@ export function BonusSection({
                 <OperatorCta
                   placement={placement}
                   operator={operator}
+                  href={offerSiteHref(offer, operator)}
                   label="Vai al sito"
                   size="sm"
                   className="mt-2.5 w-full h-8 bg-action hover:bg-action-hover text-action-foreground"
