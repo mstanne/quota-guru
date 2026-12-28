@@ -1,0 +1,2089 @@
+{
+ "periodo": {
+  "da": "2026-11-30",
+  "a": "2026-12-27"
+ },
+ "totali": {
+  "activeUsers": 56,
+  "sessions": 124,
+  "screenPageViews": 864,
+  "engagementRate": 0.6774193548387096,
+  "averageSessionDuration": 404.5649826290322,
+  "newUsers": 52,
+  "bounceRate": 0.3225806451612903
+ },
+ "periodo7giorni": {
+  "da": "2026-12-21",
+  "a": "2026-12-27"
+ },
+ "totali7giorni": {
+  "activeUsers": 16,
+  "sessions": 38,
+  "screenPageViews": 257,
+  "engagementRate": 0.5789473684210527,
+  "averageSessionDuration": 562.0175086315791,
+  "newUsers": 13,
+  "bounceRate": 0.42105263157894735
+ },
+ "perGiorno": [
+  {
+   "date": "20261130",
+   "activeUsers": 4,
+   "sessions": 5,
+   "screenPageViews": 26
+  },
+  {
+   "date": "20261201",
+   "activeUsers": 3,
+   "sessions": 4,
+   "screenPageViews": 9
+  },
+  {
+   "date": "20261202",
+   "activeUsers": 2,
+   "sessions": 3,
+   "screenPageViews": 13
+  },
+  {
+   "date": "20261203",
+   "activeUsers": 5,
+   "sessions": 6,
+   "screenPageViews": 42
+  },
+  {
+   "date": "20261204",
+   "activeUsers": 5,
+   "sessions": 5,
+   "screenPageViews": 16
+  },
+  {
+   "date": "20261207",
+   "activeUsers": 2,
+   "sessions": 3,
+   "screenPageViews": 5
+  },
+  {
+   "date": "20261208",
+   "activeUsers": 4,
+   "sessions": 6,
+   "screenPageViews": 20
+  },
+  {
+   "date": "20261209",
+   "activeUsers": 3,
+   "sessions": 3,
+   "screenPageViews": 42
+  },
+  {
+   "date": "20261210",
+   "activeUsers": 1,
+   "sessions": 1,
+   "screenPageViews": 22
+  },
+  {
+   "date": "20261211",
+   "activeUsers": 4,
+   "sessions": 5,
+   "screenPageViews": 15
+  },
+  {
+   "date": "20261212",
+   "activeUsers": 0,
+   "sessions": 1,
+   "screenPageViews": 1
+  },
+  {
+   "date": "20261213",
+   "activeUsers": 4,
+   "sessions": 5,
+   "screenPageViews": 60
+  },
+  {
+   "date": "20261214",
+   "activeUsers": 1,
+   "sessions": 1,
+   "screenPageViews": 25
+  },
+  {
+   "date": "20261215",
+   "activeUsers": 4,
+   "sessions": 8,
+   "screenPageViews": 27
+  },
+  {
+   "date": "20261216",
+   "activeUsers": 2,
+   "sessions": 3,
+   "screenPageViews": 11
+  },
+  {
+   "date": "20261217",
+   "activeUsers": 4,
+   "sessions": 7,
+   "screenPageViews": 55
+  },
+  {
+   "date": "20261218",
+   "activeUsers": 3,
+   "sessions": 7,
+   "screenPageViews": 58
+  },
+  {
+   "date": "20261219",
+   "activeUsers": 4,
+   "sessions": 6,
+   "screenPageViews": 62
+  },
+  {
+   "date": "20261220",
+   "activeUsers": 3,
+   "sessions": 8,
+   "screenPageViews": 98
+  },
+  {
+   "date": "20261221",
+   "activeUsers": 2,
+   "sessions": 6,
+   "screenPageViews": 39
+  },
+  {
+   "date": "20261222",
+   "activeUsers": 8,
+   "sessions": 16,
+   "screenPageViews": 70
+  },
+  {
+   "date": "20261223",
+   "activeUsers": 4,
+   "sessions": 6,
+   "screenPageViews": 101
+  },
+  {
+   "date": "20261224",
+   "activeUsers": 1,
+   "sessions": 1,
+   "screenPageViews": 1
+  },
+  {
+   "date": "20261225",
+   "activeUsers": 1,
+   "sessions": 1,
+   "screenPageViews": 1
+  },
+  {
+   "date": "20261226",
+   "activeUsers": 3,
+   "sessions": 4,
+   "screenPageViews": 31
+  },
+  {
+   "date": "20261227",
+   "activeUsers": 3,
+   "sessions": 4,
+   "screenPageViews": 14
+  }
+ ],
+ "pagine": [
+  {
+   "pagePath": "/pronostici/oggi/",
+   "screenPageViews": 203,
+   "activeUsers": 12,
+   "userEngagementDuration": 3007
+  },
+  {
+   "pagePath": "/pronostici/",
+   "screenPageViews": 74,
+   "activeUsers": 15,
+   "userEngagementDuration": 1310
+  },
+  {
+   "pagePath": "/",
+   "screenPageViews": 57,
+   "activeUsers": 20,
+   "userEngagementDuration": 531
+  },
+  {
+   "pagePath": "/calcio/",
+   "screenPageViews": 46,
+   "activeUsers": 13,
+   "userEngagementDuration": 901
+  },
+  {
+   "pagePath": "/pronostici/domani/",
+   "screenPageViews": 46,
+   "activeUsers": 5,
+   "userEngagementDuration": 352
+  },
+  {
+   "pagePath": "/pronostici/serie-a/",
+   "screenPageViews": 25,
+   "activeUsers": 5,
+   "userEngagementDuration": 351
+  },
+  {
+   "pagePath": "/basket/",
+   "screenPageViews": 16,
+   "activeUsers": 4,
+   "userEngagementDuration": 417
+  },
+  {
+   "pagePath": "/calcio/serie-b/statistiche-corner-cartellini/",
+   "screenPageViews": 12,
+   "activeUsers": 1,
+   "userEngagementDuration": 105
+  },
+  {
+   "pagePath": "/pronostici/serie-a/napoli-milan/",
+   "screenPageViews": 12,
+   "activeUsers": 1,
+   "userEngagementDuration": 199
+  },
+  {
+   "pagePath": "/bilancio-pronostici/",
+   "screenPageViews": 10,
+   "activeUsers": 4,
+   "userEngagementDuration": 568
+  },
+  {
+   "pagePath": "/siti-scommesse/deposito-minimo-5-euro/",
+   "screenPageViews": 10,
+   "activeUsers": 2,
+   "userEngagementDuration": 58
+  },
+  {
+   "pagePath": "/pronostici/supercoppa-italiana/inter-lazio/",
+   "screenPageViews": 9,
+   "activeUsers": 5,
+   "userEngagementDuration": 377
+  },
+  {
+   "pagePath": "/tennis/",
+   "screenPageViews": 9,
+   "activeUsers": 2,
+   "userEngagementDuration": 240
+  },
+  {
+   "pagePath": "/calcio/serie-a/lazio-roma-2026-12-13/",
+   "screenPageViews": 8,
+   "activeUsers": 3,
+   "userEngagementDuration": 69
+  },
+  {
+   "pagePath": "/pronostici/coppa-italia/bologna-palermo/",
+   "screenPageViews": 8,
+   "activeUsers": 3,
+   "userEngagementDuration": 0
+  },
+  {
+   "pagePath": "/basket/nba/wizards-raptors-2026-12-23/",
+   "screenPageViews": 7,
+   "activeUsers": 1,
+   "userEngagementDuration": 57
+  },
+  {
+   "pagePath": "/basket/nba/thunder-pistons-2026-12-23/",
+   "screenPageViews": 6,
+   "activeUsers": 1,
+   "userEngagementDuration": 18
+  },
+  {
+   "pagePath": "/pronostici/serie-a/frosinone-lazio/",
+   "screenPageViews": 6,
+   "activeUsers": 2,
+   "userEngagementDuration": 20
+  },
+  {
+   "pagePath": "/pronostici/serie-b/",
+   "screenPageViews": 6,
+   "activeUsers": 2,
+   "userEngagementDuration": 66
+  },
+  {
+   "pagePath": "/pronostici/eredivisie/cambuur-groningen/",
+   "screenPageViews": 5,
+   "activeUsers": 1,
+   "userEngagementDuration": 52
+  },
+  {
+   "pagePath": "/fantacalcio/",
+   "screenPageViews": 4,
+   "activeUsers": 4,
+   "userEngagementDuration": 105
+  },
+  {
+   "pagePath": "/pronostici/copa-del-rey/girona-alaves/",
+   "screenPageViews": 4,
+   "activeUsers": 1,
+   "userEngagementDuration": 31
+  },
+  {
+   "pagePath": "/pronostici/eredivisie/feyenoord-twente/",
+   "screenPageViews": 4,
+   "activeUsers": 2,
+   "userEngagementDuration": 37
+  },
+  {
+   "pagePath": "/pronostici/primeira-liga/",
+   "screenPageViews": 4,
+   "activeUsers": 3,
+   "userEngagementDuration": 111
+  },
+  {
+   "pagePath": "/pronostici/serie-a/torino-cagliari/",
+   "screenPageViews": 4,
+   "activeUsers": 2,
+   "userEngagementDuration": 16
+  },
+  {
+   "pagePath": "/siti-scommesse/streaming/",
+   "screenPageViews": 4,
+   "activeUsers": 1,
+   "userEngagementDuration": 19
+  },
+  {
+   "pagePath": "/basket/nba/squadre/hornets/",
+   "screenPageViews": 3,
+   "activeUsers": 1,
+   "userEngagementDuration": 11
+  },
+  {
+   "pagePath": "/basket/nba/warriors-mavericks-2026-12-23/",
+   "screenPageViews": 3,
+   "activeUsers": 1,
+   "userEngagementDuration": 18
+  },
+  {
+   "pagePath": "/calcio/serie-c-girone-c/",
+   "screenPageViews": 3,
+   "activeUsers": 1,
+   "userEngagementDuration": 138
+  },
+  {
+   "pagePath": "/pronostici/champions-league/borussia-dortmund-inter/",
+   "screenPageViews": 3,
+   "activeUsers": 1,
+   "userEngagementDuration": 29
+  },
+  {
+   "pagePath": "/pronostici/champions-league/lask-fenerbahce/",
+   "screenPageViews": 3,
+   "activeUsers": 1,
+   "userEngagementDuration": 27
+  },
+  {
+   "pagePath": "/pronostici/champions-league/roma-sporting-lisbona/",
+   "screenPageViews": 3,
+   "activeUsers": 1,
+   "userEngagementDuration": 599
+  },
+  {
+   "pagePath": "/pronostici/coupe-de-france/nizza-toulouse/",
+   "screenPageViews": 3,
+   "activeUsers": 1,
+   "userEngagementDuration": 22
+  },
+  {
+   "pagePath": "/pronostici/eredivisie/telstar-groningen/",
+   "screenPageViews": 3,
+   "activeUsers": 1,
+   "userEngagementDuration": 26
+  },
+  {
+   "pagePath": "/pronostici/eredivisie/telstar-willem-ii/",
+   "screenPageViews": 3,
+   "activeUsers": 2,
+   "userEngagementDuration": 7
+  },
+  {
+   "pagePath": "/pronostici/nba/magic-hornets/",
+   "screenPageViews": 3,
+   "activeUsers": 1,
+   "userEngagementDuration": 67
+  },
+  {
+   "pagePath": "/pronostici/premier-league/brentford-newcastle/",
+   "screenPageViews": 3,
+   "activeUsers": 3,
+   "userEngagementDuration": 25
+  },
+  {
+   "pagePath": "/pronostici/primeira-liga/rio-ave-benfica/",
+   "screenPageViews": 3,
+   "activeUsers": 2,
+   "userEngagementDuration": 45
+  },
+  {
+   "pagePath": "/pronostici/primeira-liga/sc-braga-academico-viseu/",
+   "screenPageViews": 3,
+   "activeUsers": 3,
+   "userEngagementDuration": 106
+  },
+  {
+   "pagePath": "/pronostici/under-over/",
+   "screenPageViews": 3,
+   "activeUsers": 1,
+   "userEngagementDuration": 0
+  },
+  {
+   "pagePath": "/calcio/championship/wolves-swansea-2026-12-26/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 27
+  },
+  {
+   "pagePath": "/calcio/ranking-squadre/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 10
+  },
+  {
+   "pagePath": "/calcio/serie-a/atalanta-napoli-2026-12-20/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 105
+  },
+  {
+   "pagePath": "/calcio/serie-a/cagliari-milan-2026-11-30/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 18
+  },
+  {
+   "pagePath": "/calcio/serie-a/inter-torino-2026-12-13/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 12
+  },
+  {
+   "pagePath": "/calcio/serie-a/marcatori/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 10
+  },
+  {
+   "pagePath": "/calcio/squadre/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 0
+  },
+  {
+   "pagePath": "/calcio/squadre/fiorentina/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 15
+  },
+  {
+   "pagePath": "/calcio/squadre/inter/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 52
+  },
+  {
+   "pagePath": "/calcio/squadre/parma/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 26
+  },
+  {
+   "pagePath": "/calcio/squadre/roma/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 16
+  },
+  {
+   "pagePath": "/guide/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 16
+  },
+  {
+   "pagePath": "/il-punto/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 38
+  },
+  {
+   "pagePath": "/pronostici/champions-league/lens-bodo-glimt/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 43
+  },
+  {
+   "pagePath": "/pronostici/champions-league/liverpool-porto/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/pronostici/champions-league/psv-atletico-madrid/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 2
+  },
+  {
+   "pagePath": "/pronostici/champions-league/stuttgart-lille/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 8
+  },
+  {
+   "pagePath": "/pronostici/champions-league/villarreal-sabah/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 93
+  },
+  {
+   "pagePath": "/pronostici/conference-league/fase-campionato-giornata-6/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 24
+  },
+  {
+   "pagePath": "/pronostici/coppa-italia/como-cremonese/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 113
+  },
+  {
+   "pagePath": "/pronostici/coppa-italia/juventus-sassuolo/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 1
+  },
+  {
+   "pagePath": "/pronostici/coppa-italia/napoli-fiorentina/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 11
+  },
+  {
+   "pagePath": "/pronostici/eredivisie/go-ahead-ajax/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 49
+  },
+  {
+   "pagePath": "/pronostici/eredivisie/nec-nijmegen-den-haag/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 38
+  },
+  {
+   "pagePath": "/pronostici/eredivisie/psv-zwolle/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 16
+  },
+  {
+   "pagePath": "/pronostici/europa-league/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 30
+  },
+  {
+   "pagePath": "/pronostici/liga/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 35
+  },
+  {
+   "pagePath": "/pronostici/liga/deportivo-real-madrid/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 58
+  },
+  {
+   "pagePath": "/pronostici/multiple/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 23
+  },
+  {
+   "pagePath": "/pronostici/premier-league/bournemouth-coventry-city/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 41
+  },
+  {
+   "pagePath": "/pronostici/premier-league/chelsea-aston-villa/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 9
+  },
+  {
+   "pagePath": "/pronostici/primeira-liga/famalicao-porto/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 4
+  },
+  {
+   "pagePath": "/pronostici/primeira-liga/giornata-14/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 35
+  },
+  {
+   "pagePath": "/pronostici/primeira-liga/sporting-lisbona-estoril-praia/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 6
+  },
+  {
+   "pagePath": "/pronostici/serie-a/bologna-roma/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 10
+  },
+  {
+   "pagePath": "/pronostici/serie-a/fiorentina-bologna/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 14
+  },
+  {
+   "pagePath": "/pronostici/serie-a/lecce-inter/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 7
+  },
+  {
+   "pagePath": "/pronostici/serie-a/milan-parma/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 34
+  },
+  {
+   "pagePath": "/pronostici/serie-b/modena-palermo/",
+   "screenPageViews": 2,
+   "activeUsers": 1,
+   "userEngagementDuration": 0
+  },
+  {
+   "pagePath": "/siti-scommesse/",
+   "screenPageViews": 2,
+   "activeUsers": 2,
+   "userEngagementDuration": 139
+  },
+  {
+   "pagePath": "/basket/nba/hornets-76ers-2026-12-22/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 30
+  },
+  {
+   "pagePath": "/basket/nba/risultati/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 32
+  },
+  {
+   "pagePath": "/basket/nba/risultati/2026-12/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 4
+  },
+  {
+   "pagePath": "/basket/serie-a/classifica/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 16
+  },
+  {
+   "pagePath": "/bonus",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 0
+  },
+  {
+   "pagePath": "/bonus/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 38
+  },
+  {
+   "pagePath": "/calcio-in-tv-oggi/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 0
+  },
+  {
+   "pagePath": "/calcio/champions-league/arsenal-real-madrid-2026-12-09/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 0
+  },
+  {
+   "pagePath": "/calcio/champions-league/napoli-club-brugge-2026-12-08/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 0
+  },
+  {
+   "pagePath": "/calcio/champions-league/rc-lens-bodo-glimt-2026-12-09/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 32
+  },
+  {
+   "pagePath": "/calcio/championship/millwall-charlton-2026-12-19/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 23
+  },
+  {
+   "pagePath": "/calcio/coppa-italia/bologna-palermo-2026-12-15/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 96
+  },
+  {
+   "pagePath": "/calcio/eredivisie/az-alkmaar-nec-nijmegen-2026-12-13/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 8
+  },
+  {
+   "pagePath": "/calcio/eredivisie/groningen-feyenoord-2026-12-13/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 4
+  },
+  {
+   "pagePath": "/calcio/eredivisie/psv-telstar-2026-12-13/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 9
+  },
+  {
+   "pagePath": "/calcio/eredivisie/willem-ii-den-haag-2026-12-13/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 4
+  },
+  {
+   "pagePath": "/calcio/giocatori/kenneth-taylor-38749/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 4
+  },
+  {
+   "pagePath": "/calcio/liga/atleti-valencia-2026-12-13/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 13
+  },
+  {
+   "pagePath": "/calcio/liga/malaga-barcelona-2026-12-12/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 184
+  },
+  {
+   "pagePath": "/calcio/serie-a/frosinone-lazio-2026-12-18/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 7
+  },
+  {
+   "pagePath": "/calcio/serie-a/genoa-udinese-2026-12-20/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/calcio/serie-a/juventus-monza-2026-12-14/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 0
+  },
+  {
+   "pagePath": "/calcio/serie-a/napoli-milan-2026-12-13/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/calcio/serie-a/parma-fiorentina-2026-12-13/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/calcio/serie-b/cremonese-carrarese-2026-12-13/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 4
+  },
+  {
+   "pagePath": "/calcio/serie-b/virtus-entella-arezzo-2026-12-13/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 7
+  },
+  {
+   "pagePath": "/calcio/serie-c-girone-c/crotone-scafatese-2026-12-11/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 5
+  },
+  {
+   "pagePath": "/calcio/squadre/atalanta/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/calcio/squadre/bologna/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 15
+  },
+  {
+   "pagePath": "/calcio/squadre/cagliari/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 27
+  },
+  {
+   "pagePath": "/calcio/squadre/como 1907/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 1
+  },
+  {
+   "pagePath": "/calcio/squadre/como-1907/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 46
+  },
+  {
+   "pagePath": "/calcio/squadre/cremonese/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/calcio/squadre/frosinone/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 13
+  },
+  {
+   "pagePath": "/calcio/squadre/genoa/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 14
+  },
+  {
+   "pagePath": "/calcio/squadre/juventus/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 13
+  },
+  {
+   "pagePath": "/calcio/squadre/lecce/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 12
+  },
+  {
+   "pagePath": "/calcio/squadre/milan/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 13
+  },
+  {
+   "pagePath": "/calcio/squadre/monza/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 11
+  },
+  {
+   "pagePath": "/calcio/squadre/napoli/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 12
+  },
+  {
+   "pagePath": "/calcio/squadre/sassuolo/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 13
+  },
+  {
+   "pagePath": "/calcio/squadre/torino/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 12
+  },
+  {
+   "pagePath": "/calcio/squadre/udinese/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 13
+  },
+  {
+   "pagePath": "/calcio/squadre/venezia-fc/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 60
+  },
+  {
+   "pagePath": "/calcio/squadre/venezia/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 1
+  },
+  {
+   "pagePath": "/calcio/supercoppa-italiana/inter-lazio-2026-12-22/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 0
+  },
+  {
+   "pagePath": "/chi-siamo/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/guide/analizzare-una-partita-di-calcio/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 24
+  },
+  {
+   "pagePath": "/guide/categoria/analisi/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 7
+  },
+  {
+   "pagePath": "/pronostici/bundesliga/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 22
+  },
+  {
+   "pagePath": "/pronostici/bundesliga/augsburg-paderborn/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 6
+  },
+  {
+   "pagePath": "/pronostici/bundesliga/bayer-leverkusen-eintracht-francoforte/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 7
+  },
+  {
+   "pagePath": "/pronostici/bundesliga/bayern-monaco-werder-brema/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 22
+  },
+  {
+   "pagePath": "/pronostici/bundesliga/elversberg-amburgo/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 8
+  },
+  {
+   "pagePath": "/pronostici/bundesliga/freiburg-stuttgart/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/pronostici/bundesliga/rb-leipzig-borussia-dortmund/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 6
+  },
+  {
+   "pagePath": "/pronostici/bundesliga/schalke-borussia-monchengladbach/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 22
+  },
+  {
+   "pagePath": "/pronostici/bundesliga/union-berlin-1899-hoffenheim/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 18
+  },
+  {
+   "pagePath": "/pronostici/champions-league/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 0
+  },
+  {
+   "pagePath": "/pronostici/champions-league/arsenal-real-madrid/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 2
+  },
+  {
+   "pagePath": "/pronostici/champions-league/fase-campionato-giornata-6/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 1
+  },
+  {
+   "pagePath": "/pronostici/champions-league/napoli-club-brugge/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 152
+  },
+  {
+   "pagePath": "/pronostici/champions-league/viking-feyenoord/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 24
+  },
+  {
+   "pagePath": "/pronostici/championship/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 36
+  },
+  {
+   "pagePath": "/pronostici/championship/bolton-burnley/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 5
+  },
+  {
+   "pagePath": "/pronostici/conference-league/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 12
+  },
+  {
+   "pagePath": "/pronostici/conference-league/ajax-getafe/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 5
+  },
+  {
+   "pagePath": "/pronostici/conference-league/atalanta-mjallby-aif/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/pronostici/conference-league/borac-banja-luka-riga/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 7
+  },
+  {
+   "pagePath": "/pronostici/conference-league/cska-sofia-fc-thun/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 11
+  },
+  {
+   "pagePath": "/pronostici/conference-league/fc-lugano-st-truiden/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 7
+  },
+  {
+   "pagePath": "/pronostici/conference-league/fc-midtjylland-hnk-hajduk-split/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 4
+  },
+  {
+   "pagePath": "/pronostici/conference-league/fc-nordsjaelland-kups/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/pronostici/conference-league/fk-crvena-zvezda-trabzonspor/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/pronostici/conference-league/monaco-lincoln-red-imps-fc/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 6
+  },
+  {
+   "pagePath": "/pronostici/conference-league/twente-kairat-almaty/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 4
+  },
+  {
+   "pagePath": "/pronostici/copa-del-rey/cadiz-sporting-gijon/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 6
+  },
+  {
+   "pagePath": "/pronostici/copa-del-rey/fc-andorra-tenerife/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 2
+  },
+  {
+   "pagePath": "/pronostici/copa-del-rey/granada-cf-athletic-bilbao/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 2
+  },
+  {
+   "pagePath": "/pronostici/coupe-de-france/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 2
+  },
+  {
+   "pagePath": "/pronostici/coupe-de-france/clermont-foot-red-star-fc-93/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 2
+  },
+  {
+   "pagePath": "/pronostici/dfb-pokal/vfl-bochum-augsburg/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 74
+  },
+  {
+   "pagePath": "/pronostici/eredivisie/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 29
+  },
+  {
+   "pagePath": "/pronostici/eredivisie/ajax-cambuur/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 6
+  },
+  {
+   "pagePath": "/pronostici/eredivisie/excelsior-az-alkmaar/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 6
+  },
+  {
+   "pagePath": "/pronostici/eredivisie/sittard-sparta/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 17
+  },
+  {
+   "pagePath": "/pronostici/eredivisie/utrecht-heerenveen/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 67
+  },
+  {
+   "pagePath": "/pronostici/liga/alaves-elche/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 16
+  },
+  {
+   "pagePath": "/pronostici/liga/athletic-bilbao-real-betis/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 2
+  },
+  {
+   "pagePath": "/pronostici/liga/barcellona-atletico-madrid/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 212
+  },
+  {
+   "pagePath": "/pronostici/liga/barcelona-real-sociedad/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 5
+  },
+  {
+   "pagePath": "/pronostici/liga/celta-vigo-atletico-madrid/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 12
+  },
+  {
+   "pagePath": "/pronostici/liga/espanyol-celta-vigo/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 4
+  },
+  {
+   "pagePath": "/pronostici/liga/espanyol-getafe/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 15
+  },
+  {
+   "pagePath": "/pronostici/liga/malaga-barcelona/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 7
+  },
+  {
+   "pagePath": "/pronostici/liga/osasuna-villarreal/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 4
+  },
+  {
+   "pagePath": "/pronostici/liga/rayo-vallecano-malaga/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 0
+  },
+  {
+   "pagePath": "/pronostici/liga/real-sociedad-real-madrid/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 33
+  },
+  {
+   "pagePath": "/pronostici/liga/siviglia-racing-santander/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 5
+  },
+  {
+   "pagePath": "/pronostici/ligue-1/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 27
+  },
+  {
+   "pagePath": "/pronostici/multigol/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 17
+  },
+  {
+   "pagePath": "/pronostici/nazionali/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 18
+  },
+  {
+   "pagePath": "/pronostici/nba/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 69
+  },
+  {
+   "pagePath": "/pronostici/nba/celtics-trail-blazers/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 5
+  },
+  {
+   "pagePath": "/pronostici/nba/hawks-hornets/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 5
+  },
+  {
+   "pagePath": "/pronostici/nba/heat-wizards/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 31
+  },
+  {
+   "pagePath": "/pronostici/nba/lakers-76ers/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 26
+  },
+  {
+   "pagePath": "/pronostici/nba/nets-wizards/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 13
+  },
+  {
+   "pagePath": "/pronostici/nba/pacers-trail-blazers/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 7
+  },
+  {
+   "pagePath": "/pronostici/nba/wizards-raptors/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 9
+  },
+  {
+   "pagePath": "/pronostici/premier-league/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 25
+  },
+  {
+   "pagePath": "/pronostici/premier-league/arsenal-manchester-united/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 7
+  },
+  {
+   "pagePath": "/pronostici/premier-league/brighton-ipswich-town/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 6
+  },
+  {
+   "pagePath": "/pronostici/premier-league/coventry-city-chelsea/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 4
+  },
+  {
+   "pagePath": "/pronostici/premier-league/crystal-palace-arsenal/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 4
+  },
+  {
+   "pagePath": "/pronostici/premier-league/everton-sunderland/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/pronostici/premier-league/fulham-brighton/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 5
+  },
+  {
+   "pagePath": "/pronostici/premier-league/hull-city-liverpool/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/pronostici/premier-league/ipswich-town-brentford/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/pronostici/premier-league/liverpool-tottenham/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 31
+  },
+  {
+   "pagePath": "/pronostici/premier-league/manchester-city-hull-city/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/pronostici/premier-league/newcastle-manchester-city/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 2
+  },
+  {
+   "pagePath": "/pronostici/primeira-liga/benfica-famalicao/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 10
+  },
+  {
+   "pagePath": "/pronostici/primeira-liga/benfica-sc-braga/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/pronostici/primeira-liga/santa-clara-vitoria-guimaraes/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 12
+  },
+  {
+   "pagePath": "/pronostici/serie-a/atalanta-genoa/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 6
+  },
+  {
+   "pagePath": "/pronostici/serie-a/atalanta-napoli/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 7
+  },
+  {
+   "pagePath": "/pronostici/serie-a/cagliari-venezia/",
+   "screenPageViews": 1,
+   "activeUsers": 0,
+   "userEngagementDuration": 0
+  },
+  {
+   "pagePath": "/pronostici/serie-a/genoa-udinese/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 4
+  },
+  {
+   "pagePath": "/pronostici/serie-a/giornata-13/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 101
+  },
+  {
+   "pagePath": "/pronostici/serie-a/juventus-monza/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 6
+  },
+  {
+   "pagePath": "/pronostici/serie-a/milan-como/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 6
+  },
+  {
+   "pagePath": "/pronostici/serie-a/parma-fiorentina/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 20
+  },
+  {
+   "pagePath": "/pronostici/serie-a/roma-juventus/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 5
+  },
+  {
+   "pagePath": "/pronostici/serie-a/venezia-monza/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 10
+  },
+  {
+   "pagePath": "/pronostici/serie-b/benevento-padova/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 23
+  },
+  {
+   "pagePath": "/pronostici/serie-b/catanzaro-empoli/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 7
+  },
+  {
+   "pagePath": "/pronostici/serie-b/cesena-palermo/",
+   "screenPageViews": 1,
+   "activeUsers": 0,
+   "userEngagementDuration": 0
+  },
+  {
+   "pagePath": "/pronostici/serie-b/hellas-verona-cremonese/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 3
+  },
+  {
+   "pagePath": "/pronostici/serie-b/mantova-padova/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 4
+  },
+  {
+   "pagePath": "/pronostici/tris/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 15
+  },
+  {
+   "pagePath": "/siti-scommesse/bet365/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 136
+  },
+  {
+   "pagePath": "/siti-scommesse/betsson/",
+   "screenPageViews": 1,
+   "activeUsers": 1,
+   "userEngagementDuration": 41
+  }
+ ],
+ "pagineDiIngresso": [
+  {
+   "landingPage": "/",
+   "sessions": 29,
+   "engagementRate": 0.8275862068965517,
+   "bounceRate": 0.1724137931034483,
+   "averageSessionDuration": 393.9294250344828
+  },
+  {
+   "landingPage": "/pronostici",
+   "sessions": 12,
+   "engagementRate": 0.8333333333333334,
+   "bounceRate": 0.16666666666666666,
+   "averageSessionDuration": 248.35736458333335
+  },
+  {
+   "landingPage": "/pronostici/domani",
+   "sessions": 9,
+   "engagementRate": 0.4444444444444444,
+   "bounceRate": 0.5555555555555556,
+   "averageSessionDuration": 616.1123396666667
+  },
+  {
+   "landingPage": "/calcio",
+   "sessions": 8,
+   "engagementRate": 0.75,
+   "bounceRate": 0.25,
+   "averageSessionDuration": 385.125880125
+  },
+  {
+   "landingPage": "/pronostici/coppa-italia/bologna-palermo",
+   "sessions": 7,
+   "engagementRate": 0.8571428571428571,
+   "bounceRate": 0.14285714285714285,
+   "averageSessionDuration": 550.5452402857143
+  },
+  {
+   "landingPage": "/pronostici/oggi",
+   "sessions": 6,
+   "engagementRate": 0.6666666666666666,
+   "bounceRate": 0.3333333333333333,
+   "averageSessionDuration": 505.09827766666666
+  },
+  {
+   "landingPage": "(not set)",
+   "sessions": 5,
+   "engagementRate": 0,
+   "bounceRate": 1,
+   "averageSessionDuration": 0
+  },
+  {
+   "landingPage": "/pronostici/serie-a/napoli-milan",
+   "sessions": 4,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 745.5025565
+  },
+  {
+   "landingPage": "/fantacalcio",
+   "sessions": 3,
+   "engagementRate": 0.3333333333333333,
+   "bounceRate": 0.6666666666666666,
+   "averageSessionDuration": 30.250610666666663
+  },
+  {
+   "landingPage": "/pronostici/supercoppa-italiana/inter-lazio",
+   "sessions": 3,
+   "engagementRate": 0,
+   "bounceRate": 1,
+   "averageSessionDuration": 0
+  },
+  {
+   "landingPage": "/calcio/serie-a/lazio-roma-2026-12-13",
+   "sessions": 2,
+   "engagementRate": 0.5,
+   "bounceRate": 0.5,
+   "averageSessionDuration": 20.7695765
+  },
+  {
+   "landingPage": "/pronostici/champions-league/roma-sporting-lisbona",
+   "sessions": 2,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 643.985616
+  },
+  {
+   "landingPage": "/pronostici/serie-a/frosinone-lazio",
+   "sessions": 2,
+   "engagementRate": 0.5,
+   "bounceRate": 0.5,
+   "averageSessionDuration": 26.9174935
+  },
+  {
+   "landingPage": "/pronostici/serie-b/modena-palermo",
+   "sessions": 2,
+   "engagementRate": 0,
+   "bounceRate": 1,
+   "averageSessionDuration": 0
+  },
+  {
+   "landingPage": "/pronostici/under-over",
+   "sessions": 2,
+   "engagementRate": 0.5,
+   "bounceRate": 0.5,
+   "averageSessionDuration": 32.045416
+  },
+  {
+   "landingPage": "/basket",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 6211.458246
+  },
+  {
+   "landingPage": "/basket/nba/squadre/hornets",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 284.91675
+  },
+  {
+   "landingPage": "/bilancio-pronostici",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 143.526138
+  },
+  {
+   "landingPage": "/bonus",
+   "sessions": 1,
+   "engagementRate": 0,
+   "bounceRate": 1,
+   "averageSessionDuration": 0
+  },
+  {
+   "landingPage": "/calcio-in-tv-oggi",
+   "sessions": 1,
+   "engagementRate": 0,
+   "bounceRate": 1,
+   "averageSessionDuration": 0
+  },
+  {
+   "landingPage": "/calcio/champions-league/napoli-club-brugge-2026-12-08",
+   "sessions": 1,
+   "engagementRate": 0,
+   "bounceRate": 1,
+   "averageSessionDuration": 0
+  },
+  {
+   "landingPage": "/calcio/coppa-italia/bologna-palermo-2026-12-15",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 97.289867
+  },
+  {
+   "landingPage": "/calcio/giocatori/kenneth-taylor-38749",
+   "sessions": 1,
+   "engagementRate": 0,
+   "bounceRate": 1,
+   "averageSessionDuration": 5.024683
+  },
+  {
+   "landingPage": "/calcio/liga/malaga-barcelona-2026-12-12",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 382.225281
+  },
+  {
+   "landingPage": "/calcio/serie-a/cagliari-milan-2026-11-30",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 128.470718
+  },
+  {
+   "landingPage": "/calcio/serie-a/juventus-monza-2026-12-14",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 27.328491
+  },
+  {
+   "landingPage": "/calcio/serie-a/marcatori",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 219.897607
+  },
+  {
+   "landingPage": "/calcio/serie-b/statistiche-corner-cartellini",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 444.299225
+  },
+  {
+   "landingPage": "/calcio/squadre/atalanta",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 2004.172039
+  },
+  {
+   "landingPage": "/il-punto",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 74.192087
+  },
+  {
+   "landingPage": "/pronostici/champions-league",
+   "sessions": 1,
+   "engagementRate": 0,
+   "bounceRate": 1,
+   "averageSessionDuration": 0
+  },
+  {
+   "landingPage": "/pronostici/champions-league/borussia-dortmund-inter",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 919.872465
+  },
+  {
+   "landingPage": "/pronostici/copa-del-rey/girona-alaves",
+   "sessions": 1,
+   "engagementRate": 0,
+   "bounceRate": 1,
+   "averageSessionDuration": 0
+  },
+  {
+   "landingPage": "/pronostici/coppa-italia/juventus-sassuolo",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 188.267159
+  },
+  {
+   "landingPage": "/pronostici/coupe-de-france/nizza-toulouse",
+   "sessions": 1,
+   "engagementRate": 0,
+   "bounceRate": 1,
+   "averageSessionDuration": 0
+  },
+  {
+   "landingPage": "/pronostici/eredivisie/feyenoord-twente",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 206.914004
+  },
+  {
+   "landingPage": "/pronostici/liga/rayo-vallecano-malaga",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 754.289712
+  },
+  {
+   "landingPage": "/pronostici/serie-a/cagliari-venezia",
+   "sessions": 1,
+   "engagementRate": 0,
+   "bounceRate": 1,
+   "averageSessionDuration": 0
+  },
+  {
+   "landingPage": "/pronostici/serie-a/milan-parma",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 224.748139
+  },
+  {
+   "landingPage": "/pronostici/serie-a/torino-cagliari",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 1811.272087
+  },
+  {
+   "landingPage": "/pronostici/serie-b/cesena-palermo",
+   "sessions": 1,
+   "engagementRate": 0,
+   "bounceRate": 1,
+   "averageSessionDuration": 0
+  },
+  {
+   "landingPage": "/siti-scommesse/deposito-minimo-5-euro",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 266.268108
+  },
+  {
+   "landingPage": "/siti-scommesse/streaming",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 32.990486
+  },
+  {
+   "landingPage": "/tennis",
+   "sessions": 1,
+   "engagementRate": 1,
+   "bounceRate": 0,
+   "averageSessionDuration": 1303.770145
+  }
+ ],
+ "canali": [
+  {
+   "sessionDefaultChannelGroup": "AI Assistant",
+   "sessions": 59,
+   "activeUsers": 35,
+   "engagementRate": 0.711864406779661
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Search",
+   "sessions": 43,
+   "activeUsers": 7,
+   "engagementRate": 0.6976744186046512
+  },
+  {
+   "sessionDefaultChannelGroup": "Direct",
+   "sessions": 20,
+   "activeUsers": 15,
+   "engagementRate": 0.6
+  },
+  {
+   "sessionDefaultChannelGroup": "Organic Social",
+   "sessions": 2,
+   "activeUsers": 1,
+   "engagementRate": 0
+  }
+ ],
+ "sorgenti": [
+  {
+   "sessionSourceMedium": "chatgpt.com / ai-assistant",
+   "sessions": 59,
+   "activeUsers": 35,
+   "engagementRate": 0.711864406779661
+  },
+  {
+   "sessionSourceMedium": "google / organic",
+   "sessions": 43,
+   "activeUsers": 7,
+   "engagementRate": 0.6976744186046512
+  },
+  {
+   "sessionSourceMedium": "(direct) / (none)",
+   "sessions": 20,
+   "activeUsers": 15,
+   "engagementRate": 0.6
+  },
+  {
+   "sessionSourceMedium": "telegram / social",
+   "sessions": 2,
+   "activeUsers": 1,
+   "engagementRate": 0
+  }
+ ],
+ "dispositivi": [
+  {
+   "deviceCategory": "mobile",
+   "sessions": 105,
+   "activeUsers": 48,
+   "engagementRate": 0.6952380952380952
+  },
+  {
+   "deviceCategory": "desktop",
+   "sessions": 20,
+   "activeUsers": 9,
+   "engagementRate": 0.6
+  }
+ ],
+ "paesi": [
+  {
+   "country": "Italy",
+   "sessions": 111,
+   "activeUsers": 47
+  },
+  {
+   "country": "Netherlands",
+   "sessions": 5,
+   "activeUsers": 2
+  },
+  {
+   "country": "Nigeria",
+   "sessions": 2,
+   "activeUsers": 1
+  },
+  {
+   "country": "Côte d’Ivoire",
+   "sessions": 1,
+   "activeUsers": 1
+  },
+  {
+   "country": "France",
+   "sessions": 1,
+   "activeUsers": 1
+  },
+  {
+   "country": "Libya",
+   "sessions": 1,
+   "activeUsers": 1
+  },
+  {
+   "country": "Morocco",
+   "sessions": 1,
+   "activeUsers": 1
+  },
+  {
+   "country": "Türkiye",
+   "sessions": 1,
+   "activeUsers": 1
+  },
+  {
+   "country": "United Kingdom",
+   "sessions": 1,
+   "activeUsers": 1
+  }
+ ],
+ "eventi": [
+  {
+   "eventName": "page_view",
+   "eventCount": 864,
+   "totalUsers": 56
+  },
+  {
+   "eventName": "session_start",
+   "eventCount": 125,
+   "totalUsers": 56
+  },
+  {
+   "eventName": "user_engagement",
+   "eventCount": 76,
+   "totalUsers": 28
+  },
+  {
+   "eventName": "first_visit",
+   "eventCount": 52,
+   "totalUsers": 52
+  },
+  {
+   "eventName": "market_filter",
+   "eventCount": 46,
+   "totalUsers": 5
+  },
+  {
+   "eventName": "scroll",
+   "eventCount": 32,
+   "totalUsers": 18
+  },
+  {
+   "eventName": "day_switch",
+   "eventCount": 21,
+   "totalUsers": 3
+  },
+  {
+   "eventName": "filter_use",
+   "eventCount": 11,
+   "totalUsers": 5
+  },
+  {
+   "eventName": "bet_slip_add",
+   "eventCount": 8,
+   "totalUsers": 2
+  },
+  {
+   "eventName": "telegram_click",
+   "eventCount": 4,
+   "totalUsers": 3
+  },
+  {
+   "eventName": "click",
+   "eventCount": 3,
+   "totalUsers": 3
+  },
+  {
+   "eventName": "match_video_play",
+   "eventCount": 2,
+   "totalUsers": 2
+  },
+  {
+   "eventName": "archive_download",
+   "eventCount": 1,
+   "totalUsers": 1
+  },
+  {
+   "eventName": "guide_read",
+   "eventCount": 1,
+   "totalUsers": 1
+  },
+  {
+   "eventName": "outbound_click",
+   "eventCount": 1,
+   "totalUsers": 1
+  },
+  {
+   "eventName": "prediction_view",
+   "eventCount": 1,
+   "totalUsers": 1
+  }
+ ],
+ "clicBookmaker": {
+  "evento": "outbound_click",
+  "totali": {
+   "eventCount": 1,
+   "totalUsers": 1
+  },
+  "totali7giorni": {
+   "eventCount": 0,
+   "totalUsers": 0
+  },
+  "dettaglio": [
+   {
+    "customEvent:operator": "codere",
+    "customEvent:placement": "home-offers",
+    "customEvent:page": "/",
+    "eventCount": 1,
+    "totalUsers": 1
+   }
+  ],
+  "perOperatore7giorni": []
+ },
+ "clicTelegram": {
+  "evento": "telegram_click",
+  "totali": {
+   "eventCount": 4,
+   "totalUsers": 3
+  },
+  "totali7giorni": {
+   "eventCount": 2,
+   "totalUsers": 2
+  },
+  "dettaglio": [
+   {
+    "customEvent:placement": "home",
+    "customEvent:page": "/",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "customEvent:placement": "multiple",
+    "customEvent:page": "/pronostici/multiple/",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "customEvent:placement": "pronostici",
+    "customEvent:page": "/pronostici/",
+    "eventCount": 1,
+    "totalUsers": 1
+   },
+   {
+    "customEvent:placement": "pronostici",
+    "customEvent:page": "/pronostici/domani/",
+    "eventCount": 1,
+    "totalUsers": 1
+   }
+  ]
+ }
+}

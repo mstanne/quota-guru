@@ -1,75 +1,26 @@
 {
  "proprieta": "sc-domain:quotaguru.it",
  "periodo": {
-  "da": "2026-11-21",
-  "a": "2026-12-18"
+  "da": "2026-11-28",
+  "a": "2026-12-25"
  },
  "totali": {
-  "clic": 29,
-  "impressioni": 46,
-  "ctr": 0.6304,
-  "posizione": 3.3
+  "clic": 20,
+  "impressioni": 40,
+  "ctr": 0.5,
+  "posizione": 4
  },
  "periodo7giorni": {
-  "da": "2026-12-12",
-  "a": "2026-12-18"
+  "da": "2026-12-19",
+  "a": "2026-12-25"
  },
  "totali7giorni": {
-  "clic": 7,
-  "impressioni": 11,
-  "ctr": 0.6364,
-  "posizione": 1.2
+  "clic": 8,
+  "impressioni": 15,
+  "ctr": 0.5333,
+  "posizione": 2.7
  },
  "perGiorno": [
-  {
-   "date": "2026-11-21",
-   "clic": 0,
-   "impressioni": 0,
-   "ctr": 0,
-   "posizione": 0
-  },
-  {
-   "date": "2026-11-22",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 4
-  },
-  {
-   "date": "2026-11-23",
-   "clic": 6,
-   "impressioni": 8,
-   "ctr": 0.75,
-   "posizione": 1.8
-  },
-  {
-   "date": "2026-11-24",
-   "clic": 5,
-   "impressioni": 5,
-   "ctr": 1,
-   "posizione": 1.6
-  },
-  {
-   "date": "2026-11-25",
-   "clic": 2,
-   "impressioni": 2,
-   "ctr": 1,
-   "posizione": 1
-  },
-  {
-   "date": "2026-11-26",
-   "clic": 2,
-   "impressioni": 2,
-   "ctr": 1,
-   "posizione": 1.5
-  },
-  {
-   "date": "2026-11-27",
-   "clic": 2,
-   "impressioni": 3,
-   "ctr": 0.6667,
-   "posizione": 1.7
-  },
   {
    "date": "2026-11-28",
    "clic": 0,
@@ -216,16 +167,65 @@
    "impressioni": 4,
    "ctr": 0.75,
    "posizione": 1
+  },
+  {
+   "date": "2026-12-19",
+   "clic": 0,
+   "impressioni": 1,
+   "ctr": 0,
+   "posizione": 8
+  },
+  {
+   "date": "2026-12-20",
+   "clic": 0,
+   "impressioni": 0,
+   "ctr": 0,
+   "posizione": 0
+  },
+  {
+   "date": "2026-12-21",
+   "clic": 0,
+   "impressioni": 3,
+   "ctr": 0,
+   "posizione": 1
+  },
+  {
+   "date": "2026-12-22",
+   "clic": 5,
+   "impressioni": 7,
+   "ctr": 0.7143,
+   "posizione": 1
+  },
+  {
+   "date": "2026-12-23",
+   "clic": 3,
+   "impressioni": 4,
+   "ctr": 0.75,
+   "posizione": 5.5
+  },
+  {
+   "date": "2026-12-24",
+   "clic": 0,
+   "impressioni": 0,
+   "ctr": 0,
+   "posizione": 0
+  },
+  {
+   "date": "2026-12-25",
+   "clic": 0,
+   "impressioni": 0,
+   "ctr": 0,
+   "posizione": 0
   }
  ],
  "ricerche": [],
  "pagine": [
   {
    "page": "https://www.quotaguru.it/",
-   "clic": 28,
-   "impressioni": 44,
-   "ctr": 0.6364,
-   "posizione": 1.8
+   "clic": 19,
+   "impressioni": 38,
+   "ctr": 0.5,
+   "posizione": 2.2
   },
   {
    "page": "https://www.quotaguru.it/calcio/serie-a/marcatori/",
@@ -244,23 +244,23 @@
   {
    "page": "https://www.quotaguru.it/calcio/giocatori/filip-ugrinic-48465/",
    "clic": 0,
-   "impressioni": 9,
+   "impressioni": 3,
    "ctr": 0,
    "posizione": 1
   },
   {
    "page": "https://www.quotaguru.it/calcio/giocatori/konstantinos-tsimikas-1600/",
    "clic": 0,
-   "impressioni": 10,
+   "impressioni": 4,
    "ctr": 0,
-   "posizione": 1.1
+   "posizione": 1
   },
   {
    "page": "https://www.quotaguru.it/calcio/giocatori/yoann-cathline-266814/",
    "clic": 0,
-   "impressioni": 6,
+   "impressioni": 2,
    "ctr": 0,
-   "posizione": 1.2
+   "posizione": 1
   },
   {
    "page": "https://www.quotaguru.it/calcio/ligue-1/paris-fc-strasbourg-2026-09-19/",
@@ -288,33 +288,26 @@
  "dispositivi": [
   {
    "device": "MOBILE",
-   "clic": 25,
-   "impressioni": 34,
-   "ctr": 0.7353,
-   "posizione": 1.6
+   "clic": 12,
+   "impressioni": 22,
+   "ctr": 0.5455,
+   "posizione": 1.5
   },
   {
    "device": "DESKTOP",
-   "clic": 4,
-   "impressioni": 12,
-   "ctr": 0.3333,
-   "posizione": 8.2
+   "clic": 8,
+   "impressioni": 18,
+   "ctr": 0.4444,
+   "posizione": 7
   }
  ],
  "paesi": [
   {
    "country": "ita",
-   "clic": 29,
-   "impressioni": 38,
-   "ctr": 0.7632,
-   "posizione": 3.4
-  },
-  {
-   "country": "bgr",
-   "clic": 0,
-   "impressioni": 1,
-   "ctr": 0,
-   "posizione": 4
+   "clic": 20,
+   "impressioni": 32,
+   "ctr": 0.625,
+   "posizione": 4.2
   },
   {
    "country": "grc",
@@ -347,7 +340,7 @@
   {
    "country": "usa",
    "clic": 0,
-   "impressioni": 1,
+   "impressioni": 2,
    "ctr": 0,
    "posizione": 1
   }
@@ -376,13 +369,13 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-12-21T12:57:01.658Z",
+   "lastDownloaded": "2026-12-27T07:35:23.965Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "396",
+     "submitted": "409",
      "indexed": "0"
     }
    ]
