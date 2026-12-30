@@ -1539,11 +1539,15 @@
   "live:multiple:2026-12-30": {
    "at": "2026-12-30T10:27:58.280Z",
    "messageId": 363
+  },
+  "live:academy:2026-12-30": {
+   "at": "2026-12-30T17:07:49.517Z",
+   "messageId": 364
   }
  },
  "academy": {
   "test": 2,
-  "live": 5
+  "live": 6
  },
  "tris": {
   "test": {
