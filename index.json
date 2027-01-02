@@ -1,0 +1,133 @@
+{
+ "videos": {
+  "1001550247": {
+   "id": 1001550247,
+   "label": "Roma – Frosinone",
+   "where": "Serie A",
+   "kickoff": "2027-01-02T17:00:00Z",
+   "path": "/calcio/serie-a/roma-frosinone-2027-01-02",
+   "generated": "2027-01-01T06:51:30Z",
+   "seconds": 51,
+   "p": [
+    0.696,
+    0.163,
+    0.141
+   ],
+   "key": "analisi/calcio/2027-01-02/roma-frosinone-2027-01-02"
+  },
+  "1001550253": {
+   "id": 1001550253,
+   "label": "Monza – Milan",
+   "where": "Serie A",
+   "kickoff": "2027-01-02T19:45:00Z",
+   "path": "/calcio/serie-a/monza-milan-2027-01-02",
+   "generated": "2027-01-01T09:51:25Z",
+   "seconds": 51,
+   "p": [
+    0.273,
+    0.233,
+    0.494
+   ],
+   "key": "analisi/calcio/2027-01-02/monza-milan-2027-01-02"
+  },
+  "1001550248": {
+   "id": 1001550248,
+   "label": "Bologna – Juventus",
+   "where": "Serie A",
+   "kickoff": "2027-01-03T19:45:00Z",
+   "path": "/calcio/serie-a/bologna-juventus-2027-01-03",
+   "generated": "2027-01-02T09:51:23Z",
+   "seconds": 51,
+   "p": [
+    0.304,
+    0.258,
+    0.438
+   ],
+   "key": "analisi/calcio/2027-01-03/bologna-juventus-2027-01-03"
+  }
+ },
+ "rounds": {
+  "Champions League|g6": {
+   "chosen": [
+    1001635615,
+    1001635650,
+    1001635637,
+    1001635699
+   ],
+   "decided": "2026-12-07T09:04:03Z"
+  },
+  "Conference League|g5": {
+   "chosen": [
+    1001636467,
+    1001636394,
+    1001636470
+   ],
+   "decided": "2026-12-09T06:51:23Z"
+  },
+  "Europa League|g6": {
+   "chosen": [
+    1001636209,
+    1001636263,
+    1001636226
+   ],
+   "decided": "2026-12-09T06:51:23Z"
+  },
+  "Serie A|g15": {
+   "chosen": [
+    1001550232,
+    1001550229,
+    1001550234
+   ],
+   "decided": "2026-12-11T09:51:28Z"
+  },
+  "Nazionali|2026-12-13": {
+   "chosen": [
+    1001650874
+   ],
+   "decided": "2026-12-12T09:51:28Z"
+  },
+  "Coppa Italia|2026-12-15": {
+   "chosen": [
+    1001638207
+   ],
+   "decided": "2026-12-14T09:51:31Z"
+  },
+  "Coppa Italia|2026-12-16": {
+   "chosen": [
+    1001639883
+   ],
+   "decided": "2026-12-15T09:51:30Z"
+  },
+  "Conference League|g6": {
+   "chosen": [
+    1001636384,
+    1001636446,
+    1001636463
+   ],
+   "decided": "2026-12-16T09:51:32Z"
+  },
+  "Serie A|g16": {
+   "chosen": [
+    1001550241,
+    1001550237,
+    1001550238
+   ],
+   "decided": "2026-12-17T06:51:49Z"
+  },
+  "Supercoppa Italiana|2026-12-22": {
+   "chosen": [
+    1001643514
+   ],
+   "decided": "2026-12-21T09:51:23Z"
+  },
+  "Serie A|g17": {
+   "chosen": [
+    1001550247,
+    1001550248,
+    1001550253
+   ],
+   "decided": "2027-01-01T06:51:30Z"
+  }
+ },
+ "updated": "2027-01-02T09:51:23Z"
+}
